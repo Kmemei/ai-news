@@ -1,0 +1,783 @@
+{
+ "updated": "2026-12-17 16:34",
+ "updated_epoch": 1797496461,
+ "models": [
+  {
+   "id": "google/lyria-4",
+   "name": "Google: Lyria 4",
+   "provider": "google",
+   "created": 1797376078,
+   "date": "2026-12-16",
+   "context": 1048576,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+   "url": "https://openrouter.ai/google/lyria-4",
+   "desc_zh": "完整歌曲的定价为每首 $0.10。Lyria 4 是 Google 的音乐生成模型，可通过 Gemini API 使用。可生成 48... 的完整歌曲（45 秒至 5 分钟）。"
+  },
+  {
+   "id": "juice/juice-1",
+   "name": "MagicPath: Juice 1",
+   "provider": "juice",
+   "created": 1797368414,
+   "date": "2026-12-16",
+   "context": 32000,
+   "price_in": 3.2,
+   "price_out": 17.6,
+   "desc": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+   "url": "https://openrouter.ai/juice/juice-1",
+   "desc_zh": "Juice 1 是 MagicPath 推出的设计模型。给定描述页面的提示词，并可选择附带最多四张参考图像（例如截图或 logo），它会返回一个完整的..."
+  },
+  {
+   "id": "scaledown/toolcall-fast:free",
+   "name": "ScaleDown: Toolcall Fast (free)",
+   "provider": "scaledown",
+   "created": 1797356898,
+   "date": "2026-12-16",
+   "context": 100000,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+   "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+   "desc_zh": "Toolcall-Fast 与 ScaleDown Toolcall 采用相同的受限解码模型（CDM），但输入上限为 100k token，因此响应延迟更低。其可用工具被限制在您..."
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek V4.1 Flash 1214",
+   "provider": "deepseek",
+   "created": 1797250980,
+   "date": "2026-12-14",
+   "context": 1048576,
+   "price_in": 0.034,
+   "price_out": 0.46,
+   "desc": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "desc_zh": "DeepSeek V4.1 Flash 1214 是 DeepSeek 于 12 月 14 日发布的更新版本，面向编程智能体和电脑操作场景。它能够并行调用工具，因此智能体可以从相互独立的任务中收集结果..."
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "name": "OpenAI: GPT-6.3 Astra",
+   "provider": "openai",
+   "created": 1796996550,
+   "date": "2026-12-11",
+   "context": 1050000,
+   "price_in": 8.0,
+   "price_out": 40.0,
+   "desc": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+   "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+   "desc_zh": "GPT-6.3 Astra 是 OpenAI GPT-6.3 系列中的旗舰模型，专为最艰巨的工作而打造。它适用于智能体编程、前端与物理工程以及专业工作等场景，..."
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "name": "Google: Nano Banana 3",
+   "provider": "google",
+   "created": 1796749366,
+   "date": "2026-12-09",
+   "context": 131072,
+   "price_in": 1.5,
+   "price_out": 7.5,
+   "desc": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+   "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+   "desc_zh": "Nano Banana 3 (Gemini Nano Banana 3) 是 Google 的图像生成与编辑模型，是 Nano Banana 2.1 的继任者。它接受文本和图像输入，并输出图像，还可选择附带文本..."
+  },
+  {
+   "id": "meta/muse-ember-1.1",
+   "name": "Meta: Muse Ember 1.1",
+   "provider": "meta",
+   "created": 1796741635,
+   "date": "2026-12-08",
+   "context": 1048576,
+   "price_in": 0.07,
+   "price_out": 0.35,
+   "desc": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to Muse Ember. It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+   "url": "https://openrouter.ai/meta/muse-ember-1.1",
+   "desc_zh": "Muse Ember 1.1 是 Meta 推出的轻量级执行模型，也是 Muse Ember 的继任者。它适用于高吞吐量的编程与智能体工作，例如编程子任务、文档..."
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen4 35B A3B",
+   "provider": "qwen",
+   "created": 1796350868,
+   "date": "2026-12-04",
+   "context": 1048576,
+   "price_in": 0.02,
+   "price_out": 0.15,
+   "desc": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+   "desc_zh": "Qwen4-35B-A3B 是阿里巴巴 Qwen 团队推出的开放权重多模态模型，采用与 Qwen4 Max 相同的架构。它适用于编程、工具驱动的智能体以及长程知识工作，并..."
+  },
+  {
+   "id": "minimax/minimax-m4",
+   "name": "MiniMax M4",
+   "provider": "minimax",
+   "created": 1796311489,
+   "date": "2026-12-03",
+   "context": 1000000,
+   "price_in": 0.8,
+   "price_out": 3.1,
+   "desc": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon..",
+   "url": "https://openrouter.ai/minimax/minimax-m4",
+   "desc_zh": "MiniMax M4 是 MiniMax 推出的旗舰级开放权重多模态推理模型，拥有 66B 激活参数和 2.74T 总参数。它适用于要求严苛的智能体工作负载，包括复杂的软件工程、长程..."
+  },
+  {
+   "id": "~recursive/flint-latest:free",
+   "name": "Recursive: Flint Latest (free)",
+   "provider": "~recursive",
+   "created": 1796252847,
+   "date": "2026-12-03",
+   "context": 262144,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "This model always redirects to the latest model in the Flint family.",
+   "url": "https://openrouter.ai/~recursive/flint-latest:free",
+   "desc_zh": "该模型始终重定向至 Flint 系列中的最新模型。"
+  },
+  {
+   "id": "recursive/flint-v1.1:free",
+   "name": "Recursive: Flint 1.1 (free)",
+   "provider": "recursive",
+   "created": 1796248465,
+   "date": "2026-12-03",
+   "context": 262144,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+   "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+   "desc_zh": "Flint 1.1 是 Recursive 推出的开放权重专家混合模型，在 39.8B 总参数中约有 2.5B 激活参数，专为编程智能体打造。它改进了智能体编程、多轮工具使用以及..."
+  },
+  {
+   "id": "z-ai/glm-5.4",
+   "name": "Z.ai: GLM 5.4",
+   "provider": "z-ai",
+   "created": 1796186836,
+   "date": "2026-12-02",
+   "context": 1048576,
+   "price_in": 1.4,
+   "price_out": 4.4,
+   "desc": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+   "url": "https://openrouter.ai/z-ai/glm-5.4",
+   "desc_zh": "GLM-5.4 是 Z.ai 的首个原生具备视觉能力的旗舰模型，采用 Z.ai 首个 Loop Transformer 架构，增强了推理能力和通用编程能力。"
+  }
+ ],
+ "hf_models": [
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "author": "deepseek-ai",
+   "likes": 3383,
+   "downloads": 44508,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-12T15:40:56.000Z",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "name": "Qwen/Qwen4-35B-A3B",
+   "author": "Qwen",
+   "likes": 10244,
+   "downloads": 355962,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-03T02:45:46.000Z",
+   "date": "2026-12-03",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "author": "ACE-Music",
+   "likes": 1016,
+   "downloads": 7849,
+   "pipeline": "text-to-audio",
+   "created": "2026-12-11T04:24:00.000Z",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "name": "ideogram-ai/Ideogram-4.6-dev",
+   "author": "ideogram-ai",
+   "likes": 1322,
+   "downloads": 8624,
+   "pipeline": "image-to-image",
+   "created": "2026-12-01T19:10:20.000Z",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+  },
+  {
+   "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "author": "ideogram-ai",
+   "likes": 1165,
+   "downloads": 409761,
+   "pipeline": "image-to-image",
+   "created": "2026-12-07T17:02:52.000Z",
+   "date": "2026-12-07",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+  },
+  {
+   "id": "ukisai/Swift-Qwen4-35B-A3B",
+   "name": "ukisai/Swift-Qwen4-35B-A3B",
+   "author": "ukisai",
+   "likes": 636,
+   "downloads": 4901,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-07T18:55:29.000Z",
+   "date": "2026-12-07",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+  },
+  {
+   "id": "SteelmanLabs/Dexter-1-0.8B",
+   "name": "SteelmanLabs/Dexter-1-0.8B",
+   "author": "SteelmanLabs",
+   "likes": 582,
+   "downloads": 2962,
+   "pipeline": "robotics",
+   "created": "2026-12-10T13:37:26.000Z",
+   "date": "2026-12-10",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+  },
+  {
+   "id": "thinkingmachines/Inkling-2-Mini-Base",
+   "name": "thinkingmachines/Inkling-2-Mini-Base",
+   "author": "thinkingmachines",
+   "likes": 509,
+   "downloads": 7124,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-09T21:59:57.000Z",
+   "date": "2026-12-09",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+  },
+  {
+   "id": "Lightricks/LTX-2.5",
+   "name": "Lightricks/LTX-2.5",
+   "author": "Lightricks",
+   "likes": 16015,
+   "downloads": 3327061,
+   "pipeline": "image-to-video",
+   "created": "2026-07-23T07:55:24.000Z",
+   "date": "2026-07-23",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5"
+  },
+  {
+   "id": "Nanbeige/Nanbeige4.3-3B",
+   "name": "Nanbeige/Nanbeige4.3-3B",
+   "author": "Nanbeige",
+   "likes": 1665,
+   "downloads": 16770,
+   "pipeline": "text-generation",
+   "created": "2026-12-08T01:40:01.000Z",
+   "date": "2026-12-08",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+  }
+ ],
+ "official": [
+  {
+   "source": "DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "date": "2026-12-17",
+   "time": "2026-12-17 04:03",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "date": "2026-12-17",
+   "time": "2026-12-17 00:00",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "date": "2026-12-16",
+   "time": "2026-12-16 02:01",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "title_zh": "Lyria 4：将音乐生成演进为协同创作"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "date": "2026-12-14",
+   "time": "2026-12-14 08:00",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "title_zh": "Ollive AI 通过 Decisions API 和 Codex 约束智能体"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How teams across MIXI build software with Codex",
+   "date": "2026-12-14",
+   "time": "2026-12-14 08:00",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "title_zh": "MIXI 各团队如何使用 Codex 构建软件"
+  },
+  {
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "date": "2026-12-14",
+   "time": "2026-12-14 08:00",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "title_zh": "在 CodeRabbit，一位设计师借助 Codex 将想法变为软件"
+  }
+ ],
+ "modelsdev": [
+  {
+   "id": "quiverai/arrow-2.5",
+   "name": "Arrow 2.5",
+   "provider": "kilo",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 131072,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "Preview SVG generation model from QuiverAI that generates, edits, vectorizes and animates SVGs, including icon generation and editing, from text, image or SVG input.",
+   "url": "https://models.dev/models/quiverai/arrow-2.5",
+   "source": "models.dev",
+   "desc_zh": "QuiverAI 的预览版 SVG 生成模型，可从文本、图像或 SVG 输入生成、编辑、矢量化 SVG 并为其添加动画，包括图标生成与编辑。"
+  },
+  {
+   "id": "quiverai/arrow-2.5-telos",
+   "name": "Arrow 2.5 Telos",
+   "provider": "kilo",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 131072,
+   "price_in": 6.0,
+   "price_out": 30.0,
+   "desc": "Higher-refinement variant of QuiverAI's preview Arrow 2.5 SVG generation model, generating, editing, vectorizing and animating SVGs, including icon generation and editing, from text, image or SVG input.",
+   "url": "https://models.dev/models/quiverai/arrow-2.5-telos",
+   "source": "models.dev",
+   "desc_zh": "QuiverAI 预览版 Arrow 2.5 SVG 生成模型的更高精细度变体，可从文本、图像或 SVG 输入生成、编辑、矢量化 SVG 并为其添加动画，包括图标生成与编辑。"
+  },
+  {
+   "id": "fugu-max-v2.0",
+   "name": "Fugu Max v2",
+   "provider": "sakana",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 1000000,
+   "price_in": 1.0,
+   "price_out": 4.5,
+   "desc": "Orchestrates specialized models to balance quality and cost for coding, reasoning, and tool use",
+   "url": "https://models.dev/models/fugu-max-v2.0",
+   "source": "models.dev",
+   "desc_zh": "编排专用模型，在编码、推理和工具使用中平衡质量与成本"
+  },
+  {
+   "id": "fugu-max-v2-0",
+   "name": "Fugu Max v2.0",
+   "provider": "empiriolabs",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 1000000,
+   "price_in": 1.0,
+   "price_out": 4.5,
+   "desc": "Orchestrates specialized models to balance quality and cost for coding, reasoning, and tool use",
+   "url": "https://models.dev/models/fugu-max-v2-0",
+   "source": "models.dev",
+   "desc_zh": "编排专用模型，在编码、推理和工具使用中平衡质量与成本"
+  },
+  {
+   "id": "google/lyria-4",
+   "name": "Google: Lyria 4",
+   "provider": "kilo",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 1048576,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+   "url": "https://models.dev/models/google/lyria-4",
+   "source": "models.dev",
+   "desc_zh": "完整歌曲的定价为每首 $0.10。Lyria 4 是 Google 的音乐生成模型，可通过 Gemini API 使用。可生成 48... 的完整歌曲（45 秒至 5 分钟）。"
+  },
+  {
+   "id": "google/lyria-4",
+   "name": "Lyria 4",
+   "provider": "openrouter",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 1048576,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "Speech generation model for controllable voice, narration, and audio delivery",
+   "url": "https://models.dev/models/google/lyria-4",
+   "source": "models.dev",
+   "desc_zh": "语音生成模型，支持可控音色、旁白与音频输出"
+  },
+  {
+   "id": "obliteratus/kimi-k3.1-pro-obliterated",
+   "name": "Obliteratus Kimi K3.1 Pro",
+   "provider": "nano-gpt",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 1000000,
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "desc": "Obliteratus Kimi K3.1 Pro is an uncensored FP4 variant of Moonshot AI's Kimi K3.1 Pro abliterated by Obliteratus and hosted by Venice. It supports text and vision (up to 10 base64 or URL images), default reasoning with s",
+   "url": "https://models.dev/models/obliteratus/kimi-k3.1-pro-obliterated",
+   "source": "models.dev",
+   "desc_zh": "Obliteratus Kimi K3.1 Pro 是 Moonshot AI 的 Kimi K3.1 Pro 的无审查 FP4 变体，由 Obliteratus 去除拒绝行为（abliteration）并由 Venice 托管。它支持文本与视觉（最多 10 张 base64 或 URL 图片），默认启用推理，并带有 s"
+  },
+  {
+   "id": "scaledown/toolcall-fast:free",
+   "name": "ScaleDown: Toolcall Fast (free)",
+   "provider": "kilo",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 100000,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+   "url": "https://models.dev/models/scaledown/toolcall-fast:free",
+   "source": "models.dev",
+   "desc_zh": "Toolcall-Fast 与 ScaleDown Toolcall 采用相同的受限解码模型（CDM），但输入上限为 100k token，因此响应延迟更低。其可用工具被限制在您..."
+  },
+  {
+   "id": "doubao-seed-2-2-turbo-261215",
+   "name": "Seed 2.2 Turbo",
+   "provider": "volcengine",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 1048576,
+   "price_in": 0.4476,
+   "price_out": 2.2382,
+   "desc": "Next-generation ByteDance Seed model with text, image, video, and audio understanding for agent, office, and knowledge work",
+   "url": "https://models.dev/models/doubao-seed-2-2-turbo-261215",
+   "source": "models.dev",
+   "desc_zh": "新一代 ByteDance Seed 模型，具备文本、图像、视频和音频理解能力，适用于智能体、办公与知识工作"
+  },
+  {
+   "id": "scaledown/toolcall-fast:free",
+   "name": "Toolcall Fast (free)",
+   "provider": "openrouter",
+   "date": "2026-12-15",
+   "created": 1797307200,
+   "context": 100000,
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "desc": "Efficient model for low-latency assistance, extraction, and routine automation",
+   "url": "https://models.dev/models/scaledown/toolcall-fast:free",
+   "source": "models.dev",
+   "desc_zh": "高效模型，适用于低延迟辅助、信息抽取与常规自动化"
+  }
+ ],
+ "papers": [
+  {
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+   "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substan",
+   "published": "2026-12-10T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.19034.png",
+   "url": "https://huggingface.co/papers/2612.19034",
+   "title_zh": "PLAMI：面向长程操作的高效机器人智能体",
+   "summary_zh": "视觉-语言-动作模型（VLA）能够高效执行动作，但在长程推理与故障恢复方面仍存在局限。通用智能体提供互补的推理与适应能力，然而直接控制机器人会带来大量"
+  },
+  {
+   "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+   "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic p",
+   "published": "2026-12-15T19:00:00.000Z",
+   "upvotes": 6,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26249.png",
+   "url": "https://huggingface.co/papers/2612.26249",
+   "title_zh": "Lorikeet：面向全景摄影、感知与编辑的统一多模态模型",
+   "summary_zh": "消费级双鱼眼全景相机使全景拍摄广泛普及，但现有管线通常需要先拼接图像，再将其传递给各自独立的下游模型，而每个下游模型都必须独立处理全景图像固有的全景特性"
+  },
+  {
+   "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+   "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. W",
+   "published": "2026-12-15T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27229.png",
+   "url": "https://huggingface.co/papers/2612.27229",
+   "title_zh": "Cardea：学习机器人策略应在多大程度上依赖想象",
+   "summary_zh": "联合视频-动作模型，或称世界动作模型，会为每个动作块生成一个想象中的未来，其动作会关注这一未来。联合建模策略始终完全依赖它，而无视频策略从不依赖它，但两者并非在所有任务上都是最优的。"
+  },
+  {
+   "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+   "summary": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, existing methods typically determine collaboration through r",
+   "published": "2026-12-03T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07094.png",
+   "url": "https://huggingface.co/papers/2612.07094",
+   "title_zh": "接受、修复还是重启：步骤级风险感知的 SLM-LLM 协作",
+   "summary_zh": "大语言模型（LLM）与小语言模型（SLM）协作，通过选择性调用更强的模型，提供了一种平衡推理质量与计算效率的有效方式。然而，现有方法通常通过 r 来确定是否协作"
+  },
+  {
+   "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+   "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs exp",
+   "published": "2026-12-13T19:00:00.000Z",
+   "upvotes": 22,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.09218.png",
+   "url": "https://huggingface.co/papers/2611.09218",
+   "title_zh": "BOXBOX：面向长时运行性能优化的递归式 Harness 自我改进",
+   "summary_zh": "自动化 harness 优化通过从轨迹和任务反馈中学习来改进智能体。现有离线方法利用参考答案来优化 harness，以便在留出任务上复用。然而，许多现实世界任务是开放式的，而长时运行 exp"
+  },
+  {
+   "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+   "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches ",
+   "published": "2026-12-15T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26213.png",
+   "url": "https://huggingface.co/papers/2612.26213",
+   "title_zh": "数字世界模型：通过学习基础设施的物理规律实现对云的前瞻",
+   "summary_zh": "我们介绍 Digital World Models（DWM），这是一类学习云物理规律的新型世界模型。云基础设施停机每年已造成数千亿美元的损失，而 AI 智能体正加剧系统故障和安全漏洞"
+  },
+  {
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or moda",
+   "published": "2026-12-15T19:00:00.000Z",
+   "upvotes": 40,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25958.png",
+   "url": "https://huggingface.co/papers/2612.25958",
+   "title_zh": "超越试错：迈向可靠全模态视频生成的范式转变",
+   "summary_zh": "我们介绍 PixVerse-Omni，据我们所知，这是全球首个原生生成 90 秒 2K 分辨率视频的视频模型。单一骨干网络支持基于文本、图像和多模态参考的生成与编辑，无需针对任务或模a"
+  },
+  {
+   "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+   "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tensi",
+   "published": "2026-12-15T19:00:00.000Z",
+   "upvotes": 5,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27231.png",
+   "url": "https://huggingface.co/papers/2612.27231",
+   "title_zh": "噪声潜语义很重要：推动 VAE 的重建—可扩散性边界，面向多模态合成",
+   "summary_zh": "变分自编码器（VAE）是潜扩散模型的核心组件，人们普遍认为它存在重建—可扩散性困境。近期研究表明，将其干净潜变量与预训练表征对齐可以缓解这一 tensi"
+  },
+  {
+   "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+   "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing detail",
+   "published": "2026-12-06T19:00:00.000Z",
+   "upvotes": 8,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10899.png",
+   "url": "https://huggingface.co/papers/2612.10899",
+   "title_zh": "Mathes：具有演进策略的多智能体工具框架，用于智能体单视图 3D 重建",
+   "summary_zh": "编程智能体已展示出强大的 3D 生成能力，但准确的单视图 3D 场景重建仍是一项挑战。它们的重建决策主要依赖 2D 观察结果，导致频繁出现空间不一致、细节缺失"
+  },
+  {
+   "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+   "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses t",
+   "published": "2026-12-14T19:00:00.000Z",
+   "upvotes": 33,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21769.png",
+   "url": "https://huggingface.co/papers/2612.21769",
+   "title_zh": "拉推向量量化：无需辅助损失即可学习每个码字",
+   "summary_zh": "自回归（AR）图像生成器将图像表示为向量量化（VQ）分词器生成的离散 token 序列。其最近码分配不会向码本传递梯度，因此训练需要辅助码本损失和承诺损失，..."
+  }
+ ],
+ "leaderboard": [
+  {
+   "name": "Claude Fable 5.2 Max, Default Fallback",
+   "score": 65.0,
+   "cost": "$26.54",
+   "time": "42.2",
+   "latency": "302.19",
+   "context": "1M"
+  },
+  {
+   "name": "GPT-6.3 Astra Max",
+   "score": 64.0,
+   "cost": "$6.13",
+   "time": "12.3",
+   "latency": "139.71",
+   "context": "1M"
+  },
+  {
+   "name": "Gemini 4 Neon Xhigh",
+   "score": 62.0,
+   "cost": "$6.44",
+   "time": "19.8",
+   "latency": "53.63",
+   "context": "1M"
+  },
+  {
+   "name": "Gemini 4 Carbon High",
+   "score": 60.0,
+   "cost": "$7.76",
+   "time": "24.3",
+   "latency": "67.46",
+   "context": "1M"
+  },
+  {
+   "name": "Claude Opus 5.5 Max, Default Fallback",
+   "score": 59.0,
+   "cost": "$10.04",
+   "time": "25.7",
+   "latency": "384.26",
+   "context": "1M"
+  },
+  {
+   "name": "GPT-6.2 Sol Max",
+   "score": 57.0,
+   "cost": "$1.01",
+   "time": "10.1",
+   "latency": "122.15",
+   "context": "1M"
+  },
+  {
+   "name": "Claude Sonnet 5.5 Max, Default Fallback",
+   "score": 55.0,
+   "cost": "$10.02",
+   "time": "32.6",
+   "latency": "269.34",
+   "context": "1M"
+  },
+  {
+   "name": "Gemini 4 Hydrogen Xhigh",
+   "score": 54.0,
+   "cost": "$3.16",
+   "time": "13.2",
+   "latency": "43.05",
+   "context": "1M"
+  },
+  {
+   "name": "GPT-6.1 Terra Max",
+   "score": 51.0,
+   "cost": "$0.96",
+   "time": "16.9",
+   "latency": "243.63",
+   "context": "1M"
+  },
+  {
+   "name": "Gemini 4 Argon High",
+   "score": 51.0,
+   "cost": "$7.06",
+   "time": "24.7",
+   "latency": "45.19",
+   "context": "1M"
+  },
+  {
+   "name": "Muse Wonder Full Max",
+   "score": 50.0,
+   "cost": "--",
+   "time": "--",
+   "latency": "--",
+   "context": "1M"
+  },
+  {
+   "name": "MiniMax-M4 Max",
+   "score": 47.0,
+   "cost": "$1.74",
+   "time": "30.0",
+   "latency": "130.18",
+   "context": "1M"
+  }
+ ],
+ "repos": [
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "lang": "JavaScript",
+   "stars_week": "6,499 stars this week",
+   "desc_zh": "免费本地插件，让工具输出不进入编程智能体的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个智能体。零遥测。"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars_week": "7,756 stars this week",
+   "desc_zh": "用于红队的自主入侵智能体"
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "lang": "Python",
+   "stars_week": "5,035 stars this week",
+   "desc_zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+  },
+  {
+   "repo": "MiniMax-AI/minimax-code",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "lang": "TypeScript",
+   "stars_week": "1,071 stars this week",
+   "desc_zh": "MiniMax Code：在成本与注意力约束下交付智能"
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars_week": "6,972 stars this week",
+   "desc_zh": "开源推理引擎，将模型分布到你的 GPU、内存和 SSD 上，使其能在普通 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel，或仅用 CPU。"
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "lang": "TypeScript",
+   "stars_week": "3,507 stars this week",
+   "desc_zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场与国家风险。"
+  },
+  {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "lang": "TypeScript",
+   "stars_week": "3,813 stars this week",
+   "desc_zh": "面向桌面的全能本地 AI 工作室：在一个免费开源应用中集聊天、图像与视频生成和编程智能体于一体。支持 Windows 和 Linux。无需 Docker、无需终端、无需云端。"
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars_week": "2,714 stars this week",
+   "desc_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+  }
+ ],
+ "news": [
+  {
+   "source": "量子位",
+   "title": "李连杰，已经在用Seedance 2.6了！",
+   "url": "https://www.qbitai.com/2026/12/517567.html",
+   "time": "2026-12-16 18:43",
+   "title_zh": "李连杰，已经在用Seedance 2.6了！"
+  },
+  {
+   "source": "量子位",
+   "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+   "url": "https://www.qbitai.com/2026/12/517585.html",
+   "time": "2026-12-16 18:42",
+   "title_zh": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打"
+  },
+  {
+   "source": "量子位",
+   "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+   "url": "https://www.qbitai.com/2026/12/517538.html",
+   "time": "2026-12-16 17:43",
+   "title_zh": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA"
+  },
+  {
+   "source": "量子位",
+   "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+   "url": "https://www.qbitai.com/2026/12/517531.html",
+   "time": "2026-12-16 15:33",
+   "title_zh": "AI迈向持续在线，模思智能发布MOSS-Live 1.1"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "time": "2026-12-16 08:00",
+   "title_zh": "Deutsche Telekom 如何将对话转化为连接"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "time": "2026-12-16 08:00",
+   "title_zh": "Brex 如何测试 Daybreak 以加速安全审查"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "time": "2026-12-16 02:00",
+   "title_zh": "动态 Weird Machine 编程"
+  }
+ ]
+}
