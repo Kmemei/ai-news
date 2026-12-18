@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 10:48",
- "updated_epoch": 1797562086,
+ "updated": "2026-12-18 20:13",
+ "updated_epoch": 1797596010,
  "models": [
   {
    "id": "mistralai/mistral-5-flash",
@@ -9,8 +9,8 @@
    "created": 1797522689,
    "date": "2026-12-17",
    "context": 1048576,
-   "price_in": 0.105,
-   "price_out": 0.3,
+   "price_in": 0.084,
+   "price_out": 0.24,
    "desc": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
    "url": "https://openrouter.ai/mistralai/mistral-5-flash",
    "desc_zh": "Mistral 5 Flash（又名 NemoChonk）是 Mistral AI 的前沿多模态模型（支持文本与图像输入），面向推理、编程与智能体工作负载，提供 1M token 上下文窗口……"
@@ -22,8 +22,8 @@
    "created": 1797522689,
    "date": "2026-12-17",
    "context": 1048576,
-   "price_in": 0.0525,
-   "price_out": 0.15,
+   "price_in": 0.042,
+   "price_out": 0.12,
    "desc": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
    "url": "https://openrouter.ai/mistralai/mistral-5-nano",
    "desc_zh": "Mistral 5 Nano（又名 NemoChonk）是 Mistral AI 的前沿多模态模型（支持文本与图像输入），面向延迟敏感场景下的推理、编程与智能体工作负载，提供……"
@@ -75,7 +75,7 @@
    "date": "2026-12-14",
    "context": 1048576,
    "price_in": 0.034,
-   "price_out": 0.46,
+   "price_out": 0.5,
    "desc": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
    "desc_zh": "DeepSeek V4.1 Flash 1214 是 DeepSeek 于 12 月 14 日发布的更新版本，面向编程智能体和电脑操作场景。它能够并行调用工具，因此智能体可以从相互独立的任务中收集结果..."
@@ -126,8 +126,8 @@
    "created": 1796350868,
    "date": "2026-12-04",
    "context": 1048576,
-   "price_in": 0.02,
-   "price_out": 0.15,
+   "price_in": 0.06,
+   "price_out": 0.36,
    "desc": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
    "desc_zh": "Qwen4-35B-A3B 是阿里巴巴 Qwen 团队推出的开放权重多模态模型，采用与 Qwen4 Max 相同的架构。它适用于编程、工具驱动的智能体以及长程知识工作，并..."
@@ -164,8 +164,8 @@
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "author": "deepseek-ai",
-   "likes": 3622,
-   "downloads": 66827,
+   "likes": 3732,
+   "downloads": 90338,
    "pipeline": "image-text-to-text",
    "created": "2026-12-12T15:40:56.000Z",
    "date": "2026-12-12",
@@ -175,100 +175,100 @@
    "id": "Qwen/Qwen4-35B-A3B",
    "name": "Qwen/Qwen4-35B-A3B",
    "author": "Qwen",
-   "likes": 10451,
-   "downloads": 378565,
+   "likes": 10536,
+   "downloads": 403520,
    "pipeline": "image-text-to-text",
    "created": "2026-12-03T02:45:46.000Z",
    "date": "2026-12-03",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "id": "ACE-Music/ACE-Music-V1-Flash",
-   "name": "ACE-Music/ACE-Music-V1-Flash",
-   "author": "ACE-Music",
-   "likes": 1096,
-   "downloads": 9008,
-   "pipeline": "text-to-audio",
-   "created": "2026-12-11T04:24:00.000Z",
-   "date": "2026-12-11",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-  },
-  {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "author": "mistralai",
-   "likes": 860,
-   "downloads": 0,
+   "likes": 1188,
+   "downloads": 6081,
    "pipeline": "",
    "created": "2026-12-16T13:29:19.000Z",
    "date": "2026-12-16",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "author": "ACE-Music",
+   "likes": 1123,
+   "downloads": 9944,
+   "pipeline": "text-to-audio",
+   "created": "2026-12-11T04:24:00.000Z",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
    "id": "ukisai/Swift-Qwen4-35B-A3B",
    "name": "ukisai/Swift-Qwen4-35B-A3B",
    "author": "ukisai",
-   "likes": 696,
-   "downloads": 5602,
+   "likes": 704,
+   "downloads": 6181,
    "pipeline": "image-text-to-text",
    "created": "2026-12-07T18:55:29.000Z",
    "date": "2026-12-07",
    "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
   },
   {
+   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "author": "mistralai",
+   "likes": 435,
+   "downloads": 1840,
+   "pipeline": "",
+   "created": "2026-12-16T13:27:53.000Z",
+   "date": "2026-12-16",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
    "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
    "author": "ideogram-ai",
-   "likes": 1258,
-   "downloads": 431816,
+   "likes": 1278,
+   "downloads": 451787,
    "pipeline": "image-to-image",
    "created": "2026-12-07T17:02:52.000Z",
    "date": "2026-12-07",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
   },
   {
-   "id": "ideogram-ai/Ideogram-4.6-dev",
-   "name": "ideogram-ai/Ideogram-4.6-dev",
-   "author": "ideogram-ai",
-   "likes": 1362,
-   "downloads": 9175,
-   "pipeline": "image-to-image",
-   "created": "2026-12-01T19:10:20.000Z",
-   "date": "2026-12-01",
-   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
-  },
-  {
    "id": "thinkingmachines/Inkling-2-Mini-Base",
    "name": "thinkingmachines/Inkling-2-Mini-Base",
    "author": "thinkingmachines",
-   "likes": 543,
-   "downloads": 8236,
+   "likes": 552,
+   "downloads": 10130,
    "pipeline": "image-text-to-text",
    "created": "2026-12-09T21:59:57.000Z",
    "date": "2026-12-09",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
   },
   {
-   "id": "SteelmanLabs/Dexter-1-0.8B",
-   "name": "SteelmanLabs/Dexter-1-0.8B",
-   "author": "SteelmanLabs",
-   "likes": 637,
-   "downloads": 3645,
-   "pipeline": "robotics",
-   "created": "2026-12-10T13:37:26.000Z",
-   "date": "2026-12-10",
-   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+   "id": "LoyalAI/loyal-6gb",
+   "name": "LoyalAI/loyal-6gb",
+   "author": "LoyalAI",
+   "likes": 449,
+   "downloads": 147378,
+   "pipeline": "text-generation",
+   "created": "2026-12-16T02:51:33.000Z",
+   "date": "2026-12-16",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb"
   },
   {
-   "id": "Lightricks/LTX-2.5",
-   "name": "Lightricks/LTX-2.5",
-   "author": "Lightricks",
-   "likes": 16142,
-   "downloads": 3390345,
-   "pipeline": "image-to-video",
-   "created": "2026-07-23T07:55:24.000Z",
-   "date": "2026-07-23",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5"
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "name": "ideogram-ai/Ideogram-4.6-dev",
+   "author": "ideogram-ai",
+   "likes": 1368,
+   "downloads": 9515,
+   "pipeline": "image-to-image",
+   "created": "2026-12-01T19:10:20.000Z",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
   }
  ],
  "official": [
@@ -298,19 +298,19 @@
   },
   {
    "source": "OpenAI",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "date": "2026-12-14",
-   "time": "2026-12-14 08:00",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "title_zh": "在 CodeRabbit，一位设计师借助 Codex 将想法变为软件"
-  },
-  {
-   "source": "OpenAI",
    "title": "How teams across MIXI build software with Codex",
    "date": "2026-12-14",
    "time": "2026-12-14 08:00",
    "url": "https://openai.com/business/customer-stories/mixi-codex",
    "title_zh": "MIXI 各团队如何使用 Codex 构建软件"
+  },
+  {
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "date": "2026-12-14",
+   "time": "2026-12-14 08:00",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "title_zh": "在 CodeRabbit，一位设计师借助 Codex 将想法变为软件"
   },
   {
    "source": "OpenAI",
@@ -337,32 +337,60 @@
    "desc_zh": "Perplexity 基于 GLM-5.3-Flash 训练出 Hydra 1 Flash，并以 MIT 许可证开源其 321B 混合专家权重。支持文本、推理与函数调用，上下文窗口 1,048,576 token，最高 32"
   },
   {
-   "id": "mistralai/mistral-5-flash",
+   "id": "mistral-5-flash",
    "name": "Mistral 5 Flash",
-   "provider": "openrouter",
+   "provider": "llmgateway",
+   "date": "2026-12-17",
+   "created": 1797480000,
+   "context": 1048576,
+   "price_in": 0.21,
+   "price_out": 0.6,
+   "desc": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+   "url": "https://models.dev/models/mistral-5-flash",
+   "source": "models.dev",
+   "desc_zh": "Mistral 的 422B 参数（24B 激活）多模态 MoE 推理模型，面向智能体与编程工作"
+  },
+  {
+   "id": "mistral/mistral-5-flash",
+   "name": "Mistral 5 Flash (Mistral AI)",
+   "provider": "llmgateway-providers",
+   "date": "2026-12-17",
+   "created": 1797480000,
+   "context": 1048576,
+   "price_in": 0.21,
+   "price_out": 0.6,
+   "desc": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+   "url": "https://models.dev/models/mistral/mistral-5-flash",
+   "source": "models.dev",
+   "desc_zh": "Mistral 的 422B 参数（24B 激活）多模态 MoE 推理模型，面向智能体与编程工作"
+  },
+  {
+   "id": "mistral-5-nano",
+   "name": "Mistral 5 Nano",
+   "provider": "llmgateway",
    "date": "2026-12-17",
    "created": 1797480000,
    "context": 1048576,
    "price_in": 0.105,
    "price_out": 0.3,
-   "desc": "Efficient Mistral model for fast chat, extraction, and production assistants",
-   "url": "https://models.dev/models/mistralai/mistral-5-flash",
+   "desc": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+   "url": "https://models.dev/models/mistral-5-nano",
    "source": "models.dev",
-   "desc_zh": "高效的 Mistral 模型，适用于快速对话、信息抽取与生产环境助手"
+   "desc_zh": "Mistral 的紧凑型 95B 参数（7B 激活）多模态 MoE 推理模型，可在单张 GPU 上运行"
   },
   {
-   "id": "mistralai/mistral-5-nano",
-   "name": "Mistral 5 Nano",
-   "provider": "openrouter",
+   "id": "mistral/mistral-5-nano",
+   "name": "Mistral 5 Nano (Mistral AI)",
+   "provider": "llmgateway-providers",
    "date": "2026-12-17",
    "created": 1797480000,
    "context": 1048576,
-   "price_in": 0.0525,
-   "price_out": 0.15,
-   "desc": "Efficient Mistral model for fast chat, extraction, and production assistants",
-   "url": "https://models.dev/models/mistralai/mistral-5-nano",
+   "price_in": 0.105,
+   "price_out": 0.3,
+   "desc": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+   "url": "https://models.dev/models/mistral/mistral-5-nano",
    "source": "models.dev",
-   "desc_zh": "高效的 Mistral 模型，适用于快速对话、信息抽取与生产环境助手"
+   "desc_zh": "Mistral 的紧凑型 95B 参数（7B 激活）多模态 MoE 推理模型，可在单张 GPU 上运行"
   },
   {
    "id": "mistralai/mistral-5-flash",
@@ -395,47 +423,33 @@
   {
    "id": "quiverai/arrow-2.5",
    "name": "Arrow 2.5",
-   "provider": "vercel",
+   "provider": "kilo",
    "date": "2026-12-15",
    "created": 1797307200,
    "context": 131072,
    "price_in": 0.0,
    "price_out": 0.0,
-   "desc": "Multimodal reasoning model for visual analysis, planning, and tool use",
+   "desc": "Preview SVG generation model from QuiverAI that generates, edits, vectorizes and animates SVGs, including icon generation and editing, from text, image or SVG input.",
    "url": "https://models.dev/models/quiverai/arrow-2.5",
    "source": "models.dev",
-   "desc_zh": "用于视觉分析、规划与工具使用的多模态推理模型"
+   "desc_zh": "QuiverAI 的预览版 SVG 生成模型，可从文本、图像或 SVG 输入生成、编辑、矢量化 SVG 并为其添加动画，包括图标生成与编辑。"
   },
   {
    "id": "quiverai/arrow-2.5-telos",
    "name": "Arrow 2.5 Telos",
-   "provider": "vercel",
+   "provider": "kilo",
    "date": "2026-12-15",
    "created": 1797307200,
    "context": 131072,
    "price_in": 6.0,
    "price_out": 30.0,
-   "desc": "Multimodal reasoning model for visual analysis, planning, and tool use",
+   "desc": "Higher-refinement variant of QuiverAI's preview Arrow 2.5 SVG generation model, generating, editing, vectorizing and animating SVGs, including icon generation and editing, from text, image or SVG input.",
    "url": "https://models.dev/models/quiverai/arrow-2.5-telos",
    "source": "models.dev",
-   "desc_zh": "用于视觉分析、规划与工具使用的多模态推理模型"
+   "desc_zh": "QuiverAI 预览版 Arrow 2.5 SVG 生成模型的更高精细度变体，可从文本、图像或 SVG 输入生成、编辑、矢量化 SVG 并为其添加动画，包括图标生成与编辑。"
   },
   {
-   "id": "deepseek-v4.1-flash-fast",
-   "name": "DeepSeek V4.1 Flash 1214 Fast",
-   "provider": "opencode",
-   "date": "2026-12-15",
-   "created": 1797307200,
-   "context": 1000000,
-   "price_in": 0.6,
-   "price_out": 2.4,
-   "desc": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-   "url": "https://models.dev/models/deepseek-v4.1-flash-fast",
-   "source": "models.dev",
-   "desc_zh": "DeepSeek V4.1 Flash 12 月 14 日更新版，长周期智能体任务、计算机操作与项目构建能力提升"
-  },
-  {
-   "id": "fugu-max",
+   "id": "fugu-max-v2.0",
    "name": "Fugu Max v2",
    "provider": "sakana",
    "date": "2026-12-15",
@@ -444,125 +458,111 @@
    "price_in": 1.0,
    "price_out": 4.5,
    "desc": "Orchestrates specialized models to balance quality and cost for coding, reasoning, and tool use",
-   "url": "https://models.dev/models/fugu-max",
-   "source": "models.dev",
-   "desc_zh": "编排专用模型，在编码、推理和工具使用中平衡质量与成本"
-  },
-  {
-   "id": "fugu-max-v2-0",
-   "name": "Fugu Max v2.0",
-   "provider": "empiriolabs",
-   "date": "2026-12-15",
-   "created": 1797307200,
-   "context": 1000000,
-   "price_in": 1.0,
-   "price_out": 4.5,
-   "desc": "Orchestrates specialized models to balance quality and cost for coding, reasoning, and tool use",
-   "url": "https://models.dev/models/fugu-max-v2-0",
+   "url": "https://models.dev/models/fugu-max-v2.0",
    "source": "models.dev",
    "desc_zh": "编排专用模型，在编码、推理和工具使用中平衡质量与成本"
   }
  ],
  "papers": [
   {
-   "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
-   "summary": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow new instructions with",
-   "published": "2026-12-08T19:00:00.000Z",
+   "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+   "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent spac",
+   "published": "2026-12-17T10:03:22.000Z",
    "upvotes": 1,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14378.png",
-   "url": "https://huggingface.co/papers/2612.14378",
-   "title_zh": "数据集即策略：通过智能体组合泛化灵巧操作",
-   "summary_zh": "模仿学习让多指机械手具备了精细操作能力，但每个新物体、新场景或新任务仍需要新的遥操作演示与进一步训练。基于大语言模型的编程智能体能遵循新指令，"
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28870.png",
+   "url": "https://huggingface.co/papers/2612.28870",
+   "title_zh": "PhyState：从 RGB 到物理接地的 4D 潜在世界模型",
+   "summary_zh": "我们提出 PhyState，一个从 RGB 预测物理接地 4D 未来的世界模型。它不预测像素，而是预测物体在 3D 中的位置、移动速度以及何时发生碰撞。核心想法是构建一个紧凑的潜在空间……"
   },
   {
-   "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
-   "summary": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant inform",
-   "published": "2026-12-03T19:00:00.000Z",
-   "upvotes": 7,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06836.png",
-   "url": "https://huggingface.co/papers/2612.06836",
-   "title_zh": "Φ-WAM：以控制相关转移为条件的潜在世界动作模型，用于视觉-语言操作",
-   "summary_zh": "世界动作模型（WAM）已证明未来场景预测对机器人操作的有效性。但现有 WAM 预测的要么是像素级未来，要么是通用潜在表示，两者都可能包含与控制无关的信息"
-  },
-  {
-   "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
-   "summary": "Kinematic motion generators learn the motion manifold of captured data, yet their residual errors surface as motion that no body could perform. Physics-based tracking executes generated motion on a simulated body, but its policy is trained on captured motion o",
-   "published": "2026-12-15T19:00:00.000Z",
-   "upvotes": 1,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26671.png",
-   "url": "https://huggingface.co/papers/2612.26671",
-   "title_zh": "PMM：通过监督跟踪将动作流形物理化",
-   "summary_zh": "运动学动作生成器学习捕获数据的动作流形，但其残差误差会表现为任何身体都无法完成的动作。基于物理的跟踪在模拟身体上执行生成的动作，但其策略仅在捕获动作上训练"
-  },
-  {
-   "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
-   "summary": "In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause significant drift and altitude divergence in existing methods. ",
-   "published": "2026-12-16T03:06:26.000Z",
-   "upvotes": 1,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26110.png",
-   "url": "https://huggingface.co/papers/2612.26110",
-   "title_zh": "AA-LIO：面向动态且几何退化公路隧道的轴感知激光雷达-惯性里程计",
-   "summary_zh": "在无 GNSS 信号的公路隧道中，激光雷达-惯性里程计（LIO）面临车速高、沿隧道延伸方向几何严重退化、动态交通密集等问题，常导致现有方法出现显著漂移与高度发散。"
-  },
-  {
-   "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-   "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequentia",
-   "published": "2026-12-15T20:28:18.000Z",
-   "upvotes": 6,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25719.png",
-   "url": "https://huggingface.co/papers/2612.25719",
-   "title_zh": "SCOUT：任务驱动的机器人超声扫描，用于解剖目标定位",
-   "summary_zh": "机器人在有限的采集预算下定位腰椎，必须在看到候选图像之前就选定每一次探头运动。清晰的视图可能只是重复已观察到的边界，对减小定位误差帮助不大。我们提出 Sequentia"
-  },
-  {
-   "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
-   "summary": "Directable video generation requires models to natively incorporate independently supplied, unaligned appearance references for each foreground subject and the background while supporting precise scene and camera control. Existing multistage workflows pre-alig",
-   "published": "2026-12-03T19:00:00.000Z",
+   "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+   "summary": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have",
+   "published": "2026-12-16T16:20:47.000Z",
    "upvotes": 2,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06925.png",
-   "url": "https://huggingface.co/papers/2612.06925",
-   "title_zh": "OmniStage：将未对齐的外观参考路由到粗粒度 3D 几何，实现可导演的视频生成",
-   "summary_zh": "可导演的视频生成要求模型原生融入为每个前景主体与背景独立提供、未对齐的外观参考，同时支持精确的场景与相机控制。现有多阶段工作流会预先对齐"
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27545.png",
+   "url": "https://huggingface.co/papers/2612.27545",
+   "title_zh": "ULoC：面向统一因果阶梯的稀疏基础模型",
+   "summary_zh": "从业者通常希望从表格数据回答三类问题：基于已观测到的情况会发生什么（关联）、若干预改变某个变量的值会发生什么（干预），以及……"
   },
   {
-   "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
-   "summary": "Power Law Graph Attention forms a query Gram matrix by contracting the token index. We use OpenAI's Euclidean and arithmetic tensor geometries to study how to recover X^T Y from the polarized Gram map for matrices with sge 2 rows and dge 3 columns. For regroup",
-   "published": "2026-12-15T23:09:21.000Z",
-   "upvotes": 2,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25854.png",
-   "url": "https://huggingface.co/papers/2612.25854",
-   "title_zh": "幂律图注意力中的张量限制与下一 token 响应",
-   "summary_zh": "幂律图注意力通过收缩 token 索引形成查询 Gram 矩阵。我们利用 OpenAI 的欧几里得与算术张量几何，研究如何从极化 Gram 映射中恢复 X^T Y（矩阵行数 s≥2、列数 d≥3）。对于重组"
+   "title": "AMoMo: The Future as a Query for World Motion Models",
+   "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate th",
+   "published": "2026-12-17T13:59:59.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29449.png",
+   "url": "https://huggingface.co/papers/2612.29449",
+   "title_zh": "AMoMo：以未来为查询的世界运动模型",
+   "summary_zh": "我们提出 AMoMo，一个以未来为查询的世界运动模型，从单张 RGB 图像和一条语言指令预测接触及随后的度量级 3D 运动。在预训练视频扩散 Transformer 的一次前向传播中，我们聚合……"
   },
   {
-   "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-   "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs a",
-   "published": "2026-12-15T13:31:32.000Z",
-   "upvotes": 13,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25282.png",
-   "url": "https://huggingface.co/papers/2612.25282",
-   "title_zh": "RoVeRSI：批量数据流中基于噪声反馈的滚动验证递归自我改进",
-   "summary_zh": "递归自我改进（RSI）使 AI 智能体能利用行为反馈修订自身配置，为减少人工工程的自动化改进提供路径。在工业系统中，随着用户需求变化，这种改进必须持续进行"
+   "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+   "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We ",
+   "published": "2026-12-15T01:08:04.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23820.png",
+   "url": "https://huggingface.co/papers/2612.23820",
+   "title_zh": "旋转感知的无人机热成像地理定位与不确定性引导的航向搜索",
+   "summary_zh": "热成像地理定位使无人机（UAV）能在昼夜无全球导航卫星系统（GNSS）的情况下导航。将热成像与卫星图块匹配需要航向预对齐和失败检测。我们……"
   },
   {
-   "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-   "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as t",
-   "published": "2026-12-12T19:00:00.000Z",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end",
+   "published": "2026-12-13T19:00:00.000Z",
+   "upvotes": 197,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23279.png",
+   "url": "https://huggingface.co/papers/2612.23279",
+   "title_zh": "AASIST4：跨基础模型、数据与基准的语音深度伪造检测大规模研究",
+   "summary_zh": "在自家基准上看似已解决的语音深度伪造检测器，在来自新生成器、新语言和新信道的音频上会失效，而这正是它们被需要的地方。我们提出 AASIST4，一个能泛化的语音深度伪造检测器：以 W2V-BERT 2.0 为前端……"
+  },
+  {
+   "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+   "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) cou",
+   "published": "2026-12-17T13:27:25.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29327.png",
+   "url": "https://huggingface.co/papers/2612.29327",
+   "title_zh": "面向地下测井解释的专家评审基准与领域专用 LLM",
+   "summary_zh": "测井解释需要在长序列、多变量、按深度索引的测量数据上推理。油气行业依靠它识别含烃层段、估算储量并规划完井。尽管大语言模型（LLM）……"
+  },
+  {
+   "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+   "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse",
+   "published": "2026-12-17T01:55:04.000Z",
+   "upvotes": 5,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28044.png",
+   "url": "https://huggingface.co/papers/2612.28044",
+   "title_zh": "Ageval：用于评估长时运行智能体的可组合、持久化框架",
+   "summary_zh": "随着单任务智能体运行时长拉长到数小时，评估框架必须支持在固定任务与评分标准下跨模型、跨运行框架（harness）和跨环境比较，同时持久化执行状态以处理中断并实现流程复用……"
+  },
+  {
+   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+   "summary": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful ",
+   "published": "2026-12-10T18:14:40.000Z",
+   "upvotes": 4,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17766.png",
+   "url": "https://huggingface.co/papers/2612.17766",
+   "title_zh": "重新思考基于扩散的机器人策略在线强化学习中的探索",
+   "summary_zh": "强化学习（RL）为通过交互对基于扩散的通用机器人策略进行后训练提供了一条有前景的路径。然而，探索跨越去噪步、动作块和任务回合的高维空间，使得有用的……"
+  },
+  {
+   "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+   "summary": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a ke",
+   "published": "2026-12-13T19:00:00.000Z",
+   "upvotes": 16,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21677.png",
+   "url": "https://huggingface.co/papers/2612.21677",
+   "title_zh": "ActAlign：面向可泛化视觉-语言-动作模型的动作感知表征对齐",
+   "summary_zh": "受视觉-语言模型（VLM）成功的启发，视觉-语言-动作模型（VLA）被提出，用于通过在机器人数据上训练、加装动作预测头，将预训练 VLM 扩展到具身决策。然而，泛化仍然是关键……"
+  },
+  {
+   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+   "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-def",
+   "published": "2026-12-17T13:59:57.000Z",
    "upvotes": 3,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21142.png",
-   "url": "https://huggingface.co/papers/2612.21142",
-   "title_zh": "评估 AI 智能体在开放式计算机架构设计上的表现",
-   "summary_zh": "自主 AI 智能体正在改变软件工程，但架构设计对智能体更难。设计必须在仿真中击败强劲的现有设计，而找到这样的设计需要领域专长。AI 智能体能否产出同样强的设计"
-  },
-  {
-   "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-   "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We identify severe growth of disc",
-   "published": "2026-12-14T19:00:00.000Z",
-   "upvotes": 8,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25388.png",
-   "url": "https://huggingface.co/papers/2612.25388",
-   "title_zh": "保幅判别器实现高效 GAN",
-   "summary_zh": "GAN 的吸引力在于单次前向执行即可生成清晰图像。近期工作已稳定 GAN 训练，但即使训练稳定，在 ImageNet-256 等多样数据集上 FID 仍可能停滞。我们发现判别器存在严重增长"
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29446.png",
+   "url": "https://huggingface.co/papers/2612.29446",
+   "title_zh": "信什么、学什么：面向自进化大型多模态模型的接地学习课程",
+   "summary_zh": "在大型多模态模型的自进化范式中，源自同一骨干的 Proposer 与 Solver 在闭环训练中协作：Proposer 从视觉输入生成问题，Solver 的最常见答案作为自……"
   }
  ],
  "leaderboard": [
@@ -570,8 +570,8 @@
    "name": "Claude Fable 5.2 Max, Default Fallback",
    "score": 65.0,
    "cost": "$26.54",
-   "time": "42.5",
-   "latency": "256.51",
+   "time": "42.0",
+   "latency": "262.41",
    "context": "1M"
   },
   {
@@ -586,16 +586,16 @@
    "name": "Gemini 4 Neon Xhigh",
    "score": 62.0,
    "cost": "$6.44",
-   "time": "19.1",
-   "latency": "52.49",
+   "time": "19.4",
+   "latency": "51.75",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Carbon High",
    "score": 60.0,
    "cost": "$7.76",
-   "time": "25.4",
-   "latency": "60.37",
+   "time": "25.3",
+   "latency": "61.19",
    "context": "1M"
   },
   {
@@ -603,7 +603,7 @@
    "score": 59.0,
    "cost": "$10.04",
    "time": "24.9",
-   "latency": "325.76",
+   "latency": "331.46",
    "context": "1M"
   },
   {
@@ -618,8 +618,8 @@
    "name": "Claude Sonnet 5.5 Max, Default Fallback",
    "score": 55.0,
    "cost": "$10.02",
-   "time": "33.1",
-   "latency": "248.33",
+   "time": "32.0",
+   "latency": "248.68",
    "context": "1M"
   },
   {
@@ -659,7 +659,7 @@
    "score": 47.0,
    "cost": "$1.74",
    "time": "30.3",
-   "latency": "115.99",
+   "latency": "117.98",
    "context": "1M"
   }
  ],
@@ -681,12 +681,28 @@
    "desc_zh": "免费本地插件，让工具输出不进入编程智能体的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个智能体。零遥测。"
   },
   {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars_week": "2,209 stars this week",
+   "desc_zh": "OpenAI 插件"
+  },
+  {
    "repo": "langbot-app/LangBot",
    "url": "https://github.com/langbot-app/LangBot",
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "lang": "Python",
    "stars_week": "4,378 stars this week",
    "desc_zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars_week": "2,256 stars this week",
+   "desc_zh": "从 vibe coding 到智能体工程——熟能生巧，练就完美的 Claude"
   },
   {
    "repo": "magnitudedev/magnitude",
@@ -705,28 +721,12 @@
    "desc_zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉要道、市场与国家风险。"
   },
   {
-   "repo": "openai/plugins",
-   "url": "https://github.com/openai/plugins",
-   "desc": "OpenAI Plugins",
-   "lang": "JavaScript",
-   "stars_week": "2,209 stars this week",
-   "desc_zh": "OpenAI 插件"
-  },
-  {
-   "repo": "MiniMax-AI/minimax-code",
-   "url": "https://github.com/MiniMax-AI/minimax-code",
-   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-   "lang": "TypeScript",
-   "stars_week": "940 stars this week",
-   "desc_zh": "MiniMax Code：在成本与注意力约束下交付智能"
-  },
-  {
-   "repo": "KKKKhazix/khazix-skills",
-   "url": "https://github.com/KKKKhazix/khazix-skills",
-   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
    "lang": "Python",
-   "stars_week": "952 stars this week",
-   "desc_zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
+   "stars_week": "4,257 stars this week",
+   "desc_zh": "与你一起成长的智能体"
   }
  ],
  "news": [
@@ -773,32 +773,11 @@
    "title_zh": "PerfectTed 正在让 AI 成为每个人的优势"
   },
   {
-   "source": "DeepMind",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "time": "2026-12-17 04:03",
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "time": "2026-12-17 00:00",
-   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
-  },
-  {
    "source": "OpenAI",
    "title": "How Deutsche Telekom turns conversation into connection",
    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "time": "2026-12-16 08:00",
    "title_zh": "Deutsche Telekom 如何将对话转化为连接"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "time": "2026-12-16 02:01",
-   "title_zh": "Lyria 4：将音乐生成演进为协同创作"
   }
  ]
 }
