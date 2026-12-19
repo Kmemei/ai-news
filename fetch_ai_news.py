@@ -447,6 +447,14 @@ def _has_cjk(s: str) -> bool:
     return len(CJK_RE.findall(s or "")) >= 2
 
 
+def _needs_zh(s: str) -> bool:
+    # 中英混排且英文占大头（如 GitHub 仓库简介夹一句中文）也要翻译，
+    # 不能因为含几个汉字就当作已是中文。
+    cjk = len(CJK_RE.findall(s or ""))
+    lat = len(re.findall(r"[A-Za-z]", s or ""))
+    return cjk < 2 or (lat > 60 and lat > 3 * cjk)
+
+
 def _llm_key() -> str:
     k = os.environ.get("AI_NEWS_API_KEY") or os.environ.get("HERMES_CUSTOM_NEWBP_API_KEY")
     if k:
@@ -532,7 +540,7 @@ def apply_translations(data):
     # 去重后只翻缺的
     need = []
     for it, field, s in fields:
-        if _has_cjk(s) or s in need or s in cache:
+        if not _needs_zh(s) or s in need or s in cache:
             continue
         need.append(s)
     for i in range(0, len(need), 20):
@@ -547,7 +555,7 @@ def apply_translations(data):
                 cache[src] = dst
 
     for it, field, s in fields:
-        zh = s if _has_cjk(s) else cache.get(s)
+        zh = cache.get(s) or (s if not _needs_zh(s) else None)
         if zh:
             it[field + "_zh"] = zh
     try:
