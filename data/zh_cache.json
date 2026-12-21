@@ -176,5 +176,7 @@
 "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when ": "AI 智能体正在重塑科学发现：帮助科学家提出假设、设计实验、解读数据。在一些实验室里，智能体已能操作设备并决定下一步测什么。这种自主性要求智能体能识别何时",
 "Kronos: A Foundation Model for the Language of Financial Markets": "Kronos：面向金融市场语言的基础模型",
 "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by": "INTELLECT-4 是 Prime Intellect 的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长周期智能体工作。它按递归语言模型的方式训练：通过",
-"Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as": "语言模型面对直截了当的有害请求可能会拒绝，但当攻击者把目标拆解到多个轮次、并根据模型此前的回复调整每一步追问时，往往就会作答。静态多轮安全数据集会逐渐偏离策略，因为"
+"Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as": "语言模型面对直截了当的有害请求可能会拒绝，但当攻击者把目标拆解到多个轮次、并根据模型此前的回复调整每一步追问时，往往就会作答。静态多轮安全数据集会逐渐偏离策略，因为",
+"Cinematic launch films and motion design from code, directed by your coding agent.": "用代码制作电影级发布影片与动态设计，由你的编程智能体导演。",
+"Skills for the Gemini API, SDK and model/agent interactions": "面向 Gemini API、SDK 与模型/智能体交互的技能包"
 }
