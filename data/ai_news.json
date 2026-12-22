@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-21 20:13",
- "updated_epoch": 1797855211,
+ "updated": "2026-12-22 08:14",
+ "updated_epoch": 1797898497,
  "models": [
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "name": "OpenAI: GPT-6.2 Cyber",
+   "provider": "openai",
+   "created": 1797888342,
+   "date": "2026-12-22",
+   "context": 1050000,
+   "price_in": 40.0,
+   "price_out": 200.0,
+   "desc": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+   "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+   "desc_zh": "GPT-6.2 Cyber 是 OpenAI 面向授权安全研究的推理模型。它可以帮助维护者审查代码、编写补丁，并验证修复是否解决了报告的漏洞。访问权限受限……"
+  },
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Anthropic: Claude Opus 5.6",
+   "provider": "anthropic",
+   "created": 1797877359,
+   "date": "2026-12-22",
+   "context": 1000000,
+   "price_in": 4.0,
+   "price_out": 20.0,
+   "desc": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+   "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+   "desc_zh": "Claude Opus 5.6 是 Anthropic 的旗舰模型，面向高难度的推理、编程与长周期智能体工作，是 Claude Opus 5.5 的继任者，价格不变。Anthropic 称其在编程方面有大幅提升，……"
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "provider": "anthropic",
+   "created": 1797877358,
+   "date": "2026-12-22",
+   "context": 1000000,
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "desc": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+   "desc_zh": "Claude Sonnet 5.6 是 Anthropic 的 Sonnet 级模型，面向高吞吐的编程、智能体与日常知识工作，是 Claude Sonnet 5.5 的继任者，每 token 价格不变。Anthropic 称它更加智能……"
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "provider": "subquadratic",
+   "created": 1797869677,
+   "date": "2026-12-22",
+   "context": 4194304,
+   "price_in": 0.05,
+   "price_out": 0.25,
+   "desc": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+   "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+   "desc_zh": "SubQ Savant 1.5 是 Subquadratic 的长上下文推理模型。它可以追踪整个代码库的依赖关系、回答关于大型文档集的问题，并多步调用工具来……"
+  },
   {
    "id": "prime-intellect/intellect-4",
    "name": "Prime Intellect: INTELLECT-4",
@@ -13,7 +65,7 @@
    "price_out": 0.4,
    "desc": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by ",
    "url": "https://openrouter.ai/prime-intellect/intellect-4",
-   "desc_zh": "INTELLECT-4 是 Prime Intellect 的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长周期智能体工作。它按递归语言模型的方式训练：通过"
+   "desc_zh": "INTELLECT-4 是 Prime Intellect 推出的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长时间运行的智能体任务。它以递归语言模型的方式训练：其行动方式是"
   },
   {
    "id": "meta/muse-glimmer-1.5",
@@ -105,77 +157,14 @@
    "desc": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
    "url": "https://openrouter.ai/google/lyria-4",
    "desc_zh": "完整歌曲的定价为每首 $0.10。Lyria 4 是 Google 的音乐生成模型，可通过 Gemini API 使用。可生成 48... 的完整歌曲（45 秒至 5 分钟）。"
-  },
-  {
-   "id": "juice/juice-1",
-   "name": "MagicPath: Juice 1",
-   "provider": "juice",
-   "created": 1797368414,
-   "date": "2026-12-16",
-   "context": 32000,
-   "price_in": 3.2,
-   "price_out": 17.6,
-   "desc": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
-   "url": "https://openrouter.ai/juice/juice-1",
-   "desc_zh": "Juice 1 是 MagicPath 推出的设计模型。给定描述页面的提示词，并可选择附带最多四张参考图像（例如截图或 logo），它会返回一个完整的..."
-  },
-  {
-   "id": "scaledown/toolcall-fast:free",
-   "name": "ScaleDown: Toolcall Fast (free)",
-   "provider": "scaledown",
-   "created": 1797356898,
-   "date": "2026-12-16",
-   "context": 100000,
-   "price_in": 0.0,
-   "price_out": 0.0,
-   "desc": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-   "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
-   "desc_zh": "Toolcall-Fast 与 ScaleDown Toolcall 采用相同的受限解码模型（CDM），但输入上限为 100k token，因此响应延迟更低。其可用工具被限制在您..."
-  },
-  {
-   "id": "deepseek/deepseek-v4.1-flash-1214",
-   "name": "DeepSeek V4.1 Flash 1214",
-   "provider": "deepseek",
-   "created": 1797250980,
-   "date": "2026-12-14",
-   "context": 1048576,
-   "price_in": 0.034,
-   "price_out": 0.6,
-   "desc": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-   "desc_zh": "DeepSeek V4.1 Flash 1214 是 DeepSeek 于 12 月 14 日发布的更新版本，面向编程智能体和电脑操作场景。它能够并行调用工具，因此智能体可以从相互独立的任务中收集结果..."
-  },
-  {
-   "id": "openai/gpt-6.3-astra",
-   "name": "OpenAI: GPT-6.3 Astra",
-   "provider": "openai",
-   "created": 1796996550,
-   "date": "2026-12-11",
-   "context": 1050000,
-   "price_in": 8.0,
-   "price_out": 40.0,
-   "desc": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
-   "url": "https://openrouter.ai/openai/gpt-6.3-astra",
-   "desc_zh": "GPT-6.3 Astra 是 OpenAI GPT-6.3 系列中的旗舰模型，专为最艰巨的工作而打造。它适用于智能体编程、前端与物理工程以及专业工作等场景，..."
   }
  ],
  "hf_models": [
   {
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "author": "deepseek-ai",
-   "likes": 4421,
-   "downloads": 134345,
-   "pipeline": "image-text-to-text",
-   "created": "2026-12-12T15:40:56.000Z",
-   "date": "2026-12-12",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-  },
-  {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "author": "mistralai",
-   "likes": 2084,
+   "likes": 2217,
    "downloads": 24547,
    "pipeline": "image-text-to-text",
    "created": "2026-12-16T13:29:19.000Z",
@@ -183,10 +172,21 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "author": "deepseek-ai",
+   "likes": 4531,
+   "downloads": 134345,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-12T15:40:56.000Z",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
    "id": "meta-models/Muse-Glimmer-1.5-30B",
    "name": "meta-models/Muse-Glimmer-1.5-30B",
    "author": "meta-models",
-   "likes": 1199,
+   "likes": 1315,
    "downloads": 24309,
    "pipeline": "image-text-to-text",
    "created": "2026-12-10T21:32:05.000Z",
@@ -197,7 +197,7 @@
    "id": "Qwen/Qwen4-35B-A3B",
    "name": "Qwen/Qwen4-35B-A3B",
    "author": "Qwen",
-   "likes": 11001,
+   "likes": 11103,
    "downloads": 455790,
    "pipeline": "image-text-to-text",
    "created": "2026-12-03T02:45:46.000Z",
@@ -208,7 +208,7 @@
    "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "author": "mistralai",
-   "likes": 769,
+   "likes": 810,
    "downloads": 6537,
    "pipeline": "image-text-to-text",
    "created": "2026-12-16T13:27:53.000Z",
@@ -216,10 +216,21 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
   },
   {
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "author": "nvidia",
+   "likes": 723,
+   "downloads": 7907,
+   "pipeline": "text-generation",
+   "created": "2026-12-18T05:31:50.000Z",
+   "date": "2026-12-18",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  },
+  {
    "id": "apple/FLiTo",
    "name": "apple/FLiTo",
    "author": "apple",
-   "likes": 680,
+   "likes": 761,
    "downloads": 0,
    "pipeline": "image-to-3d",
    "created": "2026-12-14T20:22:01.000Z",
@@ -230,7 +241,7 @@
    "id": "LoyalAI/loyal-6gb",
    "name": "LoyalAI/loyal-6gb",
    "author": "LoyalAI",
-   "likes": 671,
+   "likes": 728,
    "downloads": 302373,
    "pipeline": "text-generation",
    "created": "2026-12-16T02:51:33.000Z",
@@ -238,90 +249,139 @@
    "url": "https://huggingface.co/LoyalAI/loyal-6gb"
   },
   {
-   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "author": "nvidia",
-   "likes": 574,
-   "downloads": 7907,
-   "pipeline": "text-generation",
-   "created": "2026-12-18T05:31:50.000Z",
-   "date": "2026-12-18",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-  },
-  {
-   "id": "ACE-Music/ACE-Music-V1-Flash",
-   "name": "ACE-Music/ACE-Music-V1-Flash",
-   "author": "ACE-Music",
-   "likes": 1297,
-   "downloads": 12592,
-   "pipeline": "text-to-audio",
-   "created": "2026-12-11T04:24:00.000Z",
-   "date": "2026-12-11",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-  },
-  {
    "id": "Lightricks/LTX-2.5",
    "name": "Lightricks/LTX-2.5",
    "author": "Lightricks",
-   "likes": 16585,
+   "likes": 16676,
    "downloads": 3497587,
    "pipeline": "image-to-video",
    "created": "2026-07-23T07:55:24.000Z",
    "date": "2026-07-23",
    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+  },
+  {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "author": "ACE-Music",
+   "likes": 1324,
+   "downloads": 12592,
+   "pipeline": "text-to-audio",
+   "created": "2026-12-11T04:24:00.000Z",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   }
  ],
  "official": [
   {
    "source": "OpenAI",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "date": "2026-12-18",
-   "time": "2026-12-18 16:00",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "title_zh": "我们如何打造 ChatGPT 中的 Intelligent UI"
+   "title": "Introducing OpenAI Voyager",
+   "date": "2026-12-21",
+   "time": "2026-12-21 22:00",
+   "url": "https://openai.com/index/voyager",
+   "title_zh": "OpenAI Voyager 发布"
   },
   {
    "source": "OpenAI",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "date": "2026-12-18",
-   "time": "2026-12-18 16:00",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "title_zh": "推出 GPT-Live-1.2，支持全双工视频"
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "date": "2026-12-21",
+   "time": "2026-12-21 14:00",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "title_zh": "GPT-Ada 帮助物理学家在数十年难题上取得进展"
   },
   {
    "source": "OpenAI",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "date": "2026-12-18",
-   "time": "2026-12-18 08:00",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "title_zh": "一家小型财富管理公司如何让 ChatGPT、Codex 和 dots 派上用场"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "date": "2026-12-17",
-   "time": "2026-12-17 04:03",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "date": "2026-12-17",
-   "time": "2026-12-17 00:00",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "date": "2026-12-16",
-   "time": "2026-12-16 02:01",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "title_zh": "Lyria 4：将音乐生成演进为协同创作"
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "date": "2026-12-21",
+   "time": "2026-12-21 08:00",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title_zh": "GPT‑6.2 Cyber 及 Daybreak 中的网络安全关键模型发布"
   }
  ],
  "modelsdev": [
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "provider": "kilo",
+   "date": "2026-12-21",
+   "created": 1797825600,
+   "context": 1000000,
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "desc": "Claude Sonnet 5.6 is Anthropic's Sonnet model for everyday coding and knowledge work, with a 1M-token context window, adaptive thinking with adjustable effort, tool use, structured outputs, and image and PDF input.",
+   "url": "https://models.dev/models/anthropic/claude-sonnet-5.6",
+   "source": "models.dev",
+   "desc_zh": "Claude Sonnet 5.6 是 Anthropic 的 Sonnet 模型，面向日常编程与知识工作，具备 1M token 上下文窗口、强度可调的自适应思考、工具调用、结构化输出，以及图像与 PDF 输入。"
+  },
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Claude Opus 5.6",
+   "provider": "openrouter",
+   "date": "2026-12-21",
+   "created": 1797825600,
+   "context": 1000000,
+   "price_in": 4.0,
+   "price_out": 20.0,
+   "desc": "Flagship Claude model for deep reasoning, coding, and long-horizon agents",
+   "url": "https://models.dev/models/anthropic/claude-opus-5.6",
+   "source": "models.dev",
+   "desc_zh": "旗舰 Claude 模型，面向深度推理、编程与长周期智能体"
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Claude Sonnet 5.6",
+   "provider": "openrouter",
+   "date": "2026-12-21",
+   "created": 1797825600,
+   "context": 1000000,
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "desc": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
+   "url": "https://models.dev/models/anthropic/claude-sonnet-5.6",
+   "source": "models.dev",
+   "desc_zh": "均衡型 Claude 模型，面向编程、分析、智能体工作流与成本控制"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast",
+   "provider": "kilo",
+   "date": "2026-12-21",
+   "created": 1797825600,
+   "context": 1048576,
+   "price_in": 0.375,
+   "price_out": 1.5,
+   "desc": "DeepSeek V4.1 Flash 1214 Ultrafast serves the December 14, 2026 update of DeepSeek V4.1 Flash on an accelerated serverless endpoint. It supports text and image input, configurable reasoning, tool calling, structured outp",
+   "url": "https://models.dev/models/deepseek/deepseek-v4.1-flash-1214-ultrafast",
+   "source": "models.dev",
+   "desc_zh": "DeepSeek V4.1 Flash 1214 Ultrafast 在加速的无服务器端点上提供 2026 年 12 月 14 日更新版 DeepSeek V4.1 Flash。它支持文本与图像输入、可配置推理、工具调用、结构化输"
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "SubQ Savant 1.5",
+   "provider": "openrouter",
+   "date": "2026-12-21",
+   "created": 1797825600,
+   "context": 4194304,
+   "price_in": 0.05,
+   "price_out": 0.25,
+   "desc": "Multimodal reasoning model for visual analysis, planning, and tool use",
+   "url": "https://models.dev/models/subquadratic/subq-savant-1.5",
+   "source": "models.dev",
+   "desc_zh": "用于视觉分析、规划与工具使用的多模态推理模型"
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "provider": "kilo",
+   "date": "2026-12-21",
+   "created": 1797825600,
+   "context": 4194304,
+   "price_in": 0.05,
+   "price_out": 0.25,
+   "desc": "SubQ Savant 1.5 is Subquadratic's long-context reasoning model. It reads up to 4,194,304 tokens in one request, always reasons before it answers, and supports tool calling, JSON schema structured outputs, and image input",
+   "url": "https://models.dev/models/subquadratic/subq-savant-1.5",
+   "source": "models.dev",
+   "desc_zh": "SubQ Savant 1.5 是 Subquadratic 的长上下文推理模型。它单次请求可读取多达 4,194,304 个 token，总是先推理再回答，并支持工具调用、JSON schema 结构化输出与图像输入"
+  },
   {
    "id": "glm-5.3-fast",
    "name": "GLM-5.3 Fast",
@@ -351,6 +411,20 @@
    "desc_zh": "多模态 Kimi 模型，1M token 上下文窗口、常开推理，面向编程、3D 创作与金融研究"
   },
   {
+   "id": "prime-intellect/intellect-4",
+   "name": "INTELLECT-4",
+   "provider": "openrouter",
+   "date": "2026-12-19",
+   "created": 1797652800,
+   "context": 1048576,
+   "price_in": 0.1,
+   "price_out": 0.4,
+   "desc": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
+   "url": "https://models.dev/models/prime-intellect/intellect-4",
+   "source": "models.dev",
+   "desc_zh": "推理模型，面向审慎分析、多步问题求解与工具使用"
+  },
+  {
    "id": "prime-intellect/intellect-4:free",
    "name": "INTELLECT-4 (free)",
    "provider": "openrouter",
@@ -363,112 +437,94 @@
    "url": "https://models.dev/models/prime-intellect/intellect-4:free",
    "source": "models.dev",
    "desc_zh": "免费服务商通道，适合实验、演示与对成本敏感的聊天负载"
-  },
-  {
-   "id": "prime-intellect/intellect-4:free",
-   "name": "Prime Intellect: INTELLECT-4 (free)",
-   "provider": "kilo",
-   "date": "2026-12-19",
-   "created": 1797652800,
-   "context": 1048576,
-   "price_in": 0.0,
-   "price_out": 0.0,
-   "desc": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by ",
-   "url": "https://models.dev/models/prime-intellect/intellect-4:free",
-   "source": "models.dev",
-   "desc_zh": "INTELLECT-4 是 Prime Intellect 的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长周期智能体工作。它按递归语言模型的方式训练：通过"
-  },
-  {
-   "id": "google/gemini-4-helium",
-   "name": "Gemini Helium",
-   "provider": "nano-gpt",
-   "date": "2026-12-18",
-   "created": 1797566400,
-   "context": 1048576,
-   "price_in": 1.5,
-   "price_out": 7.5,
-   "desc": "Gemini Helium accepts text, images, audio, video and documents (PDF, Office and OpenDocument). Video processing defaults to automatic. It supports function calling, structured text output and five thinking levels. Input,",
-   "url": "https://models.dev/models/google/gemini-4-helium",
-   "source": "models.dev",
-   "desc_zh": "Gemini Helium 可接收文本、图像、音频、视频和文档（PDF、Office 和 OpenDocument）。视频处理默认为自动模式。支持函数调用、结构化文本输出和五档思考等级。输入、"
-  },
-  {
-   "id": "google-ai-studio/gemini-helium",
-   "name": "Gemini Helium (Google AI Studio)",
-   "provider": "llmgateway-providers",
-   "date": "2026-12-18",
-   "created": 1797566400,
-   "context": 1048576,
-   "price_in": 1.5,
-   "price_out": 7.5,
-   "desc": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
-   "url": "https://models.dev/models/google-ai-studio/gemini-helium",
-   "source": "models.dev",
-   "desc_zh": "Google 快速高效的 Gemini 模型，面向高吞吐负载、并行子智能体与日常编程，提供五档思考等级与 1M token 上下文窗口"
-  },
-  {
-   "id": "google-vertex/gemini-helium",
-   "name": "Gemini Helium (Google Vertex AI)",
-   "provider": "llmgateway-providers",
-   "date": "2026-12-18",
-   "created": 1797566400,
-   "context": 1048576,
-   "price_in": 1.5,
-   "price_out": 7.5,
-   "desc": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
-   "url": "https://models.dev/models/google-vertex/gemini-helium",
-   "source": "models.dev",
-   "desc_zh": "Google 快速高效的 Gemini 模型，面向高吞吐负载、并行子智能体与日常编程，提供五档思考等级与 1M token 上下文窗口"
-  },
-  {
-   "id": "~google/gemini-helium-latest",
-   "name": "Gemini Helium Latest",
-   "provider": "openrouter",
-   "date": "2026-12-18",
-   "created": 1797566400,
-   "context": 1048576,
-   "price_in": 1.5,
-   "price_out": 7.5,
-   "desc": "Gemini multimodal model for text, image, audio, video, and document tasks",
-   "url": "https://models.dev/models/~google/gemini-helium-latest",
-   "source": "models.dev",
-   "desc_zh": "用于文本、图像、音频、视频和文档任务的 Gemini 多模态模型"
-  },
-  {
-   "id": "google/gemini-helium",
-   "name": "Google: Gemini Helium",
-   "provider": "kilo",
-   "date": "2026-12-18",
-   "created": 1797566400,
-   "context": 1048576,
-   "price_in": 1.5,
-   "price_out": 7.5,
-   "desc": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
-   "url": "https://models.dev/models/google/gemini-helium",
-   "source": "models.dev",
-   "desc_zh": "Gemini Helium 是 Google 继 Gemini Hydrogen 之后的新一代模型，可接收文本、图像、音频、PDF 和视频并生成文本，支持推理、函数调用、JSON Schema 输出和 Google Search。"
-  },
-  {
-   "id": "~google/gemini-helium-latest",
-   "name": "Google: Gemini Helium Latest",
-   "provider": "kilo",
-   "date": "2026-12-18",
-   "created": 1797566400,
-   "context": 1048576,
-   "price_in": 1.5,
-   "price_out": 7.5,
-   "desc": "This model always redirects to the latest model in the Gemini Helium family. This alias currently points to Google: Gemini Helium (`google/gemini-helium`).",
-   "url": "https://models.dev/models/~google/gemini-helium-latest",
-   "source": "models.dev",
-   "desc_zh": "该模型始终指向 Gemini Helium 系列的最新模型。此别名当前指向 Google: Gemini Helium（`google/gemini-helium`）。"
   }
  ],
  "papers": [
   {
+   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+   "summary": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summat",
+   "published": "2026-12-16T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29654.png",
+   "url": "https://huggingface.co/papers/2612.29654",
+   "title_zh": "无除法结式、全密度模子集和与椭圆曲线上的代数合冲",
+   "summary_zh": "我们将不变式门控的多模型发现与裸内核 Lean 4.37.0 验证（11 个独立的零导入模块、2,032 条机器验证定理）相结合，在符号计算、子集和算法、椭圆曲线求和等领域确立了六项结果"
+  },
+  {
+   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+   "summary": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long",
+   "published": "2026-12-16T19:00:00.000Z",
+   "upvotes": 3,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29781.png",
+   "url": "https://huggingface.co/papers/2612.29781",
+   "title_zh": "失忆式编排：小 token 预算下的多模型智能体数学发现",
+   "summary_zh": "当前的自主研究系统有两种设计：单模型扩展思考，每个问题运行一条持续数小时的连续推理轨迹；或上下文工程化的多智能体循环，在轮次间传递不断增长的叙事摘要。我们审计了 809 条长"
+  },
+  {
+   "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+   "summary": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, lo",
+   "published": "2026-12-04T19:00:00.000Z",
+   "upvotes": 8,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.08468.png",
+   "url": "https://huggingface.co/papers/2612.08468",
+   "title_zh": "用小型视觉语言模型实现隐私保护的视频理解",
+   "summary_zh": "视觉语言模型（VLM）的最新进展使智能家居系统能够理解人类活动。协同推理通过将设备端的嵌入发送到云端，使原始视频保留在本地。然而，这种嵌入仍可能泄露身份、位"
+  },
+  {
+   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+   "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, vid",
+   "published": "2026-12-17T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31221.png",
+   "url": "https://huggingface.co/papers/2612.31221",
+   "title_zh": "jina-embeddings-v5.1-omni：跨任务与模态提升嵌入质量",
+   "summary_zh": "我们推出 jina-embeddings-v5.1-omni-nano（0.95B 参数）与 jina-embeddings-v5.1-omni-small（1.56B）两款全模态嵌入模型，面向文本、图像、文档、视频与音频。我们在涵盖文本、图像、音频、视"
+  },
+  {
+   "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+   "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometri",
+   "published": "2026-12-13T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22925.png",
+   "url": "https://huggingface.co/papers/2612.22925",
+   "title_zh": "GenMap：用视频生成先验扩展前馈式 3D 重建",
+   "summary_zh": "大多数多视图前馈式 3D 重建模型都建立在通过自蒸馏预训练的图像编码器（如 DINO）之上。我们表明，视频扩散模型为扩展 3D 重建提供了更强的基础，在几何方面带来更大提升"
+  },
+  {
+   "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+   "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministi",
+   "published": "2026-12-17T13:59:58.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29448.png",
+   "url": "https://huggingface.co/papers/2612.29448",
+   "title_zh": "RankGPO：通过列表式排序高效对齐视频流模型的奖励",
+   "summary_zh": "组相对策略优化（GRPO）推动了大语言模型对齐的显著进展，但将其扩展到视频扩散模型仍是严重瓶颈。最高效的视频采样器是建立在确定性之上的流匹配模型"
+  },
+  {
+   "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+   "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-",
+   "published": "2026-12-17T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04365.png",
+   "url": "https://huggingface.co/papers/2612.04365",
+   "title_zh": "点草成金：少量合成推导即可提升指令微调模型的推理能力",
+   "summary_zh": "合成指令微调数据通常由另一个语言模型编写。我们研究相反的极端：由短程序编写的多跳演绎问题与解答，其正确性由构造保证，且不包含任何世界知识。替换 5-"
+  },
+  {
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+   "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from reco",
+   "published": "2026-12-17T19:00:00.000Z",
+   "upvotes": 2,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31328.png",
+   "url": "https://huggingface.co/papers/2612.31328",
+   "title_zh": "SOLO：从离线智能体交互中进行自监督同策略强化学习",
+   "summary_zh": "在线强化学习（RL）推动了大语言模型（LLM）智能体的进展，但构建和运行能忠实模拟真实工作流的 RL 环境已成为瓶颈。我们提出 SOLO，一个基于记录的同策略 RL 框架"
+  },
+  {
    "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
    "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this,",
    "published": "2026-12-15T19:00:00.000Z",
-   "upvotes": 5,
+   "upvotes": 9,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25872.png",
    "url": "https://huggingface.co/papers/2612.25872",
    "title_zh": "权重空间编程能否取代 GRPO 用于 LLM 后训练？",
@@ -478,156 +534,76 @@
    "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
    "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-s",
    "published": "2026-12-17T19:00:00.000Z",
-   "upvotes": 2,
+   "upvotes": 3,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.30317.png",
    "url": "https://huggingface.co/papers/2612.30317",
    "title_zh": "语言模型预训练中的种子噪声核算：从检查点离散度到代理配方排名",
    "summary_zh": "小规模语言模型预训练常被用来指导十亿级参数模型的配方与架构选择，但省成本的捷径往往掩盖了随机种子噪声。要把真实收益与种子噪声区分开，取决于三个递进的问题：跨种"
-  },
-  {
-   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-   "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers a",
-   "published": "2026-12-17T19:00:00.000Z",
-   "upvotes": 2,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.30467.png",
-   "url": "https://huggingface.co/papers/2612.30467",
-   "title_zh": "权重平均会悄然丢弃独有知识：语言模型合并中的保留与分配",
-   "summary_zh": "微调语言模型的权重平均，真的能融合每个父模型的专长知识吗？还是只保留共享能力，同时悄悄抹除各分支独有的事实？我们探究了这种保留不对称性，其中平坦的损失屏障"
-  },
-  {
-   "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-   "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces.",
-   "published": "2026-12-17T19:00:00.000Z",
-   "upvotes": 3,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.30946.png",
-   "url": "https://huggingface.co/papers/2612.30946",
-   "title_zh": "CoTWatch：用作思维链监控器的激活预言机",
-   "summary_zh": "激活预言机（AO）是训练来回答关于模型激活的自然语言问题的模型。本文探究激活预言机在多大程度上适合用作思维链（CoT）监控器，以标记潜在危险的推理轨迹。"
-  },
-  {
-   "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
-   "summary": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequenc",
-   "published": "2026-12-17T19:00:00.000Z",
-   "upvotes": 0,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.30465.png",
-   "url": "https://huggingface.co/papers/2612.30465",
-   "title_zh": "面向自回归图像生成的空间金字塔视觉表征学习",
-   "summary_zh": "自回归图像生成依赖两个耦合的组件：视觉 token 表征与 token 分布建模。许多现有分词器通过单尺度网格保持空间对应关系，或用扁平序列聚合全局信息"
-  },
-  {
-   "title": "Cloning Atari Worlds: Learning Games in the Weights",
-   "summary": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), ",
-   "published": "2026-12-17T19:00:00.000Z",
-   "upvotes": 3,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13841.png",
-   "url": "https://huggingface.co/papers/2612.13841",
-   "title_zh": "克隆 Atari 世界：在权重中学习游戏",
-   "summary_zh": "世界模型能否把 Atari 游戏足够忠实地克隆进自己的权重，以取代原始模拟器？这样的克隆能把交互数据变成可复用的环境，用于持续游玩与策略学习。我们提出 Cloning Atari Worlds（Claws），"
-  },
-  {
-   "title": "Can Video Generation Models Really Learn to Reason?",
-   "summary": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-tra",
-   "published": "2026-12-11T19:00:00.000Z",
-   "upvotes": 38,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.19990.png",
-   "url": "https://huggingface.co/papers/2612.19990",
-   "title_zh": "视频生成模型真的能学会推理吗？",
-   "summary_zh": "近期研究表明，预训练的视频生成模型已具备视觉推理潜力，并通过后训练来发展可泛化的推理能力。但一个核心问题仍在：视频生成模型真的能通过后训练学会推理吗"
-  },
-  {
-   "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-   "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh verti",
-   "published": "2026-12-16T19:00:00.000Z",
-   "upvotes": 5,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29558.png",
-   "url": "https://huggingface.co/papers/2612.29558",
-   "title_zh": "ActionMeshV2：面向长时 4D 生成的自监督 3D 形状分解",
-   "summary_zh": "让 3D 资产动起来，改变的应是它如何运动，而非它是什么。然而近期的前馈式视频转 4D 方法，要么在每一帧重新生成资产的 3D 潜变量——成本高昂且形状会退化，要么只生成针对网格顶点的运动"
-  },
-  {
-   "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
-   "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, maki",
-   "published": "2026-12-17T19:00:00.000Z",
-   "upvotes": 1,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31059.png",
-   "url": "https://huggingface.co/papers/2612.31059",
-   "title_zh": "ExecWorld：通过任务执行反馈从具身视频构建可仿真的世界模型",
-   "summary_zh": "多模态 LLM 智能体为从具身操作视频构建可仿真世界提供了一条有前景的路径，方式是通过代码合成。然而现有智能体主要依赖视觉检查、缺乏依据的自我评估或粗糙的执行信号，使"
-  },
-  {
-   "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-   "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous t",
-   "published": "2026-12-17T19:00:00.000Z",
-   "upvotes": 29,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31262.png",
-   "url": "https://huggingface.co/papers/2612.31262",
-   "title_zh": "PrimePCB：自主智能体能否实现电路板的物理设计闭环？",
-   "summary_zh": "自主智能体在软件代码与符号推理上日益娴熟，但合成物理硬件仍是一道未跨越的鸿沟。真实的印刷电路板（PCB）要求智能体同时处理离散的空间布局与连续的"
   }
  ],
  "leaderboard": [
   {
+   "name": "Claude Opus 5.6 Max, Default Fallback",
+   "score": 65.0,
+   "cost": "$11.56",
+   "time": "--",
+   "latency": "--",
+   "context": "1M"
+  },
+  {
    "name": "Claude Fable 5.2 Max, Default Fallback",
    "score": 62.0,
    "cost": "$32.63",
-   "time": "50.6",
-   "latency": "238.51",
+   "time": "51.1",
+   "latency": "230.00",
    "context": "1M"
   },
   {
    "name": "GPT-6.3 Astra Max",
    "score": 61.0,
    "cost": "$8.06",
-   "time": "15.9",
-   "latency": "157.96",
+   "time": "16.3",
+   "latency": "150.19",
+   "context": "1M"
+  },
+  {
+   "name": "Claude Sonnet 5.6 Max, Default Fallback",
+   "score": 59.0,
+   "cost": "$7.89",
+   "time": "--",
+   "latency": "--",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Neon Xhigh",
    "score": 59.0,
    "cost": "$7.52",
-   "time": "20.1",
-   "latency": "54.70",
-   "context": "1M"
-  },
-  {
-   "name": "Claude Opus 5.5 Max, Default Fallback",
-   "score": 55.0,
-   "cost": "$12.22",
-   "time": "28.3",
-   "latency": "350.21",
+   "time": "20.3",
+   "latency": "53.86",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Carbon High",
    "score": 55.0,
    "cost": "$8.80",
-   "time": "23.8",
-   "latency": "63.08",
+   "time": "24.4",
+   "latency": "62.88",
    "context": "1M"
   },
   {
    "name": "Gemini Helium Xhigh",
    "score": 55.0,
    "cost": "$3.80",
-   "time": "11.4",
-   "latency": "26.23",
+   "time": "11.5",
+   "latency": "25.18",
    "context": "1M"
   },
   {
    "name": "GPT-6.2 Sol Max",
    "score": 54.0,
    "cost": "$1.14",
-   "time": "11.1",
-   "latency": "96.65",
-   "context": "1M"
-  },
-  {
-   "name": "Claude Sonnet 5.5 Max, Default Fallback",
-   "score": 52.0,
-   "cost": "$12.25",
-   "time": "37.9",
-   "latency": "249.88",
+   "time": "11.4",
+   "latency": "93.34",
    "context": "1M"
   },
   {
@@ -635,15 +611,15 @@
    "score": 50.0,
    "cost": "$3.61",
    "time": "13.3",
-   "latency": "36.43",
+   "latency": "36.19",
    "context": "1M"
   },
   {
    "name": "GPT-6.1 Terra Max",
    "score": 47.0,
    "cost": "$1.08",
-   "time": "18.3",
-   "latency": "208.00",
+   "time": "18.8",
+   "latency": "201.05",
    "context": "1M"
   },
   {
@@ -658,8 +634,8 @@
    "name": "Kimi K3.1 Pro",
    "score": 43.0,
    "cost": "$4.59",
-   "time": "37.0",
-   "latency": "143.43",
+   "time": "37.4",
+   "latency": "138.77",
    "context": "1M"
   }
  ],
@@ -669,7 +645,7 @@
    "url": "https://github.com/BitterSecurity/Decepticon",
    "desc": "Autonomous Hacking Agent for Red Team",
    "lang": "Python",
-   "stars_week": "9,491 stars this week",
+   "stars_week": "8,514 stars this week",
    "desc_zh": "用于红队的自主入侵智能体"
   },
   {
@@ -677,7 +653,7 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars_week": "4,287 stars this week",
+   "stars_week": "6,203 stars this week",
    "desc_zh": "用代码制作电影级发布影片与动态设计，由你的编程智能体导演。"
   },
   {
@@ -685,7 +661,7 @@
    "url": "https://github.com/openai/plugins",
    "desc": "OpenAI Plugins",
    "lang": "JavaScript",
-   "stars_week": "3,746 stars this week",
+   "stars_week": "3,891 stars this week",
    "desc_zh": "OpenAI 插件"
   },
   {
@@ -693,7 +669,7 @@
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
    "lang": "HTML",
-   "stars_week": "4,495 stars this week",
+   "stars_week": "4,857 stars this week",
    "desc_zh": "从 vibe coding 到智能体工程——熟能生巧，练就完美的 Claude"
   },
   {
@@ -701,7 +677,7 @@
    "url": "https://github.com/google-gemini/gemini-skills",
    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
    "lang": "Python",
-   "stars_week": "2,090 stars this week",
+   "stars_week": "2,247 stars this week",
    "desc_zh": "面向 Gemini API、SDK 与模型/智能体交互的技能包"
   },
   {
@@ -709,7 +685,7 @@
    "url": "https://github.com/deepseek-ai/3FS",
    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "lang": "C++",
-   "stars_week": "419 stars this week",
+   "stars_week": "830 stars this week",
    "desc_zh": "一款高性能分布式文件系统，专为应对 AI 训练与推理负载的挑战而设计。"
   },
   {
@@ -717,7 +693,7 @@
    "url": "https://github.com/mattpocock/skills",
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars_week": "7,773 stars this week",
+   "stars_week": "7,815 stars this week",
    "desc_zh": "面向真正工程师的 Skills。直接来自我的 .agents 目录。"
   },
   {
@@ -725,80 +701,59 @@
    "url": "https://github.com/magnitudedev/magnitude",
    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "lang": "Rust",
-   "stars_week": "4,510 stars this week",
+   "stars_week": "4,335 stars this week",
    "desc_zh": "开源推理引擎，将模型分布到你的 GPU、内存和 SSD 上，使其能在普通 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel，或仅用 CPU。"
   }
  ],
  "news": [
   {
    "source": "量子位",
-   "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-   "url": "https://www.qbitai.com/2026/12/518200.html",
-   "time": "2026-12-20 21:21",
-   "title_zh": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027"
+   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+   "url": "https://www.qbitai.com/2026/12/518444.html",
+   "time": "2026-12-22 02:42",
+   "title_zh": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027"
   },
   {
    "source": "量子位",
-   "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-   "url": "https://www.qbitai.com/2026/12/518186.html",
-   "time": "2026-12-20 21:10",
-   "title_zh": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！"
+   "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+   "url": "https://www.qbitai.com/2026/12/518393.html",
+   "time": "2026-12-22 02:26",
+   "title_zh": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "time": "2026-12-21 22:00",
+   "title_zh": "OpenAI Voyager 发布"
   },
   {
    "source": "量子位",
-   "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-   "url": "https://www.qbitai.com/2026/12/518072.html",
-   "time": "2026-12-20 20:53",
-   "title_zh": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车"
+   "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+   "url": "https://www.qbitai.com/2026/12/518369.html",
+   "time": "2026-12-21 18:55",
+   "title_zh": "AI圈爆火的Coding Video，LibTV100积分一条无限玩"
   },
   {
    "source": "量子位",
-   "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-   "url": "https://www.qbitai.com/2026/12/518024.html",
-   "time": "2026-12-20 20:47",
-   "title_zh": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速"
+   "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+   "url": "https://www.qbitai.com/2026/12/518337.html",
+   "time": "2026-12-21 18:35",
+   "title_zh": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方"
   },
   {
    "source": "OpenAI",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "time": "2026-12-18 19:30",
-   "title_zh": "保持在环：衡量人类对智能体介导的 AI 研究的监督"
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "time": "2026-12-21 14:00",
+   "title_zh": "GPT-Ada 帮助物理学家在数十年难题上取得进展"
   },
   {
    "source": "OpenAI",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "time": "2026-12-18 16:00",
-   "title_zh": "我们如何打造 ChatGPT 中的 Intelligent UI"
-  },
-  {
-   "source": "OpenAI",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "time": "2026-12-18 16:00",
-   "title_zh": "推出 GPT-Live-1.2，支持全双工视频"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "time": "2026-12-17 04:03",
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "time": "2026-12-17 00:00",
-   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "time": "2026-12-16 02:01",
-   "title_zh": "Lyria 4：将音乐生成演进为协同创作"
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "time": "2026-12-21 13:44",
+   "title_zh": "下一代游戏开发"
   }
  ]
 }
