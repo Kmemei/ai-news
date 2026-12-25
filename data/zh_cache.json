@@ -344,5 +344,21 @@
 "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence": "Memor：为空间智能扩展灵活的记忆解码",
 "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry": "空间智能模型大多按任务逐个构建，但它们共享同一种计算：将图像编码为潜在的场景记忆并将其读出。由于许多这类任务依赖相机运动与度量 3D 结构，我们提出问题：位姿与几何能否…",
 "\"Vibe-Trading: Your Personal Trading Agent\"": "「Vibe-Trading：你的个人交易智能体」",
-"A Sonnet for Another Machine": "给另一台机器的十四行诗"
+"A Sonnet for Another Machine": "给另一台机器的十四行诗",
+"Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token contex": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文",
+"Kimi K3.1 Pro post-trained with abliteration and reinforcement learning for cybersecurity tasks": "Kimi K3.1 Pro 经去拒绝化（abliteration）与强化学习后训练，面向网络安全任务",
+"Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness": "把异步 RL 做对：先平衡节点，再谈限制陈旧度",
+"Polyphase Looped Language Models": "多相位循环语言模型",
+"Neural Cellular Automata for Combinatorial Optimization": "用于组合优化的神经元胞自动机",
+"OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild": "OmniSpeak：真实场景中说话人「谁、在哪、何时」的整体定位",
+"What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026": "访问中的 utm_source=chatgpt.com 能证明什么？2026 年 12 月对单个站点的测量",
+"Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training": "你的 LLM 真的遗忘了吗？测量 LLM 后训练期间的事实回忆",
+"B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems": "B2B-Parts-Rec：研究企业间（B2B）推荐问题的新数据集",
+"Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_": "解耦式异步 RL（Async RL）将训练与 rollout 分配到专用 GPU 节点，以减少 LLM 后训练中的 GPU 空闲时间。陈旧数据如何影响稳定性仍不清楚。已有工作聚焦于最大权重陈旧度（W_）等上界",
+"A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent s": "语言模型可视为一种潜变量模型：从上下文推断潜状态，再据此解码下一个 token。循环语言模型以循环作为这种推断的归纳偏置，将一组层反复作用于潜状态",
+"Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space ": "求解图上组合优化问题的常用启发式方法，如贪心下降、模拟退火和基于 Langevin 的采样器，往往依赖局部搜索与采样。这些方法用人工设计的规则来探索解空间",
+"Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unifi": "主动说话人检测（ASD）从预先提取的人脸轨迹判断说话活动，主动说话人定位（ASL）则通过级联的检测、跟踪与分类流水线进一步定位说话人。我们提出 OmniSpeak，一个统一的",
+"Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed ": "公开资料把访问中的地址标签 utm_source=chatgpt.com 视为 ChatGPT 引用了该页面的标志，或链接来自 ChatGPT 回答的证据。我们在固定条件下测试了 ChatGPT 是否会给其展示的链接添加该标签",
+"Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual know": "后训练塑造 LLM 的行为，例如使模型与用户偏好对齐，并通过长推理轨迹扩展测试时计算。后训练虽很少教会模型新的世界知识，却可能导致事实知识的遗忘",
+"Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain ": "推荐系统（RS）研究几乎完全由企业对消费者（B2C）基准主导，如电子商务和媒体流，部分原因是这些领域有大量公开数据集。而企业间（B2B）领域"
 }
