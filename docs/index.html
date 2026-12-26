@@ -125,7 +125,7 @@ footer a{color:var(--muted)}
       <h1>AI 前沿雷达<span class="dot">.</span></h1>
       <p>新模型发布 · AI 技术 · 评测排行 · 热门项目 · 快讯 — 自动抓取公开来源，每天更新</p>
     </div>
-    <div class="chip-updated"><i></i>更新于 2026-12-25 20:13</div>
+    <div class="chip-updated"><i></i>更新于 2026-12-26 08:15</div>
   </div>
 </header>
 <nav class="tabs"><div class="inner">
@@ -137,7 +137,7 @@ footer a{color:var(--muted)}
   <div class="stat"><b>12</b><span>榜单条目</span></div>
   <div class="stat"><b>10</b><span>今日热门论文</span></div>
   <div class="stat"><b>8</b><span>本周热门项目</span></div>
-  <div class="stat"><b>7</b><span>条快讯</span></div>
+  <div class="stat"><b>10</b><span>条快讯</span></div>
 </div>
 
 <section id="models">
@@ -146,6 +146,12 @@ footer a{color:var(--muted)}
     <button class="on" data-f="all">全部</button><button data-f="or">OpenRouter</button><button data-f="hf">Hugging Face</button><button data-f="md">models.dev</button><button data-f="official">官方公告</button>
   </div>
   <div class="grid3" id="modelGrid">
+<a class="card" data-src="or" href="https://openrouter.ai/moonshotai/kimi-k3.2-flash" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">moonshotai</span><span class="srcs"><span class="chip srcdot">OpenRouter</span><span class="chip new">新</span></span></div>
+  <div class="modelname">MoonshotAI: Kimi K3.2 Flash</div>
+  <p class="desc">Kimi K3.2 Flash 是 Moonshot AI 推出的快速、高性价比多模态推理模型，也是 Kimi 家族的首个 Flash 档位。适用于高吞吐量和对延迟敏感的工作...</p>
+  <div class="meta"><span>上下文 <b>1M</b></span><span>输入 <b>$0.3</b></span><span>输出 <b>$1.20</b></span></div>
+</a>
 <a class="card" data-src="or" href="https://openrouter.ai/tencent/hy4.1-flash" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">tencent</span><span class="srcs"><span class="chip srcdot">OpenRouter</span><span class="chip new">新</span></span></div>
   <div class="modelname">Tencent: Hy4.1 flash</div>
@@ -179,7 +185,7 @@ footer a{color:var(--muted)}
 <a class="card" data-src="or" href="https://openrouter.ai/prime-intellect/intellect-4" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">prime-intellect</span><span class="srcs"><span class="chip srcdot">OpenRouter</span><span class="dates">2026-12-19</span></span></div>
   <div class="modelname">Prime Intellect: INTELLECT-4</div>
-  <p class="desc">INTELLECT-4 是 Prime Intellect 推出的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长时间运行的智能体任务。它以递归语言模型的方式训练：其行动方式是</p>
+  <p class="desc">INTELLECT-4 是 Prime Intellect 的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长周期智能体工作。它按递归语言模型的方式训练：通过</p>
   <div class="meta"><span>上下文 <b>1M</b></span><span>输入 <b>$0.1</b></span><span>输出 <b>$0.4</b></span></div>
 </a>
 <a class="card" data-src="or" href="https://openrouter.ai/meta/muse-glimmer-1.5" target="_blank" rel="noopener">
@@ -212,71 +218,77 @@ footer a{color:var(--muted)}
   <p class="desc">Mistral 5 Nano（又名 NemoChonk）是 Mistral AI 的前沿多模态模型（支持文本与图像输入），面向延迟敏感场景下的推理、编程与智能体工作负载，提供……</p>
   <div class="meta"><span>上下文 <b>1M</b></span><span>输入 <b>$0.042</b></span><span>输出 <b>$0.12</b></span></div>
 </a>
-<a class="card" data-src="or" href="https://openrouter.ai/nex-agi/nex-ic" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">nex-agi</span><span class="srcs"><span class="chip srcdot">OpenRouter</span><span class="dates">2026-12-17</span></span></div>
-  <div class="modelname">Nex AGI: Nex-IC</div>
-  <p class="desc">Nex-IC 是 Nex-AGI 推出的多模态智能体模型，基于 DeepSeek-V4.1-Flash-1017，面向半导体行业打造。它专为在长程工作流中驱动电路仿真器和 EDA 工具而设计，支持模拟电路</p>
-  <div class="meta"><span>上下文 <b>262K</b></span><span>输入 <b>$0.6</b></span><span>输出 <b>$2.40</b></span></div>
-</a>
 <a class="card" data-src="hf" href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">meta-models</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-10</span></span></div>
   <div class="modelname">Muse-Glimmer-1.5-30B</div>
   <p class="desc">图文理解 · 开源权重</p>
-  <div class="meta"><span>点赞 <b>1861</b></span><span>下载 <b>54,301</b></span></div>
+  <div class="meta"><span>点赞 <b>1926</b></span><span>下载 <b>64,525</b></span></div>
 </a>
 <a class="card" data-src="hf" href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">mistralai</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-16</span></span></div>
   <div class="modelname">NemoChonk-Nano-95B-A7B-Preview</div>
   <p class="desc">图文理解 · 开源权重</p>
-  <div class="meta"><span>点赞 <b>2724</b></span><span>下载 <b>38,728</b></span></div>
-</a>
-<a class="card" data-src="hf" href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">deepseek-ai</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-12</span></span></div>
-  <div class="modelname">DeepSeek-V4.1-Flash-1214</div>
-  <p class="desc">图文理解 · 开源权重</p>
-  <div class="meta"><span>点赞 <b>5059</b></span><span>下载 <b>195,267</b></span></div>
+  <div class="meta"><span>点赞 <b>2777</b></span><span>下载 <b>47,052</b></span></div>
 </a>
 <a class="card" data-src="hf" href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">nvidia</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-18</span></span></div>
   <div class="modelname">Nemotron-Labs-Cascade-3-30B-A3B</div>
   <p class="desc">文本生成 · 开源权重</p>
-  <div class="meta"><span>点赞 <b>1061</b></span><span>下载 <b>16,410</b></span></div>
-</a>
-<a class="card" data-src="hf" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">Qwen</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-03</span></span></div>
-  <div class="modelname">Qwen4-35B-A3B</div>
-  <p class="desc">图文理解 · 开源权重</p>
-  <div class="meta"><span>点赞 <b>11671</b></span><span>下载 <b>516,189</b></span></div>
+  <div class="meta"><span>点赞 <b>1092</b></span><span>下载 <b>18,818</b></span></div>
 </a>
 <a class="card" data-src="hf" href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">zai-org</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-01</span></span></div>
   <div class="modelname">GLM-5.4</div>
   <p class="desc">文本生成 · 开源权重</p>
-  <div class="meta"><span>点赞 <b>824</b></span><span>下载 <b>4,275</b></span></div>
+  <div class="meta"><span>点赞 <b>858</b></span><span>下载 <b>9,103</b></span></div>
+</a>
+<a class="card" data-src="hf" href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">deepseek-ai</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-12</span></span></div>
+  <div class="modelname">DeepSeek-V4.1-Flash-1214</div>
+  <p class="desc">图文理解 · 开源权重</p>
+  <div class="meta"><span>点赞 <b>5101</b></span><span>下载 <b>210,061</b></span></div>
+</a>
+<a class="card" data-src="hf" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">Qwen</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-03</span></span></div>
+  <div class="modelname">Qwen4-35B-A3B</div>
+  <p class="desc">图文理解 · 开源权重</p>
+  <div class="meta"><span>点赞 <b>11723</b></span><span>下载 <b>536,454</b></span></div>
+</a>
+<a class="card" data-src="hf" href="https://huggingface.co/FermionResearch/Neutrino-2" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">FermionResearch</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-23</span></span></div>
+  <div class="modelname">Neutrino-2</div>
+  <p class="desc">文本生成 · 开源权重</p>
+  <div class="meta"><span>点赞 <b>428</b></span><span>下载 <b>5,666</b></span></div>
 </a>
 <a class="card" data-src="hf" href="https://huggingface.co/apple/FLiTo" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">apple</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-14</span></span></div>
   <div class="modelname">FLiTo</div>
   
-  <div class="meta"><span>点赞 <b>1009</b></span><span>下载 <b>83,371</b></span></div>
+  <div class="meta"><span>点赞 <b>1024</b></span><span>下载 <b>91,089</b></span></div>
 </a>
 <a class="card" data-src="hf" href="https://huggingface.co/Lightricks/LTX-2.5" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">Lightricks</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-07-23</span></span></div>
   <div class="modelname">LTX-2.5</div>
   
-  <div class="meta"><span>点赞 <b>17206</b></span><span>下载 <b>3,746,539</b></span></div>
+  <div class="meta"><span>点赞 <b>17274</b></span><span>下载 <b>3,746,539</b></span></div>
 </a>
-<a class="card" data-src="hf" href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">mistralai</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="dates">2026-12-16</span></span></div>
-  <div class="modelname">NemoChonk-Flash-422B-A24B-Preview</div>
-  <p class="desc">图文理解 · 开源权重</p>
-  <div class="meta"><span>点赞 <b>981</b></span><span>下载 <b>9,847</b></span></div>
+<a class="card" data-src="md" href="https://models.dev/models/lyber/cyberseek-1214" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">nano-gpt</span><span class="srcs"><span class="chip srcdot">models.dev</span><span class="chip new">新</span></span></div>
+  <div class="modelname">CyberSeek 1214</div>
+  <p class="desc">DealignAI 基于 DeepSeek V4.1 Flash 1214 权重编辑的网络安全变体，用于授权的漏洞研究、安全代码审查和智能体工作流。支持文本和图像输入，可调用工具，并返回结构化</p>
+  <div class="meta"><span>上下文 <b>1M</b></span><span>输入 <b>$0.33</b></span><span>输出 <b>$1.33</b></span></div>
 </a>
-<a class="card" data-src="hf" href="https://huggingface.co/FermionResearch/Neutrino-2" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">FermionResearch</span><span class="srcs"><span class="chip srcdot">Hugging Face</span><span class="chip new">新</span></span></div>
-  <div class="modelname">Neutrino-2</div>
-  <p class="desc">文本生成 · 开源权重</p>
-  <div class="meta"><span>点赞 <b>356</b></span><span>下载 <b>802</b></span></div>
+<a class="card" data-src="md" href="https://models.dev/models/inclusionai/ling-3.3-flash" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">nano-gpt</span><span class="srcs"><span class="chip srcdot">models.dev</span><span class="chip new">新</span></span></div>
+  <div class="modelname">Ling 3.3 Flash</div>
+  <p class="desc">Ling 3.3 Flash 是 inclusionAI 的混合推理模型，面向长上下文对话、编程和智能体工作流。支持文本和图像输入，共享 262,144 token 的上下文窗口。默认开启思考</p>
+  <div class="meta"><span>上下文 <b>262K</b></span><span>输入 <b>$0.3</b></span><span>输出 <b>$0.9</b></span></div>
+</a>
+<a class="card" data-src="md" href="https://models.dev/models/fortytwo/laser-blue" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">fortytwo</span><span class="srcs"><span class="chip srcdot">models.dev</span><span class="chip new">新</span></span></div>
+  <div class="modelname">Laser Blue</div>
+  <p class="desc">Fortytwo 推理模型，面向机器学习研究、数学和智能体编程，基于 DeepSeek V4.1 Flash 1214 后训练</p>
+  <div class="meta"><span>上下文 <b>1M</b></span><span>输入 <b>$0.225</b></span><span>输出 <b>$0.9</b></span></div>
 </a>
 <a class="card" data-src="md" href="https://models.dev/models/tencent/hy4.1-flash" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">vercel</span><span class="srcs"><span class="chip srcdot">models.dev</span><span class="chip new">新</span></span></div>
@@ -302,24 +314,6 @@ footer a{color:var(--muted)}
   <p class="desc">Kimi K3.1 Pro 经去拒绝化（abliteration）与强化学习后训练，面向网络安全任务</p>
   <div class="meta"><span>上下文 <b>1M</b></span><span>输入 <b>$3.00</b></span><span>输出 <b>$10</b></span></div>
 </a>
-<a class="card" data-src="md" href="https://models.dev/models/k3.2-flash" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">kimi-code-plan-cn</span><span class="srcs"><span class="chip srcdot">models.dev</span><span class="dates">2026-12-22</span></span></div>
-  <div class="modelname">Kimi K3.2 Flash</div>
-  <p class="desc">更小、更快的多模态 Kimi 模型，拥有 100 万 token 上下文窗口和常开推理，面向日常编程、研究与智能体任务</p>
-  <div class="meta"><span>上下文 <b>1M</b></span><span>输入 <b>未标</b></span><span>输出 <b>未标</b></span></div>
-</a>
-<a class="card" data-src="md" href="https://models.dev/models/subq-savant-1.4" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">opencode-go</span><span class="srcs"><span class="chip srcdot">models.dev</span><span class="dates">2026-12-22</span></span></div>
-  <div class="modelname">SubQ Savant 1.4</div>
-  <p class="desc">Subquadratic 的长上下文推理模型，单次请求可读取多达 400 万 token，支持工具调用、结构化输出，以及图像和 PDF 输入</p>
-  <div class="meta"><span>上下文 <b>4.2M</b></span><span>输入 <b>$0.1</b></span><span>输出 <b>$0.5</b></span></div>
-</a>
-<a class="card" data-src="md" href="https://models.dev/models/anthropic-claude-opus-5.6" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">digitalocean</span><span class="srcs"><span class="chip srcdot">models.dev</span><span class="dates">2026-12-21</span></span></div>
-  <div class="modelname">Anthropic Claude Opus 5.6</div>
-  <p class="desc">面向长时运行的智能体编程与知识工作的 Claude 模型</p>
-  <div class="meta"><span>上下文 <b>1M</b></span><span>输入 <b>$4.00</b></span><span>输出 <b>$20</b></span></div>
-</a>
 <a class="card" data-src="official" href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">OpenAI</span><span class="srcs"><span class="chip srcdot">官方公告</span><span class="dates">2026-12-23</span></span></div>
   <div class="modelname">面向金融服务的新版 ChatGPT 搭载 GPT-6.3 Astra，变得更聪明</div>
@@ -335,21 +329,6 @@ footer a{color:var(--muted)}
   <div class="modelname">GPT-Ada 帮助物理学家在数十年难题上取得进展</div>
   <div class="meta"><span>官方博客</span></div>
 </a>
-<a class="card" data-src="official" href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">DeepMind</span><span class="srcs"><span class="chip srcdot">官方公告</span><span class="dates">2026-12-17</span></span></div>
-  <div class="modelname">借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿</div>
-  <div class="meta"><span>官方博客</span></div>
-</a>
-<a class="card" data-src="official" href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">DeepMind</span><span class="srcs"><span class="chip srcdot">官方公告</span><span class="dates">2026-12-17</span></span></div>
-  <div class="modelname">用 Gemini Titanium 推进前沿网络防御</div>
-  <div class="meta"><span>官方博客</span></div>
-</a>
-<a class="card" data-src="official" href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">DeepMind</span><span class="srcs"><span class="chip srcdot">官方公告</span><span class="dates">2026-12-16</span></span></div>
-  <div class="modelname">Lyria 4：将音乐生成演进为协同创作</div>
-  <div class="meta"><span>官方博客</span></div>
-</a>
   </div>
 </section>
 
@@ -357,16 +336,16 @@ footer a{color:var(--muted)}
   <div class="sechead"><h2><span class="bar"></span>评测排行</h2><span class="sub">Artificial Analysis 智能指数前 12 名 · <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">来源 ↗</a></span></div>
   <div class="lb">
 <div class="lbrow head"><span>#</span><span>模型</span><span>智能指数</span><span class="lbcost">每任务成本</span><span class="lbtime">耗时(分)</span><span class="lbctx">上下文</span></div>
-<div class="lbrow"><span class="lbrank">01</span><span class="lbname" title="Claude Opus 5.6 Max, Default Fallback">Claude Opus 5.6 Max, Default Fallback</span><span class="lbscore"><span class="lbbar" style="width:55px"></span><b>65</b></span><span class="lbcost">$11.54</span><span class="lbtime">26.6</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">02</span><span class="lbname" title="Claude Fable 5.2 Max, Default Fallback">Claude Fable 5.2 Max, Default Fallback</span><span class="lbscore"><span class="lbbar" style="width:52px"></span><b>62</b></span><span class="lbcost">$32.67</span><span class="lbtime">51.8</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">03</span><span class="lbname" title="GPT-6.3 Astra Max">GPT-6.3 Astra Max</span><span class="lbscore"><span class="lbbar" style="width:51px"></span><b>61</b></span><span class="lbcost">$8.71</span><span class="lbtime">18.9</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">04</span><span class="lbname" title="Gemini 4 Neon Xhigh">Gemini 4 Neon Xhigh</span><span class="lbscore"><span class="lbbar" style="width:50px"></span><b>59</b></span><span class="lbcost">$7.54</span><span class="lbtime">20.7</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">05</span><span class="lbname" title="Claude Sonnet 5.6 Max, Default Fallback">Claude Sonnet 5.6 Max, Default Fallback</span><span class="lbscore"><span class="lbbar" style="width:50px"></span><b>59</b></span><span class="lbcost">$7.96</span><span class="lbtime">22.0</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">06</span><span class="lbname" title="Gemini 4 Carbon High">Gemini 4 Carbon High</span><span class="lbscore"><span class="lbbar" style="width:46px"></span><b>55</b></span><span class="lbcost">$8.75</span><span class="lbtime">29.5</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">07</span><span class="lbname" title="Gemini Helium Xhigh">Gemini Helium Xhigh</span><span class="lbscore"><span class="lbbar" style="width:46px"></span><b>55</b></span><span class="lbcost">$3.80</span><span class="lbtime">11.9</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">08</span><span class="lbname" title="GPT-6.2 Sol Max">GPT-6.2 Sol Max</span><span class="lbscore"><span class="lbbar" style="width:46px"></span><b>54</b></span><span class="lbcost">$1.14</span><span class="lbtime">12.1</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">09</span><span class="lbname" title="Gemini 4 Hydrogen Xhigh">Gemini 4 Hydrogen Xhigh</span><span class="lbscore"><span class="lbbar" style="width:43px"></span><b>51</b></span><span class="lbcost">$3.74</span><span class="lbtime">14.0</span><span class="lbctx">1M</span></div>
-<div class="lbrow"><span class="lbrank">10</span><span class="lbname" title="GPT-6.1 Terra Max">GPT-6.1 Terra Max</span><span class="lbscore"><span class="lbbar" style="width:40px"></span><b>47</b></span><span class="lbcost">$1.08</span><span class="lbtime">17.8</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">01</span><span class="lbname" title="Claude Opus 5.6 Max, Default Fallback">Claude Opus 5.6 Max, Default Fallback</span><span class="lbscore"><span class="lbbar" style="width:55px"></span><b>65</b></span><span class="lbcost">$11.54</span><span class="lbtime">26.5</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">02</span><span class="lbname" title="Claude Fable 5.2 Max, Default Fallback">Claude Fable 5.2 Max, Default Fallback</span><span class="lbscore"><span class="lbbar" style="width:52px"></span><b>62</b></span><span class="lbcost">$32.67</span><span class="lbtime">51.6</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">03</span><span class="lbname" title="GPT-6.3 Astra Max">GPT-6.3 Astra Max</span><span class="lbscore"><span class="lbbar" style="width:51px"></span><b>61</b></span><span class="lbcost">$8.71</span><span class="lbtime">18.5</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">04</span><span class="lbname" title="Gemini 4 Neon Xhigh">Gemini 4 Neon Xhigh</span><span class="lbscore"><span class="lbbar" style="width:50px"></span><b>59</b></span><span class="lbcost">$7.54</span><span class="lbtime">20.8</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">05</span><span class="lbname" title="Claude Sonnet 5.6 Max, Default Fallback">Claude Sonnet 5.6 Max, Default Fallback</span><span class="lbscore"><span class="lbbar" style="width:50px"></span><b>59</b></span><span class="lbcost">$7.96</span><span class="lbtime">21.9</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">06</span><span class="lbname" title="Gemini 4 Carbon High">Gemini 4 Carbon High</span><span class="lbscore"><span class="lbbar" style="width:46px"></span><b>55</b></span><span class="lbcost">$8.75</span><span class="lbtime">28.6</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">07</span><span class="lbname" title="Gemini Helium Xhigh">Gemini Helium Xhigh</span><span class="lbscore"><span class="lbbar" style="width:46px"></span><b>55</b></span><span class="lbcost">$3.80</span><span class="lbtime">12.1</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">08</span><span class="lbname" title="GPT-6.2 Sol Max">GPT-6.2 Sol Max</span><span class="lbscore"><span class="lbbar" style="width:46px"></span><b>54</b></span><span class="lbcost">$1.14</span><span class="lbtime">11.5</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">09</span><span class="lbname" title="Gemini 4 Hydrogen Xhigh">Gemini 4 Hydrogen Xhigh</span><span class="lbscore"><span class="lbbar" style="width:43px"></span><b>51</b></span><span class="lbcost">$3.74</span><span class="lbtime">14.1</span><span class="lbctx">1M</span></div>
+<div class="lbrow"><span class="lbrank">10</span><span class="lbname" title="GPT-6.1 Terra Max">GPT-6.1 Terra Max</span><span class="lbscore"><span class="lbbar" style="width:40px"></span><b>47</b></span><span class="lbcost">$1.08</span><span class="lbtime">17.0</span><span class="lbctx">1M</span></div>
 <div class="lbrow"><span class="lbrank">11</span><span class="lbname" title="Muse Wonder Full Max">Muse Wonder Full Max</span><span class="lbscore"><span class="lbbar" style="width:38px"></span><b>46</b></span><span class="lbcost">--</span><span class="lbtime">--</span><span class="lbctx">1M</span></div>
 <div class="lbrow"><span class="lbrank">12</span><span class="lbname" title="Kimi K3.2 Flash Max">Kimi K3.2 Flash Max</span><span class="lbscore"><span class="lbbar" style="width:37px"></span><b>44</b></span><span class="lbcost">$1.64</span><span class="lbtime">--</span><span class="lbctx">1M</span></div>
 </div>
@@ -375,6 +354,16 @@ footer a{color:var(--muted)}
 <section id="papers">
   <div class="sechead"><h2><span class="bar"></span>AI 技术 / 论文</h2><span class="sub">Hugging Face 每日论文榜 · <a href="https://huggingface.co/papers" target="_blank" rel="noopener">来源 ↗</a></span></div>
   <div class="grid2">
+<a class="card paper" href="https://huggingface.co/papers/2507.14503" target="_blank" rel="noopener">
+  <div class="ptitle">知识蒸馏即条件生成</div>
+  <p class="psum">知识蒸馏（KD）通常通过匹配教师与学生的成对表示或预测来传递知识，忽视了教师知识从学生表示中可预测程度的潜在差异。本文中，我们重新表述</p>
+  <div class="meta"><span>2026-12-23</span><span>HF 每日论文</span></div>
+</a>
+<a class="card paper" href="https://huggingface.co/papers/2612.38130" target="_blank" rel="noopener">
+  <div class="ptitle">自适应梯度下降打破 Silver 速率</div>
+  <p class="psum">确定自适应梯度下降的最优收敛速率是一阶优化中的基本问题。对于光滑凸最小化，Silver 步长调度在确定性调度中达到了最优最坏情况速率 Θ(T^{-s})</p>
+  <div class="meta"><span>2026-12-22</span><span>HF 每日论文</span></div>
+</a>
 <a class="card paper" href="https://huggingface.co/papers/2612.41450" target="_blank" rel="noopener">
   <div class="ptitle">RSIBench：AI 智能体能改进自身的运行框架吗？</div>
   <p class="psum">递归自我改进（RSI）基于一个简单的循环：AI 系统改进自身，每个更新版本再重复这一过程。随着智能体运行框架日益决定语言模型如何使用上下文、工具与反馈，演化这些框架为此提供了一条……</p>
@@ -392,7 +381,7 @@ footer a{color:var(--muted)}
 </a>
 <a class="card paper" href="https://huggingface.co/papers/2612.41229" target="_blank" rel="noopener">
   <div class="ptitle">LLM 审稿人偏爱 LLM 改写的论文吗？来自中性改写与录用最大化改写的证据</div>
-  <p class="psum">LLM 越来越多地同时参与论文写作与评审。这种重叠引发了公平性问题：LLM 审稿人是否偏爱 LLM 改写的稿件胜过同一工作的真人版本？这种偏好可能使不使用……</p>
+  <p class="psum">LLM 越来越多地同时参与科学论文的写作与评审。这种重叠引发了一个公平性问题：LLM 评审者是否会偏爱经 LLM 改写的稿件，而非同一作品的人工撰写版本？这种偏好可能使不使用</p>
   <div class="meta"><span>2026-12-23</span><span>HF 每日论文</span></div>
 </a>
 <a class="card paper" href="https://huggingface.co/papers/2612.41084" target="_blank" rel="noopener">
@@ -407,23 +396,13 @@ footer a{color:var(--muted)}
 </a>
 <a class="card paper" href="https://huggingface.co/papers/2612.35130" target="_blank" rel="noopener">
   <div class="ptitle">MetaEDA-Bench：AI 智能体能构建设计芯片的工具吗？</div>
-  <p class="psum">设计者使用现有的电子设计自动化（EDA）工具把规格变成版图。AI 智能体能为给定电路构建这类工具吗？我们称此任务为 MetaEDA，并推出 MetaEDA-Bench，在同样的 15 个开源……</p>
+  <p class="psum">设计人员使用现有的电子设计自动化（EDA）工具将规格说明转化为版图。AI 智能体能否为给定电路构建这类工具？我们将这一任务称为 MetaEDA。我们提出了 MetaEDA-Bench，它在相同的 15 个开源</p>
   <div class="meta"><span>2026-12-21</span><span>HF 每日论文</span></div>
 </a>
 <a class="card paper" href="https://huggingface.co/papers/2612.31909" target="_blank" rel="noopener">
   <div class="ptitle">BambooSR：用物理感知的隐式神经表示超分辨暗物质探测</div>
   <p class="psum">暗物质直接探测实验从微弱的光信号中重建稀有的粒子相互作用。在 PandaX-4T 探测器中，相互作用的横向位置编码在二次闪烁（S2）光斑图案中，该图案稀疏且不规则……</p>
   <div class="meta"><span>2026-12-18</span><span>HF 每日论文</span></div>
-</a>
-<a class="card paper" href="https://huggingface.co/papers/2612.40749" target="_blank" rel="noopener">
-  <div class="ptitle">是什么驱动同策略自蒸馏？从特权信息到认知对比</div>
-  <p class="psum">同策略自蒸馏（OPSD）提供了一条提升大语言模型推理能力的诱人路径：利用参考解或环境反馈等特权上下文。然而近期研究表明，这类上下文……</p>
-  <div class="meta"><span>2026-12-23</span><span>HF 每日论文</span></div>
-</a>
-<a class="card paper" href="https://huggingface.co/papers/2612.37946" target="_blank" rel="noopener">
-  <div class="ptitle">超越单个智能体：多智能体 LLM 系统中对抗提示感染的信息流控制</div>
-  <p class="psum">在基于 LLM 的多智能体系统中，广受研究的提示注入问题进一步升级：单个注入载荷可通过智能体间的日常消息传播。这一现象被称为提示感染。通过利用智能体间的信任，提示注……</p>
-  <div class="meta"><span>2026-12-21</span><span>HF 每日论文</span></div>
 </a>
   </div>
 </section>
@@ -434,42 +413,42 @@ footer a{color:var(--muted)}
 <a class="card" href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">Leonxlnx/cinetic</span><span class="chip">TypeScript</span></div>
   <p class="desc" style="-webkit-line-clamp:3">用代码制作电影级发布影片与动态设计，由你的编程智能体导演。</p>
-  <div class="meta"><span>9,476 stars this week</span><span>GitHub 周榜</span></div>
+  <div class="meta"><span>9,306 stars this week</span><span>GitHub 周榜</span></div>
 </a>
 <a class="card" href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">deepseek-ai/3FS</span><span class="chip">C++</span></div>
   <p class="desc" style="-webkit-line-clamp:3">一款高性能分布式文件系统，专为应对 AI 训练与推理负载的挑战而设计。</p>
-  <div class="meta"><span>2,094 stars this week</span><span>GitHub 周榜</span></div>
+  <div class="meta"><span>2,137 stars this week</span><span>GitHub 周榜</span></div>
 </a>
 <a class="card" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">kalil0321/reverse-api-engineer</span><span class="chip">Python</span></div>
   <p class="desc" style="-webkit-line-clamp:3">将任意网站逆向工程为类型化的 API 客户端。支持 Claude Code、Codex、Cursor 与 OpenCode。</p>
-  <div class="meta"><span>3,416 stars this week</span><span>GitHub 周榜</span></div>
+  <div class="meta"><span>4,978 stars this week</span><span>GitHub 周榜</span></div>
 </a>
 <a class="card" href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">fastrepl/anarlog</span><span class="chip">Rust</span></div>
   <p class="desc" style="-webkit-line-clamp:3">开源、本地优先的 AI 记事本，用于私密会议。无机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代品。</p>
-  <div class="meta"><span>3,757 stars this week</span><span>GitHub 周榜</span></div>
+  <div class="meta"><span>4,169 stars this week</span><span>GitHub 周榜</span></div>
 </a>
 <a class="card" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">shanraisshan/claude-code-best-practice</span><span class="chip">HTML</span></div>
   <p class="desc" style="-webkit-line-clamp:3">从 vibe coding 到智能体工程——熟能生巧，练就完美的 Claude</p>
-  <div class="meta"><span>3,798 stars this week</span><span>GitHub 周榜</span></div>
+  <div class="meta"><span>2,788 stars this week</span><span>GitHub 周榜</span></div>
 </a>
 <a class="card" href="https://github.com/NVIDIA/garak" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">NVIDIA/garak</span><span class="chip">Python</span></div>
   <p class="desc" style="-webkit-line-clamp:3">LLM 漏洞扫描器</p>
-  <div class="meta"><span>2,487 stars this week</span><span>GitHub 周榜</span></div>
+  <div class="meta"><span>2,675 stars this week</span><span>GitHub 周榜</span></div>
 </a>
 <a class="card" href="https://github.com/HKUDS/Vibe-Trading" target="_blank" rel="noopener">
   <div class="top"><span class="chip prov">HKUDS/Vibe-Trading</span><span class="chip">Python</span></div>
   <p class="desc" style="-webkit-line-clamp:3">「Vibe-Trading：你的个人交易智能体」</p>
-  <div class="meta"><span>3,183 stars this week</span><span>GitHub 周榜</span></div>
+  <div class="meta"><span>3,482 stars this week</span><span>GitHub 周榜</span></div>
 </a>
-<a class="card" href="https://github.com/sickn33/agentic-awesome-skills" target="_blank" rel="noopener">
-  <div class="top"><span class="chip prov">sickn33/agentic-awesome-skills</span><span class="chip">Python</span></div>
-  <p class="desc" style="-webkit-line-clamp:3">3,946+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、智能体自主选择与计划预览。支持 CLI、MCP 与插件。</p>
-  <div class="meta"><span>3,231 stars this week</span><span>GitHub 周榜</span></div>
+<a class="card" href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">google-gemini/gemini-skills</span><span class="chip">Python</span></div>
+  <p class="desc" style="-webkit-line-clamp:3">面向 Gemini API、SDK 与模型/智能体交互的技能包</p>
+  <div class="meta"><span>1,810 stars this week</span><span>GitHub 周榜</span></div>
 </a>
   </div>
 </section>
@@ -484,6 +463,9 @@ footer a{color:var(--muted)}
 <div class="nrow"><span class="t">12-23 08:00</span><span class="s"><span class="chip src">OpenAI</span></span><a class="nt" href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener" title="Animating worlds">让世界动起来</a></div>
 <div class="nrow"><span class="t">12-23 08:00</span><span class="s"><span class="chip src">OpenAI</span></span><a class="nt" href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener" title="A Sonnet for Another Machine">给另一台机器的十四行诗</a></div>
 <div class="nrow"><span class="t">12-23 03:00</span><span class="s"><span class="chip src">OpenAI</span></span><a class="nt" href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener" title="The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra">面向金融服务的新版 ChatGPT 搭载 GPT-6.3 Astra，变得更聪明</a></div>
+<div class="nrow"><span class="t">12-22 22:02</span><span class="s"><span class="chip src">DeepMind</span></span><a class="nt" href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener" title="Bringing real-time security oversight to AI agents">为 AI 智能体带来实时安全监督</a></div>
+<div class="nrow"><span class="t">12-17 04:03</span><span class="s"><span class="chip src">DeepMind</span></span><a class="nt" href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" target="_blank" rel="noopener" title="Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1">借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿</a></div>
+<div class="nrow"><span class="t">12-17 00:00</span><span class="s"><span class="chip src">DeepMind</span></span><a class="nt" href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" target="_blank" rel="noopener" title="Advancing frontier cyber defense with Gemini Titanium">用 Gemini Titanium 推进前沿网络防御</a></div>
 </div>
 </section>
 

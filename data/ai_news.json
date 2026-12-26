@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25 20:13",
- "updated_epoch": 1798200813,
+ "updated": "2026-12-26 08:15",
+ "updated_epoch": 1798244109,
  "models": [
+  {
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "provider": "moonshotai",
+   "created": 1798207066,
+   "date": "2026-12-25",
+   "context": 1048576,
+   "price_in": 0.3,
+   "price_out": 1.2,
+   "desc": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+   "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+   "desc_zh": "Kimi K3.2 Flash 是 Moonshot AI 推出的快速、高性价比多模态推理模型，也是 Kimi 家族的首个 Flash 档位。适用于高吞吐量和对延迟敏感的工作..."
+  },
   {
    "id": "tencent/hy4.1-flash",
    "name": "Tencent: Hy4.1 flash",
@@ -78,7 +91,7 @@
    "price_out": 0.4,
    "desc": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by ",
    "url": "https://openrouter.ai/prime-intellect/intellect-4",
-   "desc_zh": "INTELLECT-4 是 Prime Intellect 推出的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长时间运行的智能体任务。它以递归语言模型的方式训练：其行动方式是"
+   "desc_zh": "INTELLECT-4 是 Prime Intellect 的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长周期智能体工作。它按递归语言模型的方式训练：通过"
   },
   {
    "id": "meta/muse-glimmer-1.5",
@@ -144,19 +157,6 @@
    "desc": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
    "url": "https://openrouter.ai/mistralai/mistral-5-nano",
    "desc_zh": "Mistral 5 Nano（又名 NemoChonk）是 Mistral AI 的前沿多模态模型（支持文本与图像输入），面向延迟敏感场景下的推理、编程与智能体工作负载，提供……"
-  },
-  {
-   "id": "nex-agi/nex-ic",
-   "name": "Nex AGI: Nex-IC",
-   "provider": "nex-agi",
-   "created": 1797504610,
-   "date": "2026-12-17",
-   "context": 262144,
-   "price_in": 0.6,
-   "price_out": 2.4,
-   "desc": "Nex-IC is a multimodal agentic model from Nex-AGI, built on DeepSeek-V4.1-Flash-1017 for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circ",
-   "url": "https://openrouter.ai/nex-agi/nex-ic",
-   "desc_zh": "Nex-IC 是 Nex-AGI 推出的多模态智能体模型，基于 DeepSeek-V4.1-Flash-1017，面向半导体行业打造。它专为在长程工作流中驱动电路仿真器和 EDA 工具而设计，支持模拟电路"
   }
  ],
  "hf_models": [
@@ -164,8 +164,8 @@
    "id": "meta-models/Muse-Glimmer-1.5-30B",
    "name": "meta-models/Muse-Glimmer-1.5-30B",
    "author": "meta-models",
-   "likes": 1861,
-   "downloads": 54301,
+   "likes": 1926,
+   "downloads": 64525,
    "pipeline": "image-text-to-text",
    "created": "2026-12-10T21:32:05.000Z",
    "date": "2026-12-10",
@@ -175,63 +175,74 @@
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "author": "mistralai",
-   "likes": 2724,
-   "downloads": 38728,
+   "likes": 2777,
+   "downloads": 47052,
    "pipeline": "image-text-to-text",
    "created": "2026-12-16T13:29:19.000Z",
    "date": "2026-12-16",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "author": "deepseek-ai",
-   "likes": 5059,
-   "downloads": 195267,
-   "pipeline": "image-text-to-text",
-   "created": "2026-12-12T15:40:56.000Z",
-   "date": "2026-12-12",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-  },
-  {
    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "author": "nvidia",
-   "likes": 1061,
-   "downloads": 16410,
+   "likes": 1092,
+   "downloads": 18818,
    "pipeline": "text-generation",
    "created": "2026-12-18T05:31:50.000Z",
    "date": "2026-12-18",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
-   "id": "Qwen/Qwen4-35B-A3B",
-   "name": "Qwen/Qwen4-35B-A3B",
-   "author": "Qwen",
-   "likes": 11671,
-   "downloads": 516189,
-   "pipeline": "image-text-to-text",
-   "created": "2026-12-03T02:45:46.000Z",
-   "date": "2026-12-03",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-  },
-  {
    "id": "zai-org/GLM-5.4",
    "name": "zai-org/GLM-5.4",
    "author": "zai-org",
-   "likes": 824,
-   "downloads": 4275,
+   "likes": 858,
+   "downloads": 9103,
    "pipeline": "text-generation",
    "created": "2026-12-01T12:44:53.000Z",
    "date": "2026-12-01",
    "url": "https://huggingface.co/zai-org/GLM-5.4"
   },
   {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "author": "deepseek-ai",
+   "likes": 5101,
+   "downloads": 210061,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-12T15:40:56.000Z",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "name": "Qwen/Qwen4-35B-A3B",
+   "author": "Qwen",
+   "likes": 11723,
+   "downloads": 536454,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-03T02:45:46.000Z",
+   "date": "2026-12-03",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "id": "FermionResearch/Neutrino-2",
+   "name": "FermionResearch/Neutrino-2",
+   "author": "FermionResearch",
+   "likes": 428,
+   "downloads": 5666,
+   "pipeline": "text-generation",
+   "created": "2026-12-23T13:48:21.000Z",
+   "date": "2026-12-23",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+  },
+  {
    "id": "apple/FLiTo",
    "name": "apple/FLiTo",
    "author": "apple",
-   "likes": 1009,
-   "downloads": 83371,
+   "likes": 1024,
+   "downloads": 91089,
    "pipeline": "image-to-3d",
    "created": "2026-12-14T20:22:01.000Z",
    "date": "2026-12-14",
@@ -241,7 +252,7 @@
    "id": "Lightricks/LTX-2.5",
    "name": "Lightricks/LTX-2.5",
    "author": "Lightricks",
-   "likes": 17206,
+   "likes": 17274,
    "downloads": 3746539,
    "pipeline": "image-to-video",
    "created": "2026-07-23T07:55:24.000Z",
@@ -249,26 +260,15 @@
    "url": "https://huggingface.co/Lightricks/LTX-2.5"
   },
   {
-   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "author": "mistralai",
-   "likes": 981,
-   "downloads": 9847,
-   "pipeline": "image-text-to-text",
-   "created": "2026-12-16T13:27:53.000Z",
-   "date": "2026-12-16",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
-  },
-  {
-   "id": "FermionResearch/Neutrino-2",
-   "name": "FermionResearch/Neutrino-2",
-   "author": "FermionResearch",
+   "id": "tencent/Hy4.1-flash",
+   "name": "tencent/Hy4.1-flash",
+   "author": "tencent",
    "likes": 356,
-   "downloads": 802,
-   "pipeline": "text-generation",
-   "created": "2026-12-23T13:48:21.000Z",
-   "date": "2026-12-23",
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+   "downloads": 2967,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-22T12:27:47.000Z",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash"
   }
  ],
  "official": [
@@ -295,33 +295,37 @@
    "time": "2026-12-21 14:00",
    "url": "https://openai.com/index/gpt-ada-physics",
    "title_zh": "GPT-Ada 帮助物理学家在数十年难题上取得进展"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "date": "2026-12-17",
-   "time": "2026-12-17 04:03",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "date": "2026-12-17",
-   "time": "2026-12-17 00:00",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "date": "2026-12-16",
-   "time": "2026-12-16 02:01",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "title_zh": "Lyria 4：将音乐生成演进为协同创作"
   }
  ],
  "modelsdev": [
+  {
+   "id": "lyber/cyberseek-1214",
+   "name": "CyberSeek 1214",
+   "provider": "nano-gpt",
+   "date": "2026-12-25",
+   "created": 1798171200,
+   "context": 1040000,
+   "price_in": 0.33,
+   "price_out": 1.33,
+   "desc": "DealignAI’s weight-edited cybersecurity variant of DeepSeek V4.1 Flash 1214 for authorized vulnerability research, security code review, and agentic workflows. Accepts text and images, calls tools, and returns structured",
+   "url": "https://models.dev/models/lyber/cyberseek-1214",
+   "source": "models.dev",
+   "desc_zh": "DealignAI 基于 DeepSeek V4.1 Flash 1214 权重编辑的网络安全变体，用于授权的漏洞研究、安全代码审查和智能体工作流。支持文本和图像输入，可调用工具，并返回结构化"
+  },
+  {
+   "id": "inclusionai/ling-3.3-flash",
+   "name": "Ling 3.3 Flash",
+   "provider": "nano-gpt",
+   "date": "2026-12-25",
+   "created": 1798171200,
+   "context": 262144,
+   "price_in": 0.3,
+   "price_out": 0.9,
+   "desc": "Ling 3.3 Flash is inclusionAI's hybrid reasoning model for long-context conversations, coding, and agent workflows. It accepts text and images across a shared 262,144-token context window. Thinking is enabled by default ",
+   "url": "https://models.dev/models/inclusionai/ling-3.3-flash",
+   "source": "models.dev",
+   "desc_zh": "Ling 3.3 Flash 是 inclusionAI 的混合推理模型，面向长上下文对话、编程和智能体工作流。支持文本和图像输入，共享 262,144 token 的上下文窗口。默认开启思考"
+  },
   {
    "id": "tencent/hy4.1-flash",
    "name": "Hy4.1 Flash (Tencent Cloud)",
@@ -337,18 +341,32 @@
    "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
   },
   {
-   "id": "hy4-flash",
+   "id": "hy4-1-flash",
    "name": "Hy4.1 flash",
-   "provider": "tencent-tokenhub",
+   "provider": "kenari",
    "date": "2026-12-24",
    "created": 1798084800,
    "context": 1048576,
-   "price_in": 0.07,
-   "price_out": 0.281,
+   "price_in": 0.0694,
+   "price_out": 0.2778,
    "desc": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token contex",
-   "url": "https://models.dev/models/hy4-flash",
+   "url": "https://models.dev/models/hy4-1-flash",
    "source": "models.dev",
    "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
+  },
+  {
+   "id": "fortytwo/laser-blue",
+   "name": "Laser Blue",
+   "provider": "fortytwo",
+   "date": "2026-12-24",
+   "created": 1798084800,
+   "context": 1048576,
+   "price_in": 0.225,
+   "price_out": 0.9,
+   "desc": "Fortytwo reasoning model for ML research, math and agentic coding, post-trained from DeepSeek V4.1 Flash 1214",
+   "url": "https://models.dev/models/fortytwo/laser-blue",
+   "source": "models.dev",
+   "desc_zh": "Fortytwo 推理模型，面向机器学习研究、数学和智能体编程，基于 DeepSeek V4.1 Flash 1214 后训练"
   },
   {
    "id": "tencent/hy4.1-flash",
@@ -419,56 +437,34 @@
    "url": "https://models.dev/models/arlen-1",
    "source": "models.dev",
    "desc_zh": "Kimi K3.1 Pro 经去拒绝化（abliteration）与强化学习后训练，面向网络安全任务"
-  },
-  {
-   "id": "k3.2-flash",
-   "name": "Kimi K3.2 Flash",
-   "provider": "kimi-code-plan-cn",
-   "date": "2026-12-22",
-   "created": 1797912000,
-   "context": 1048576,
-   "price_in": 0.0,
-   "price_out": 0.0,
-   "desc": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
-   "url": "https://models.dev/models/k3.2-flash",
-   "source": "models.dev",
-   "desc_zh": "更小、更快的多模态 Kimi 模型，拥有 100 万 token 上下文窗口和常开推理，面向日常编程、研究与智能体任务"
-  },
-  {
-   "id": "subq-savant-1.4",
-   "name": "SubQ Savant 1.4",
-   "provider": "opencode-go",
-   "date": "2026-12-22",
-   "created": 1797912000,
-   "context": 4194304,
-   "price_in": 0.1,
-   "price_out": 0.5,
-   "desc": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
-   "url": "https://models.dev/models/subq-savant-1.4",
-   "source": "models.dev",
-   "desc_zh": "Subquadratic 的长上下文推理模型，单次请求可读取多达 400 万 token，支持工具调用、结构化输出，以及图像和 PDF 输入"
-  },
-  {
-   "id": "anthropic-claude-opus-5.6",
-   "name": "Anthropic Claude Opus 5.6",
-   "provider": "digitalocean",
-   "date": "2026-12-21",
-   "created": 1797825600,
-   "context": 1000000,
-   "price_in": 4.0,
-   "price_out": 20.0,
-   "desc": "Claude model for long-running agentic coding and knowledge work",
-   "url": "https://models.dev/models/anthropic-claude-opus-5.6",
-   "source": "models.dev",
-   "desc_zh": "面向长时运行的智能体编程与知识工作的 Claude 模型"
   }
  ],
  "papers": [
   {
+   "title": "Knowledge Distillation as Conditional Generation",
+   "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformu",
+   "published": "2026-12-23T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2507.14503.png",
+   "url": "https://huggingface.co/papers/2507.14503",
+   "title_zh": "知识蒸馏即条件生成",
+   "summary_zh": "知识蒸馏（KD）通常通过匹配教师与学生的成对表示或预测来传递知识，忽视了教师知识从学生表示中可预测程度的潜在差异。本文中，我们重新表述"
+  },
+  {
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules",
+   "published": "2026-12-22T19:00:00.000Z",
+   "upvotes": 9,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38130.png",
+   "url": "https://huggingface.co/papers/2612.38130",
+   "title_zh": "自适应梯度下降打破 Silver 速率",
+   "summary_zh": "确定自适应梯度下降的最优收敛速率是一阶优化中的基本问题。对于光滑凸最小化，Silver 步长调度在确定性调度中达到了最优最坏情况速率 Θ(T^{-s})"
+  },
+  {
    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a p",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 15,
+   "upvotes": 101,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
    "url": "https://huggingface.co/papers/2612.41450",
    "title_zh": "RSIBench：AI 智能体能改进自身的运行框架吗？",
@@ -478,7 +474,7 @@
    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
    "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert eval",
    "published": "2026-12-20T19:00:00.000Z",
-   "upvotes": 0,
+   "upvotes": 1,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34295.png",
    "url": "https://huggingface.co/papers/2612.34295",
    "title_zh": "推理即托词：新兴 AI 规避装置中的内省盲视与观察者崩塌",
@@ -488,7 +484,7 @@
    "title": "Language Models as Observers of Their Own Bias",
    "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside obs",
    "published": "2026-12-20T19:00:00.000Z",
-   "upvotes": 0,
+   "upvotes": 2,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34280.png",
    "url": "https://huggingface.co/papers/2612.34280",
    "title_zh": "语言模型作为自身偏见的观察者",
@@ -498,17 +494,17 @@
    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
    "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use ",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 1,
+   "upvotes": 3,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41229.png",
    "url": "https://huggingface.co/papers/2612.41229",
    "title_zh": "LLM 审稿人偏爱 LLM 改写的论文吗？来自中性改写与录用最大化改写的证据",
-   "summary_zh": "LLM 越来越多地同时参与论文写作与评审。这种重叠引发了公平性问题：LLM 审稿人是否偏爱 LLM 改写的稿件胜过同一工作的真人版本？这种偏好可能使不使用……"
+   "summary_zh": "LLM 越来越多地同时参与科学论文的写作与评审。这种重叠引发了一个公平性问题：LLM 评审者是否会偏爱经 LLM 改写的稿件，而非同一作品的人工撰写版本？这种偏好可能使不使用"
   },
   {
    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
    "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explic",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 0,
+   "upvotes": 2,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41084.png",
    "url": "https://huggingface.co/papers/2612.41084",
    "title_zh": "World2Code：重新思考视频扩散在代码世界模型中的角色",
@@ -518,7 +514,7 @@
    "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
    "summary": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observa",
    "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 0,
+   "upvotes": 1,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37025.png",
    "url": "https://huggingface.co/papers/2612.37025",
    "title_zh": "R^2：几何回归器是有效的点云配准学习器",
@@ -528,41 +524,21 @@
    "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
    "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source ",
    "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 1,
+   "upvotes": 2,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35130.png",
    "url": "https://huggingface.co/papers/2612.35130",
    "title_zh": "MetaEDA-Bench：AI 智能体能构建设计芯片的工具吗？",
-   "summary_zh": "设计者使用现有的电子设计自动化（EDA）工具把规格变成版图。AI 智能体能为给定电路构建这类工具吗？我们称此任务为 MetaEDA，并推出 MetaEDA-Bench，在同样的 15 个开源……"
+   "summary_zh": "设计人员使用现有的电子设计自动化（EDA）工具将规格说明转化为版图。AI 智能体能否为给定电路构建这类工具？我们将这一任务称为 MetaEDA。我们提出了 MetaEDA-Bench，它在相同的 15 个开源"
   },
   {
    "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
    "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irr",
    "published": "2026-12-18T19:00:00.000Z",
-   "upvotes": 2,
+   "upvotes": 8,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31909.png",
    "url": "https://huggingface.co/papers/2612.31909",
    "title_zh": "BambooSR：用物理感知的隐式神经表示超分辨暗物质探测",
    "summary_zh": "暗物质直接探测实验从微弱的光信号中重建稀有的粒子相互作用。在 PandaX-4T 探测器中，相互作用的横向位置编码在二次闪烁（S2）光斑图案中，该图案稀疏且不规则……"
-  },
-  {
-   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-   "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such conte",
-   "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 3,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40749.png",
-   "url": "https://huggingface.co/papers/2612.40749",
-   "title_zh": "是什么驱动同策略自蒸馏？从特权信息到认知对比",
-   "summary_zh": "同策略自蒸馏（OPSD）提供了一条提升大语言模型推理能力的诱人路径：利用参考解或环境反馈等特权上下文。然而近期研究表明，这类上下文……"
-  },
-  {
-   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-   "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt i",
-   "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 0,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37946.png",
-   "url": "https://huggingface.co/papers/2612.37946",
-   "title_zh": "超越单个智能体：多智能体 LLM 系统中对抗提示感染的信息流控制",
-   "summary_zh": "在基于 LLM 的多智能体系统中，广受研究的提示注入问题进一步升级：单个注入载荷可通过智能体间的日常消息传播。这一现象被称为提示感染。通过利用智能体间的信任，提示注……"
   }
  ],
  "leaderboard": [
@@ -570,80 +546,80 @@
    "name": "Claude Opus 5.6 Max, Default Fallback",
    "score": 65.0,
    "cost": "$11.54",
-   "time": "26.6",
-   "latency": "148.57",
+   "time": "26.5",
+   "latency": "146.21",
    "context": "1M"
   },
   {
    "name": "Claude Fable 5.2 Max, Default Fallback",
    "score": 62.0,
    "cost": "$32.67",
-   "time": "51.8",
-   "latency": "257.30",
+   "time": "51.6",
+   "latency": "247.90",
    "context": "1M"
   },
   {
    "name": "GPT-6.3 Astra Max",
    "score": 61.0,
    "cost": "$8.71",
-   "time": "18.9",
-   "latency": "192.39",
+   "time": "18.5",
+   "latency": "175.69",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Neon Xhigh",
    "score": 59.0,
    "cost": "$7.54",
-   "time": "20.7",
-   "latency": "57.18",
+   "time": "20.8",
+   "latency": "55.72",
    "context": "1M"
   },
   {
    "name": "Claude Sonnet 5.6 Max, Default Fallback",
    "score": 59.0,
    "cost": "$7.96",
-   "time": "22.0",
-   "latency": "129.31",
+   "time": "21.9",
+   "latency": "127.90",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Carbon High",
    "score": 55.0,
    "cost": "$8.75",
-   "time": "29.5",
-   "latency": "70.70",
+   "time": "28.6",
+   "latency": "68.12",
    "context": "1M"
   },
   {
    "name": "Gemini Helium Xhigh",
    "score": 55.0,
    "cost": "$3.80",
-   "time": "11.9",
-   "latency": "28.57",
+   "time": "12.1",
+   "latency": "28.05",
    "context": "1M"
   },
   {
    "name": "GPT-6.2 Sol Max",
    "score": 54.0,
    "cost": "$1.14",
-   "time": "12.1",
-   "latency": "98.86",
+   "time": "11.5",
+   "latency": "92.89",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Hydrogen Xhigh",
    "score": 51.0,
    "cost": "$3.74",
-   "time": "14.0",
-   "latency": "40.21",
+   "time": "14.1",
+   "latency": "37.90",
    "context": "1M"
   },
   {
    "name": "GPT-6.1 Terra Max",
    "score": 47.0,
    "cost": "$1.08",
-   "time": "17.8",
-   "latency": "176.57",
+   "time": "17.0",
+   "latency": "165.45",
    "context": "1M"
   },
   {
@@ -669,7 +645,7 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars_week": "9,476 stars this week",
+   "stars_week": "9,306 stars this week",
    "desc_zh": "用代码制作电影级发布影片与动态设计，由你的编程智能体导演。"
   },
   {
@@ -677,7 +653,7 @@
    "url": "https://github.com/deepseek-ai/3FS",
    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "lang": "C++",
-   "stars_week": "2,094 stars this week",
+   "stars_week": "2,137 stars this week",
    "desc_zh": "一款高性能分布式文件系统，专为应对 AI 训练与推理负载的挑战而设计。"
   },
   {
@@ -685,7 +661,7 @@
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "lang": "Python",
-   "stars_week": "3,416 stars this week",
+   "stars_week": "4,978 stars this week",
    "desc_zh": "将任意网站逆向工程为类型化的 API 客户端。支持 Claude Code、Codex、Cursor 与 OpenCode。"
   },
   {
@@ -693,7 +669,7 @@
    "url": "https://github.com/fastrepl/anarlog",
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars_week": "3,757 stars this week",
+   "stars_week": "4,169 stars this week",
    "desc_zh": "开源、本地优先的 AI 记事本，用于私密会议。无机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代品。"
   },
   {
@@ -701,7 +677,7 @@
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
    "lang": "HTML",
-   "stars_week": "3,798 stars this week",
+   "stars_week": "2,788 stars this week",
    "desc_zh": "从 vibe coding 到智能体工程——熟能生巧，练就完美的 Claude"
   },
   {
@@ -709,7 +685,7 @@
    "url": "https://github.com/NVIDIA/garak",
    "desc": "the LLM vulnerability scanner",
    "lang": "Python",
-   "stars_week": "2,487 stars this week",
+   "stars_week": "2,675 stars this week",
    "desc_zh": "LLM 漏洞扫描器"
   },
   {
@@ -717,16 +693,16 @@
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "lang": "Python",
-   "stars_week": "3,183 stars this week",
+   "stars_week": "3,482 stars this week",
    "desc_zh": "「Vibe-Trading：你的个人交易智能体」"
   },
   {
-   "repo": "sickn33/agentic-awesome-skills",
-   "url": "https://github.com/sickn33/agentic-awesome-skills",
-   "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "repo": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
    "lang": "Python",
-   "stars_week": "3,231 stars this week",
-   "desc_zh": "3,946+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、智能体自主选择与计划预览。支持 CLI、MCP 与插件。"
+   "stars_week": "1,810 stars this week",
+   "desc_zh": "面向 Gemini API、SDK 与模型/智能体交互的技能包"
   }
  ],
  "news": [
@@ -778,6 +754,27 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "time": "2026-12-23 03:00",
    "title_zh": "面向金融服务的新版 ChatGPT 搭载 GPT-6.3 Astra，变得更聪明"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "time": "2026-12-22 22:02",
+   "title_zh": "为 AI 智能体带来实时安全监督"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "time": "2026-12-17 04:03",
+   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿"
+  },
+  {
+   "source": "DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "time": "2026-12-17 00:00",
+   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
   }
  ]
 }
