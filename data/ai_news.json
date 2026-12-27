@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 20:13",
- "updated_epoch": 1798287226,
+ "updated": "2026-12-27 08:15",
+ "updated_epoch": 1798330506,
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -91,7 +91,7 @@
    "price_out": 0.4,
    "desc": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by ",
    "url": "https://openrouter.ai/prime-intellect/intellect-4",
-   "desc_zh": "INTELLECT-4 是 Prime Intellect 的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长周期智能体工作。它按递归语言模型的方式训练：通过"
+   "desc_zh": "INTELLECT-4 是 Prime Intellect 推出的 284B 参数混合专家模型（激活 13B），由 DeepSeek-V4-Flash-Base 后训练而来，面向长时间运行的智能体任务。它以递归语言模型的方式训练：其行动方式是"
   },
   {
    "id": "meta/muse-glimmer-1.5",
@@ -164,7 +164,7 @@
    "id": "meta-models/Muse-Glimmer-1.5-30B",
    "name": "meta-models/Muse-Glimmer-1.5-30B",
    "author": "meta-models",
-   "likes": 1967,
+   "likes": 2032,
    "downloads": 74938,
    "pipeline": "image-text-to-text",
    "created": "2026-12-10T21:32:05.000Z",
@@ -175,7 +175,7 @@
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "author": "mistralai",
-   "likes": 2799,
+   "likes": 2851,
    "downloads": 49818,
    "pipeline": "image-text-to-text",
    "created": "2026-12-16T13:29:19.000Z",
@@ -186,7 +186,7 @@
    "id": "zai-org/GLM-5.4",
    "name": "zai-org/GLM-5.4",
    "author": "zai-org",
-   "likes": 886,
+   "likes": 949,
    "downloads": 11852,
    "pipeline": "text-generation",
    "created": "2026-12-01T12:44:53.000Z",
@@ -194,21 +194,10 @@
    "url": "https://huggingface.co/zai-org/GLM-5.4"
   },
   {
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "author": "deepseek-ai",
-   "likes": 5136,
-   "downloads": 222338,
-   "pipeline": "image-text-to-text",
-   "created": "2026-12-12T15:40:56.000Z",
-   "date": "2026-12-12",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-  },
-  {
    "id": "Qwen/Qwen4-35B-A3B",
    "name": "Qwen/Qwen4-35B-A3B",
    "author": "Qwen",
-   "likes": 11766,
+   "likes": 11840,
    "downloads": 552260,
    "pipeline": "image-text-to-text",
    "created": "2026-12-03T02:45:46.000Z",
@@ -216,10 +205,21 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "author": "deepseek-ai",
+   "likes": 5212,
+   "downloads": 222338,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-12T15:40:56.000Z",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "author": "nvidia",
-   "likes": 1104,
+   "likes": 1149,
    "downloads": 20602,
    "pipeline": "text-generation",
    "created": "2026-12-18T05:31:50.000Z",
@@ -230,7 +230,7 @@
    "id": "FermionResearch/Neutrino-2",
    "name": "FermionResearch/Neutrino-2",
    "author": "FermionResearch",
-   "likes": 470,
+   "likes": 530,
    "downloads": 8989,
    "pipeline": "text-generation",
    "created": "2026-12-23T13:48:21.000Z",
@@ -238,10 +238,21 @@
    "url": "https://huggingface.co/FermionResearch/Neutrino-2"
   },
   {
+   "id": "tencent/Hy4.1-flash",
+   "name": "tencent/Hy4.1-flash",
+   "author": "tencent",
+   "likes": 411,
+   "downloads": 4769,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-22T12:27:47.000Z",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash"
+  },
+  {
    "id": "Lightricks/LTX-2.5",
    "name": "Lightricks/LTX-2.5",
    "author": "Lightricks",
-   "likes": 17323,
+   "likes": 17424,
    "downloads": 3760844,
    "pipeline": "image-to-video",
    "created": "2026-07-23T07:55:24.000Z",
@@ -249,26 +260,15 @@
    "url": "https://huggingface.co/Lightricks/LTX-2.5"
   },
   {
-   "id": "apple/FLiTo",
-   "name": "apple/FLiTo",
-   "author": "apple",
-   "likes": 1036,
-   "downloads": 97569,
-   "pipeline": "image-to-3d",
-   "created": "2026-12-14T20:22:01.000Z",
-   "date": "2026-12-14",
-   "url": "https://huggingface.co/apple/FLiTo"
-  },
-  {
-   "id": "tencent/Hy4.1-flash",
-   "name": "tencent/Hy4.1-flash",
-   "author": "tencent",
-   "likes": 372,
-   "downloads": 4769,
+   "id": "inclusionAI/Ling-3.3-flash",
+   "name": "inclusionAI/Ling-3.3-flash",
+   "author": "inclusionAI",
+   "likes": 359,
+   "downloads": 1283,
    "pipeline": "image-text-to-text",
-   "created": "2026-12-22T12:27:47.000Z",
-   "date": "2026-12-22",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash"
+   "created": "2026-12-24T06:30:25.000Z",
+   "date": "2026-12-24",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
   }
  ],
  "official": [
@@ -323,6 +323,76 @@
  ],
  "modelsdev": [
   {
+   "id": "inclusionAI/Ling-3.3-flash",
+   "name": "Ling 3.3 Flash",
+   "provider": "deepinfra",
+   "date": "2026-12-26",
+   "created": 1798257600,
+   "context": 262144,
+   "price_in": 0.3,
+   "price_out": 0.9,
+   "desc": "Native multimodal hybrid-linear MoE model with 564B total and 25B active parameters for scientific reasoning, coding, document understanding, and agent workflows",
+   "url": "https://models.dev/models/inclusionAI/Ling-3.3-flash",
+   "source": "models.dev",
+   "desc_zh": "原生多模态混合线性 MoE 模型，总参数 564B、激活参数 25B，面向科学推理、编程、文档理解与智能体工作流"
+  },
+  {
+   "id": "mindlab/macaron-v1.1-venti-max",
+   "name": "Macaron V1.1 Venti Max",
+   "provider": "nano-gpt",
+   "date": "2026-12-26",
+   "created": 1798257600,
+   "context": 1048576,
+   "price_in": 4.0,
+   "price_out": 20.0,
+   "desc": "Macaron V1.1 Venti Max is MindLab's flagship multimodal reasoning model for coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and struct",
+   "url": "https://models.dev/models/mindlab/macaron-v1.1-venti-max",
+   "source": "models.dev",
+   "desc_zh": "Macaron V1.1 Venti Max 是 MindLab 的旗舰多模态推理模型，面向编程、分析与工具型工作流。接受文本与图像输入并返回文本，具备常开推理、工具调用与结构"
+  },
+  {
+   "id": "mindlab/macaron-v1.1-venti-ultra",
+   "name": "Macaron V1.1 Venti Ultra",
+   "provider": "nano-gpt",
+   "date": "2026-12-26",
+   "created": 1798257600,
+   "context": 1048576,
+   "price_in": 4.0,
+   "price_out": 20.0,
+   "desc": "Macaron V1.1 Venti Ultra is MindLab's flagship multimodal reasoning model for complex coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, ",
+   "url": "https://models.dev/models/mindlab/macaron-v1.1-venti-ultra",
+   "source": "models.dev",
+   "desc_zh": "Macaron V1.1 Venti Ultra 是 MindLab 的旗舰多模态推理模型，面向复杂编程、分析与工具型工作流。接受文本与图像输入并返回文本，具备常开推理、工具调用与"
+  },
+  {
+   "id": "TEE/mistral-nemo-instruct-2407",
+   "name": "Mistral Nemo Instruct 2407 TEE",
+   "provider": "nano-gpt",
+   "date": "2026-12-26",
+   "created": 1798257600,
+   "context": 131072,
+   "price_in": 0.03,
+   "price_out": 0.03,
+   "desc": "Mistral Nemo Instruct 2407 (12B, FP4) running inside a hardware confidential-compute enclave (TEE) with a 131,072-token context window. It is a text-only instruct model supporting tool calls, parallel tool calls, structu",
+   "url": "https://models.dev/models/TEE/mistral-nemo-instruct-2407",
+   "source": "models.dev",
+   "desc_zh": "Mistral Nemo Instruct 2407（12B，FP4）运行在硬件机密计算飞地（TEE）内，上下文窗口 131,072 token。它是纯文本指令模型，支持工具调用、并行工具调用、结构"
+  },
+  {
+   "id": "obliteratus/glm-5.4-obliterated",
+   "name": "Obliteratus GLM 5.4 Obliterated",
+   "provider": "nano-gpt",
+   "date": "2026-12-26",
+   "created": 1798257600,
+   "context": 262144,
+   "price_in": 1.2,
+   "price_out": 2.2,
+   "desc": "Obliteratus GLM 5.4 Obliterated (OBLITERATUS/GLM-5.4-OBLITERATED, FP8) is an abliterated variant of Z.ai's GLM 5.4 with a 262,144-token context window and up to 131,072 output tokens. It supports text and inline image vi",
+   "url": "https://models.dev/models/obliteratus/glm-5.4-obliterated",
+   "source": "models.dev",
+   "desc_zh": "Obliteratus GLM 5.4 Obliterated（OBLITERATUS/GLM-5.4-OBLITERATED，FP8）是 Z.ai GLM 5.4 的去审查（abliterated）变体，上下文窗口 262,144 token，输出上限 131,072 token。支持文本与内嵌图像视"
+  },
+  {
    "id": "lyber/cyberseek-1214",
    "name": "CyberSeek 1214",
    "provider": "nano-gpt",
@@ -335,20 +405,6 @@
    "url": "https://models.dev/models/lyber/cyberseek-1214",
    "source": "models.dev",
    "desc_zh": "DealignAI 基于 DeepSeek V4.1 Flash 1214 权重编辑的网络安全变体，用于授权的漏洞研究、安全代码审查和智能体工作流。支持文本和图像输入，可调用工具，并返回结构化"
-  },
-  {
-   "id": "inclusionai/ling-3.3-flash",
-   "name": "Ling 3.3 Flash",
-   "provider": "nano-gpt",
-   "date": "2026-12-25",
-   "created": 1798171200,
-   "context": 262144,
-   "price_in": 0.3,
-   "price_out": 0.9,
-   "desc": "Ling 3.3 Flash is inclusionAI's hybrid reasoning model for long-context conversations, coding, and agent workflows. It accepts text and images across a shared 262,144-token context window. Thinking is enabled by default ",
-   "url": "https://models.dev/models/inclusionai/ling-3.3-flash",
-   "source": "models.dev",
-   "desc_zh": "Ling 3.3 Flash 是 inclusionAI 的混合推理模型，面向长上下文对话、编程和智能体工作流。支持文本和图像输入，共享 262,144 token 的上下文窗口。默认开启思考"
   },
   {
    "id": "tencent/hy4.1-flash",
@@ -365,32 +421,32 @@
    "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
   },
   {
-   "id": "tencent/Hy4.1-Flash-TEE",
-   "name": "Hy4.1 Flash TEE",
-   "provider": "chutes",
+   "id": "tencent/hy4.1-flash",
+   "name": "Hy4.1 flash",
+   "provider": "trustedrouter",
+   "date": "2026-12-24",
+   "created": 1798084800,
+   "context": 1048576,
+   "price_in": 0.0591,
+   "price_out": 0.2374,
+   "desc": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
+   "url": "https://models.dev/models/tencent/hy4.1-flash",
+   "source": "models.dev",
+   "desc_zh": "腾讯 Hy 推理模型，面向编程、指令遵循与智能体任务"
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Hy4.1 flash (TEE)",
+   "provider": "openrouter",
    "date": "2026-12-24",
    "created": 1798084800,
    "context": 1048576,
    "price_in": 0.15,
    "price_out": 0.6,
-   "desc": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token contex",
-   "url": "https://models.dev/models/tencent/Hy4.1-Flash-TEE",
+   "desc": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
+   "url": "https://models.dev/models/tencent/hy4.1-flash:tee",
    "source": "models.dev",
-   "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
-  },
-  {
-   "id": "hy4-flash",
-   "name": "Hy4.1 flash",
-   "provider": "tencent-tokenhub",
-   "date": "2026-12-24",
-   "created": 1798084800,
-   "context": 1048576,
-   "price_in": 0.07,
-   "price_out": 0.281,
-   "desc": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token contex",
-   "url": "https://models.dev/models/hy4-flash",
-   "source": "models.dev",
-   "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
+   "desc_zh": "腾讯 Hy 推理模型，面向编程、指令遵循与智能体任务"
   },
   {
    "id": "fortytwo/laser-blue",
@@ -405,62 +461,6 @@
    "url": "https://models.dev/models/fortytwo/laser-blue",
    "source": "models.dev",
    "desc_zh": "Fortytwo 推理模型，面向机器学习研究、数学和智能体编程，基于 DeepSeek V4.1 Flash 1214 后训练"
-  },
-  {
-   "id": "tencent/hy4.1-flash",
-   "name": "Tencent Hy4.1 Flash",
-   "provider": "vercel",
-   "date": "2026-12-24",
-   "created": 1798084800,
-   "context": 1024000,
-   "price_in": 0.07,
-   "price_out": 0.281,
-   "desc": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token contex",
-   "url": "https://models.dev/models/tencent/hy4.1-flash",
-   "source": "models.dev",
-   "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
-  },
-  {
-   "id": "tencent/hy4.1-flash:tee",
-   "name": "Tencent: Hy4.1 flash (TEE)",
-   "provider": "kilo",
-   "date": "2026-12-24",
-   "created": 1798084800,
-   "context": 1048576,
-   "price_in": 0.15,
-   "price_out": 0.6,
-   "desc": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-tok",
-   "url": "https://models.dev/models/tencent/hy4.1-flash:tee",
-   "source": "models.dev",
-   "desc_zh": "Hy4.1 flash 是腾讯的开放权重多模态推理模型，活跃参数 12B，约为旗舰 [Hy4](https://openrouter.ai/tencent/hy4) 的四分之一。支持文本与图像输入，拥有 1M token…"
-  },
-  {
-   "id": "tencent/hy4.1-flash",
-   "name": "Tencent: Hy4.1 flash (new)",
-   "provider": "kilo",
-   "date": "2026-12-24",
-   "created": 1798084800,
-   "context": 1024000,
-   "price_in": 0.07,
-   "price_out": 0.281,
-   "desc": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-tok",
-   "url": "https://models.dev/models/tencent/hy4.1-flash",
-   "source": "models.dev",
-   "desc_zh": "Hy4.1 flash 是腾讯的开放权重多模态推理模型，活跃参数 12B，约为旗舰 [Hy4](https://openrouter.ai/tencent/hy4) 的四分之一。支持文本与图像输入，拥有 1M token…"
-  },
-  {
-   "id": "arlen-1",
-   "name": "Arlen",
-   "provider": "venice",
-   "date": "2026-12-23",
-   "created": 1797998400,
-   "context": 1000000,
-   "price_in": 1.875,
-   "price_out": 6.25,
-   "desc": "Multimodal reasoning model for visual analysis, planning, and tool use",
-   "url": "https://models.dev/models/arlen-1",
-   "source": "models.dev",
-   "desc_zh": "用于视觉分析、规划与工具使用的多模态推理模型"
   }
  ],
  "papers": [
@@ -478,7 +478,7 @@
    "title": "Knowledge Distillation as Conditional Generation",
    "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformu",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 1,
+   "upvotes": 2,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2507.14503.png",
    "url": "https://huggingface.co/papers/2507.14503",
    "title_zh": "知识蒸馏即条件生成",
@@ -488,7 +488,7 @@
    "title": "Adaptive Gradient Descent Breaks the Silver Rate",
    "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules",
    "published": "2026-12-22T19:00:00.000Z",
-   "upvotes": 9,
+   "upvotes": 10,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38130.png",
    "url": "https://huggingface.co/papers/2612.38130",
    "title_zh": "自适应梯度下降打破 Silver 速率",
@@ -498,7 +498,7 @@
    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a p",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 177,
+   "upvotes": 180,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
    "url": "https://huggingface.co/papers/2612.41450",
    "title_zh": "RSIBench：AI 智能体能改进自身的运行框架吗？",
@@ -528,11 +528,11 @@
    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
    "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use ",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 3,
+   "upvotes": 4,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41229.png",
    "url": "https://huggingface.co/papers/2612.41229",
    "title_zh": "LLM 审稿人偏爱 LLM 改写的论文吗？来自中性改写与录用最大化改写的证据",
-   "summary_zh": "LLM 越来越多地同时参与科学论文的写作与评审。这种重叠引发了一个公平性问题：LLM 评审者是否会偏爱经 LLM 改写的稿件，而非同一作品的人工撰写版本？这种偏好可能使不使用"
+   "summary_zh": "LLM 越来越多地同时参与论文写作与评审。这种重叠引发了公平性问题：LLM 审稿人是否偏爱 LLM 改写的稿件胜过同一工作的真人版本？这种偏好可能使不使用……"
   },
   {
    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
@@ -562,7 +562,7 @@
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35130.png",
    "url": "https://huggingface.co/papers/2612.35130",
    "title_zh": "MetaEDA-Bench：AI 智能体能构建设计芯片的工具吗？",
-   "summary_zh": "设计人员使用现有的电子设计自动化（EDA）工具将规格说明转化为版图。AI 智能体能否为给定电路构建这类工具？我们将这一任务称为 MetaEDA。我们提出了 MetaEDA-Bench，它在相同的 15 个开源"
+   "summary_zh": "设计者使用现有的电子设计自动化（EDA）工具把规格变成版图。AI 智能体能为给定电路构建这类工具吗？我们称此任务为 MetaEDA，并推出 MetaEDA-Bench，在同样的 15 个开源……"
   }
  ],
  "leaderboard": [
@@ -669,7 +669,7 @@
    "url": "https://github.com/google/GNM",
    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "lang": "Python",
-   "stars_week": "7,767 stars this week",
+   "stars_week": "7,764 stars this week",
    "desc_zh": "一个参数化人体模型与感知技术栈的开放生态，从 GNM Head 开始。"
   },
   {
@@ -677,7 +677,7 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars_week": "9,306 stars this week",
+   "stars_week": "8,807 stars this week",
    "desc_zh": "用代码制作电影级发布影片与动态设计，由你的编程智能体导演。"
   },
   {
@@ -685,7 +685,7 @@
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "lang": "Python",
-   "stars_week": "4,978 stars this week",
+   "stars_week": "6,164 stars this week",
    "desc_zh": "将任意网站逆向工程为类型化的 API 客户端。支持 Claude Code、Codex、Cursor 与 OpenCode。"
   },
   {
@@ -693,7 +693,7 @@
    "url": "https://github.com/deepseek-ai/3FS",
    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "lang": "C++",
-   "stars_week": "2,137 stars this week",
+   "stars_week": "2,021 stars this week",
    "desc_zh": "一款高性能分布式文件系统，专为应对 AI 训练与推理负载的挑战而设计。"
   },
   {
@@ -701,7 +701,7 @@
    "url": "https://github.com/fastrepl/anarlog",
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars_week": "4,169 stars this week",
+   "stars_week": "3,827 stars this week",
    "desc_zh": "开源、本地优先的 AI 记事本，用于私密会议。无机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代品。"
   },
   {
@@ -709,7 +709,7 @@
    "url": "https://github.com/NVIDIA/garak",
    "desc": "the LLM vulnerability scanner",
    "lang": "Python",
-   "stars_week": "2,675 stars this week",
+   "stars_week": "2,811 stars this week",
    "desc_zh": "LLM 漏洞扫描器"
   },
   {
@@ -717,16 +717,16 @@
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "lang": "Python",
-   "stars_week": "3,482 stars this week",
+   "stars_week": "3,586 stars this week",
    "desc_zh": "「Vibe-Trading：你的个人交易智能体」"
   },
   {
    "repo": "sickn33/agentic-awesome-skills",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
-   "desc": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "lang": "Python",
-   "stars_week": "3,351 stars this week",
-   "desc_zh": "3,967+ 个可复用的 AI agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 提供本地目录发现、agent 自主选择与计划预览，支持 CLI、MCP 与插件。"
+   "stars_week": "3,392 stars this week",
+   "desc_zh": "3,978+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 与 Gemini CLI。AAS Core 新增本地目录发现、智能体自主选择与计划预览。支持 CLI、MCP 与插件。"
   }
  ],
  "news": [
