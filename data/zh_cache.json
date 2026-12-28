@@ -405,5 +405,7 @@
 "Obliteratus GLM 5.4 Obliterated (OBLITERATUS/GLM-5.4-OBLITERATED, FP8) is an abliterated variant of Z.ai's GLM 5.4 with a 262,144-token context window and up to 131,072 output tokens. It supports text and inline image vi": "Obliteratus GLM 5.4 Obliterated（OBLITERATUS/GLM-5.4-OBLITERATED，FP8）是 Z.ai GLM 5.4 的去审查（abliterated）变体，上下文窗口 262,144 token，输出上限 131,072 token。支持文本与内嵌图像视",
 "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "3,978+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 与 Gemini CLI。AAS Core 新增本地目录发现、智能体自主选择与计划预览。支持 CLI、MCP 与插件。",
 "Macaron V1.1 Venti Ultra is MindLab's flagship multimodal reasoning model for complex coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling,": "Macaron V1.1 Venti Ultra 是 MindLab 的旗舰多模态推理模型，面向复杂的编程、分析和基于工具的工作流。它接受文本和图像输入并返回文本，具备常开推理、工具调用，",
-"📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达": "📡 你专属的 AI 新闻雷达。生成英文与中文的每日简报。| 用 AI 构建你专属的新闻雷达"
+"📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达": "📡 你专属的 AI 新闻雷达。生成英文与中文的每日简报。| 用 AI 构建你专属的新闻雷达",
+"Dedicated cryptanalysis safeguards for Gemini": "为 Gemini 设立的专门密码分析防护措施",
+"4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "4,009+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 与 Gemini CLI。AAS Core 新增本地目录发现、智能体自主选择与计划预览功能。支持 CLI、MCP 与插件。"
 }
