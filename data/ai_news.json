@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 20:13",
- "updated_epoch": 1798460036,
+ "updated": "2026-12-29 08:15",
+ "updated_epoch": 1798503308,
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -164,29 +164,18 @@
    "id": "zai-org/GLM-5.4",
    "name": "zai-org/GLM-5.4",
    "author": "zai-org",
-   "likes": 1129,
-   "downloads": 14124,
+   "likes": 1201,
+   "downloads": 16497,
    "pipeline": "text-generation",
    "created": "2026-12-01T12:44:53.000Z",
    "date": "2026-12-01",
    "url": "https://huggingface.co/zai-org/GLM-5.4"
   },
   {
-   "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "name": "meta-models/Muse-Glimmer-1.5-30B",
-   "author": "meta-models",
-   "likes": 2233,
-   "downloads": 83905,
-   "pipeline": "image-text-to-text",
-   "created": "2026-12-10T21:32:05.000Z",
-   "date": "2026-12-10",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
-  },
-  {
    "id": "TelegramMessenger/TinyASR",
    "name": "TelegramMessenger/TinyASR",
    "author": "TelegramMessenger",
-   "likes": 849,
+   "likes": 1106,
    "downloads": 0,
    "pipeline": "automatic-speech-recognition",
    "created": "2026-12-17T03:48:21.000Z",
@@ -194,33 +183,44 @@
    "url": "https://huggingface.co/TelegramMessenger/TinyASR"
   },
   {
-   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "author": "mistralai",
-   "likes": 3005,
-   "downloads": 52407,
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "name": "meta-models/Muse-Glimmer-1.5-30B",
+   "author": "meta-models",
+   "likes": 2284,
+   "downloads": 90848,
    "pipeline": "image-text-to-text",
-   "created": "2026-12-16T13:29:19.000Z",
-   "date": "2026-12-16",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   "created": "2026-12-10T21:32:05.000Z",
+   "date": "2026-12-10",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
    "name": "Qwen/Qwen4-35B-A3B",
    "author": "Qwen",
-   "likes": 12043,
-   "downloads": 567520,
+   "likes": 12141,
+   "downloads": 582664,
    "pipeline": "image-text-to-text",
    "created": "2026-12-03T02:45:46.000Z",
    "date": "2026-12-03",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "author": "mistralai",
+   "likes": 3068,
+   "downloads": 55069,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-16T13:29:19.000Z",
+   "date": "2026-12-16",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
    "id": "FermionResearch/Neutrino-2",
    "name": "FermionResearch/Neutrino-2",
    "author": "FermionResearch",
-   "likes": 661,
-   "downloads": 12050,
+   "likes": 708,
+   "downloads": 14797,
    "pipeline": "text-generation",
    "created": "2026-12-23T13:48:21.000Z",
    "date": "2026-12-23",
@@ -230,30 +230,19 @@
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "author": "deepseek-ai",
-   "likes": 5367,
-   "downloads": 235891,
+   "likes": 5428,
+   "downloads": 246100,
    "pipeline": "image-text-to-text",
    "created": "2026-12-12T15:40:56.000Z",
    "date": "2026-12-12",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
-   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "author": "nvidia",
-   "likes": 1246,
-   "downloads": 22136,
-   "pipeline": "text-generation",
-   "created": "2026-12-18T05:31:50.000Z",
-   "date": "2026-12-18",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-  },
-  {
    "id": "tencent/Hy4.1-flash",
    "name": "tencent/Hy4.1-flash",
    "author": "tencent",
-   "likes": 489,
-   "downloads": 6320,
+   "likes": 522,
+   "downloads": 7959,
    "pipeline": "image-text-to-text",
    "created": "2026-12-22T12:27:47.000Z",
    "date": "2026-12-22",
@@ -263,23 +252,26 @@
    "id": "inclusionAI/Ling-3.3-flash",
    "name": "inclusionAI/Ling-3.3-flash",
    "author": "inclusionAI",
-   "likes": 470,
-   "downloads": 2934,
+   "likes": 514,
+   "downloads": 4141,
    "pipeline": "image-text-to-text",
    "created": "2026-12-24T06:30:25.000Z",
    "date": "2026-12-24",
    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+  },
+  {
+   "id": "Lightricks/LTX-2.5",
+   "name": "Lightricks/LTX-2.5",
+   "author": "Lightricks",
+   "likes": 17778,
+   "downloads": 3805272,
+   "pipeline": "image-to-video",
+   "created": "2026-07-23T07:55:24.000Z",
+   "date": "2026-07-23",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5"
   }
  ],
  "official": [
-  {
-   "source": "DeepMind",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "date": "2026-12-27",
-   "time": "2026-12-27 22:50",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "title_zh": "为 Gemini 设立的专门密码分析防护措施"
-  },
   {
    "source": "OpenAI",
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -303,36 +295,34 @@
    "time": "2026-12-21 14:00",
    "url": "https://openai.com/index/gpt-ada-physics",
    "title_zh": "GPT-Ada 帮助物理学家在数十年难题上取得进展"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "date": "2026-12-17",
-   "time": "2026-12-17 04:03",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "date": "2026-12-17",
-   "time": "2026-12-17 00:00",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
   }
  ],
  "modelsdev": [
   {
    "id": "inclusionai/ling-3.3-flash",
    "name": "Ling 3.3 Flash",
-   "provider": "trustedrouter",
+   "provider": "novita-ai",
+   "date": "2026-12-26",
+   "created": 1798257600,
+   "context": 1000000,
+   "price_in": 0.35,
+   "price_out": 1.35,
+   "desc": "Native multimodal hybrid-linear MoE model with 564B total and 25B active parameters for scientific reasoning, coding, document understanding, and agent workflows",
+   "url": "https://models.dev/models/inclusionai/ling-3.3-flash",
+   "source": "models.dev",
+   "desc_zh": "原生多模态混合线性 MoE 模型，总参数 564B、激活参数 25B，面向科学推理、编程、文档理解与智能体工作流"
+  },
+  {
+   "id": "deepinfra/ling-3.3-flash",
+   "name": "Ling 3.3 Flash (DeepInfra)",
+   "provider": "llmgateway-providers",
    "date": "2026-12-26",
    "created": 1798257600,
    "context": 262144,
-   "price_in": 0.3165,
-   "price_out": 0.9495,
+   "price_in": 0.3,
+   "price_out": 0.9,
    "desc": "Native multimodal hybrid-linear MoE model with 564B total and 25B active parameters for scientific reasoning, coding, document understanding, and agent workflows",
-   "url": "https://models.dev/models/inclusionai/ling-3.3-flash",
+   "url": "https://models.dev/models/deepinfra/ling-3.3-flash",
    "source": "models.dev",
    "desc_zh": "原生多模态混合线性 MoE 模型，总参数 564B、激活参数 25B，面向科学推理、编程、文档理解与智能体工作流"
   },
@@ -407,6 +397,20 @@
    "desc_zh": "DealignAI 基于 DeepSeek V4.1 Flash 1214 权重编辑的网络安全变体，用于授权的漏洞研究、安全代码审查和智能体工作流。支持文本和图像输入，可调用工具，并返回结构化"
   },
   {
+   "id": "deepinfra/hy4.1-flash",
+   "name": "Hy4.1 Flash (DeepInfra)",
+   "provider": "llmgateway-providers",
+   "date": "2026-12-24",
+   "created": 1798084800,
+   "context": 1048576,
+   "price_in": 0.07,
+   "price_out": 0.281,
+   "desc": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token contex",
+   "url": "https://models.dev/models/deepinfra/hy4.1-flash",
+   "source": "models.dev",
+   "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
+  },
+  {
    "id": "tencent/hy4.1-flash",
    "name": "Hy4.1 Flash (Tencent Cloud)",
    "provider": "llmgateway-providers",
@@ -421,54 +425,76 @@
    "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
   },
   {
-   "id": "hy4-flash",
+   "id": "tencent/Hy4.1-flash",
    "name": "Hy4.1 flash",
-   "provider": "tencent-token-plan",
+   "provider": "huggingface",
    "date": "2026-12-24",
    "created": 1798084800,
    "context": 1048576,
-   "price_in": 0.0749,
-   "price_out": 0.2994,
+   "price_in": 0.056,
+   "price_out": 0.2248,
    "desc": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token contex",
-   "url": "https://models.dev/models/hy4-flash",
+   "url": "https://models.dev/models/tencent/Hy4.1-flash",
    "source": "models.dev",
    "desc_zh": "腾讯 Hy flash 系列更新的多模态 MoE 模型，220B 参数（激活 12B），扩大了后训练规模，面向知识工作、前端开发与计算机操作，支持图像理解和 1M token 上下文"
-  },
-  {
-   "id": "tencent/hy4.1-flash:tee",
-   "name": "Hy4.1 flash (TEE)",
-   "provider": "openrouter",
-   "date": "2026-12-24",
-   "created": 1798084800,
-   "context": 1048576,
-   "price_in": 0.6,
-   "price_out": 2.4,
-   "desc": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-   "url": "https://models.dev/models/tencent/hy4.1-flash:tee",
-   "source": "models.dev",
-   "desc_zh": "腾讯 Hy 推理模型，面向编程、指令遵循与智能体任务"
-  },
-  {
-   "id": "fortytwo/laser-blue",
-   "name": "Laser Blue",
-   "provider": "fortytwo",
-   "date": "2026-12-24",
-   "created": 1798084800,
-   "context": 1048576,
-   "price_in": 0.225,
-   "price_out": 0.9,
-   "desc": "Fortytwo reasoning model for ML research, math and agentic coding, post-trained from DeepSeek V4.1 Flash 1214",
-   "url": "https://models.dev/models/fortytwo/laser-blue",
-   "source": "models.dev",
-   "desc_zh": "Fortytwo 推理模型，面向机器学习研究、数学和智能体编程，基于 DeepSeek V4.1 Flash 1214 后训练"
   }
  ],
  "papers": [
   {
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+   "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reas",
+   "published": "2026-12-23T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40160.png",
+   "url": "https://huggingface.co/papers/2612.40160",
+   "title_zh": "乘积误差网络：面向美国本土雷达降雨误差概率偏差订正的深度学习框架",
+   "summary_zh": "地面雷达网络在大范围内提供近实时降水观测，为美国本土（CONUS）的交通管理者、飞行员、水文学家和气象学家提供关键决策支持。出于实际原…"
+  },
+  {
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+   "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a chall",
+   "published": "2026-12-22T19:00:00.000Z",
+   "upvotes": 1,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38166.png",
+   "url": "https://huggingface.co/papers/2612.38166",
+   "title_zh": "AF-JEV：边学新技能边持续聆听的音频忠实 JEV 模型",
+   "summary_zh": "许多音频应用需要快速决策，例如判断谁在说话、如何说话、在哪里说话，而不是生成转录文本。近期的 JEV 模型只需一次前向传播即可做出音频决策，无需解码答案。然而，训练 JEV 模型仍然是一项挑…"
+  },
+  {
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of t",
+   "published": "2026-12-16T11:47:52.000Z",
+   "upvotes": 6,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27322.png",
+   "url": "https://huggingface.co/papers/2612.27322",
+   "title_zh": "MinervaE：用两种枢纽语言训练开源多语言 MoE",
+   "summary_zh": "大语言模型（LLM）能力日益增强，但其能力背后的数据与训练过程往往仍不透明。近期的开源努力提升了可复现性，但仍以英语为中心，限制了对……的研究"
+  },
+  {
+   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+   "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provi",
+   "published": "2026-12-23T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40950.png",
+   "url": "https://huggingface.co/papers/2612.40950",
+   "title_zh": "SIFT-4D：面向真实视频前馈式 4D 重建与跟踪的选择性迁移学习",
+   "summary_zh": "稳健的 4D 重建与跟踪对理解动态世界至关重要。虽然近期的前馈式 4D 模型在合成数据上扩展效果良好，但将其适配到真实视频仍鲜有探索。视觉基础模型可以提…"
+  },
+  {
+   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+   "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to da",
+   "published": "2026-12-18T19:00:00.000Z",
+   "upvotes": 3,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32646.png",
+   "url": "https://huggingface.co/papers/2612.32646",
+   "title_zh": "迈向日常第一人称助手：跨重复日常体验的记忆基准测试",
+   "summary_zh": "在多模态大语言模型的驱动下，智能眼镜上的第一人称助手有望通过回忆人们遗忘的日常生活细节来扩展人类记忆。然而，日常生活中充满了熟悉的惯例，其细节每天都在变…"
+  },
+  {
    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
    "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 0,
+   "upvotes": 3,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40707.png",
    "url": "https://huggingface.co/papers/2612.40707",
    "title_zh": "BenchSage：从自然语言需求构建可执行的智能体基准",
@@ -478,7 +504,7 @@
    "title": "Motion World Models for Robot Control",
    "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 2,
+   "upvotes": 3,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41448.png",
    "url": "https://huggingface.co/papers/2612.41448",
    "title_zh": "用于机器人控制的运动世界模型",
@@ -488,7 +514,7 @@
    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
    "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and",
    "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 1,
+   "upvotes": 2,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40750.png",
    "url": "https://huggingface.co/papers/2612.40750",
    "title_zh": "UniLatent：跨异构图像与视频 VAE 的可扩展潜空间对齐",
@@ -498,7 +524,7 @@
    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
    "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline,",
    "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 3,
+   "upvotes": 11,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37545.png",
    "url": "https://huggingface.co/papers/2612.37545",
    "title_zh": "Basil 1B：以资源高效训练构建推理型扩散语言模型",
@@ -508,61 +534,11 @@
    "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
    "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via b",
    "published": "2026-12-20T19:00:00.000Z",
-   "upvotes": 9,
+   "upvotes": 13,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27098.png",
    "url": "https://huggingface.co/papers/2612.27098",
    "title_zh": "Skydive Duo：桥接而非吞没——面向无漂移多模态与全双工语音的可微潜空间桥接",
    "summary_zh": "桥接模态至关重要。它决定了大语言模型（LLM）如何感知、推理和处理连续的感官流，同时不牺牲后训练得到的智能。然而主流设计要么迫使 LLM 吞下原始 token、经由 b"
-  },
-  {
-   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-   "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users ",
-   "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 12,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41334.png",
-   "url": "https://huggingface.co/papers/2612.41334",
-   "title_zh": "NumericBridge：在现有 GPU 与 NPU 软件栈上大规模缓解数值差异",
-   "summary_zh": "在现有 GPU 与 NPU 软件栈之间迁移大语言模型，会改变其预测和参数更新。对 AI 基础设施工程师而言，跨软件版本复现、诊断和修复这些差异可能非常耗时。用户"
-  },
-  {
-   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-   "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accounta",
-   "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 5,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37753.png",
-   "url": "https://huggingface.co/papers/2612.37753",
-   "title_zh": "UniVA-Skill：面向视频制作自动化的全栈智能体框架",
-   "summary_zh": "视频模型如今能渲染出足以用于广告或短片的镜头。但单条提示词仍很少能产出客户会接受的成片。商业作品必须遵循简报、在各镜头间保持制作工艺一致，并保持可问责"
-  },
-  {
-   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
-   "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing.",
-   "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 1,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40423.png",
-   "url": "https://huggingface.co/papers/2612.40423",
-   "title_zh": "肋与壁相交之处：部分扫描薄壁零件上 CAD 智能体的交界证据",
-   "summary_zh": "编码智能体如今能为三维扫描编写可编辑的 CAD 程序，但在薄壁零件上它们整体形状对了、交界处却错了：壁、肋与凸台相交之处，圆角被留成尖角，肋够不到其壁面，加强筋也缺失。"
-  },
-  {
-   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
-   "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode ric",
-   "published": "2026-12-23T19:00:00.000Z",
-   "upvotes": 1,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40471.png",
-   "url": "https://huggingface.co/papers/2612.40471",
-   "title_zh": "HOI-World：面向手物交互的视频与四维几何联合生成",
-   "summary_zh": "在四维空间中预测手物交互（HOI）颇具挑战，因为严重遮挡和有限的 HOI 标注使人难以仅从任务专用数据集中学到广泛的交互先验。与此同时，大规模视频生成模型编码了丰"
-  },
-  {
-   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-cond",
-   "published": "2026-12-22T19:00:00.000Z",
-   "upvotes": 26,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37610.png",
-   "url": "https://huggingface.co/papers/2612.37610",
-   "title_zh": "说、计划、切换：面向演进用户意图行动的基准与交互式智能体框架",
-   "summary_zh": "当用户开口修改正在进行的任务时，机器人必须基于先前动作留下的状态进行规划，并在不重置环境的情况下切换任务。现有的视觉-语言-动作（VLA）任务切换方法通常缺乏语音交互，而音频条件"
   }
  ],
  "leaderboard": [
@@ -570,64 +546,64 @@
    "name": "Claude Opus 5.6 Max, Default Fallback",
    "score": 65.0,
    "cost": "$11.54",
-   "time": "27.5",
-   "latency": "178.86",
+   "time": "27.2",
+   "latency": "168.57",
    "context": "1M"
   },
   {
    "name": "Claude Fable 5.2 Max, Default Fallback",
    "score": 62.0,
    "cost": "$32.67",
-   "time": "51.3",
-   "latency": "234.73",
+   "time": "51.4",
+   "latency": "247.12",
    "context": "1M"
   },
   {
    "name": "GPT-6.3 Astra Max",
    "score": 61.0,
    "cost": "$8.71",
-   "time": "16.0",
-   "latency": "145.95",
+   "time": "16.5",
+   "latency": "150.67",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Neon Xhigh",
    "score": 59.0,
    "cost": "$10.81",
-   "time": "22.1",
-   "latency": "51.57",
+   "time": "22.7",
+   "latency": "51.94",
    "context": "1M"
   },
   {
    "name": "Claude Sonnet 5.6 Max, Default Fallback",
    "score": 59.0,
    "cost": "$7.96",
-   "time": "21.9",
-   "latency": "124.69",
+   "time": "22.0",
+   "latency": "120.93",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Carbon High",
    "score": 55.0,
    "cost": "$8.75",
-   "time": "29.9",
-   "latency": "64.01",
+   "time": "30.5",
+   "latency": "63.01",
    "context": "1M"
   },
   {
    "name": "Gemini Helium Xhigh",
    "score": 55.0,
    "cost": "$3.80",
-   "time": "12.7",
-   "latency": "29.03",
+   "time": "12.6",
+   "latency": "30.48",
    "context": "1M"
   },
   {
    "name": "GPT-6.2 Sol Max",
    "score": 54.0,
    "cost": "$1.14",
-   "time": "9.4",
-   "latency": "77.55",
+   "time": "9.5",
+   "latency": "77.53",
    "context": "1M"
   },
   {
@@ -635,15 +611,15 @@
    "score": 51.0,
    "cost": "$3.74",
    "time": "15.7",
-   "latency": "48.39",
+   "latency": "51.00",
    "context": "1M"
   },
   {
    "name": "GPT-6.1 Terra Max",
    "score": 47.0,
    "cost": "$1.08",
-   "time": "14.8",
-   "latency": "153.66",
+   "time": "15.2",
+   "latency": "160.14",
    "context": "1M"
   },
   {
@@ -658,8 +634,8 @@
    "name": "Kimi K3.2 Flash Max",
    "score": 44.0,
    "cost": "$1.64",
-   "time": "--",
-   "latency": "--",
+   "time": "35.8",
+   "latency": "33.19",
    "context": "1M"
   }
  ],
@@ -669,7 +645,7 @@
    "url": "https://github.com/Thysrael/Horizon",
    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
    "lang": "Python",
-   "stars_week": "4,365 stars this week",
+   "stars_week": "6,163 stars this week",
    "desc_zh": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
   },
   {
@@ -677,7 +653,7 @@
    "url": "https://github.com/google/GNM",
    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "lang": "Python",
-   "stars_week": "6,797 stars this week",
+   "stars_week": "5,340 stars this week",
    "desc_zh": "一个参数化人体模型与感知技术栈的开放生态，从 GNM Head 开始。"
   },
   {
@@ -685,7 +661,7 @@
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "lang": "Python",
-   "stars_week": "7,331 stars this week",
+   "stars_week": "7,825 stars this week",
    "desc_zh": "将任意网站逆向工程为类型化的 API 客户端。支持 Claude Code、Codex、Cursor 与 OpenCode。"
   },
   {
@@ -693,7 +669,7 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars_week": "8,024 stars this week",
+   "stars_week": "6,968 stars this week",
    "desc_zh": "用代码制作电影级发布影片与动态设计，由你的编程智能体导演。"
   },
   {
@@ -701,7 +677,7 @@
    "url": "https://github.com/deepseek-ai/3FS",
    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "lang": "C++",
-   "stars_week": "2,004 stars this week",
+   "stars_week": "1,672 stars this week",
    "desc_zh": "一款高性能分布式文件系统，专为应对 AI 训练与推理负载的挑战而设计。"
   },
   {
@@ -709,7 +685,7 @@
    "url": "https://github.com/fastrepl/anarlog",
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars_week": "3,474 stars this week",
+   "stars_week": "2,923 stars this week",
    "desc_zh": "开源、本地优先的 AI 记事本，用于私密会议。无机器人、本地 SQLite、自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代品。"
   },
   {
@@ -717,7 +693,7 @@
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "lang": "Python",
-   "stars_week": "3,217 stars this week",
+   "stars_week": "3,228 stars this week",
    "desc_zh": "「Vibe-Trading：你的个人交易智能体」"
   },
   {
@@ -725,7 +701,7 @@
    "url": "https://github.com/mlflow/mlflow",
    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
    "lang": "Python",
-   "stars_week": "1,320 stars this week",
+   "stars_week": "1,426 stars this week",
    "desc_zh": "面向智能体、LLM 和机器学习模型的开源 AI 工程平台。MLflow 让各种规模的团队都能调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型和数据的访问。"
   }
  ],
