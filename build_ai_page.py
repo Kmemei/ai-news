@@ -261,8 +261,10 @@ def render_models(models, hf_models, official, modelsdev, now_ts):
         key = _norm_model_name(short)
         if not key or key in seen:
             continue
-        seen.add(key)
         created = m.get("created") or ""
+        if "T" in created and now_ts - int(datetime.fromisoformat(created.replace("Z", "+00:00")).timestamp()) > 14 * 86400:
+            continue
+        seen.add(key)
         new = bool(created) and (now_ts - int(datetime.fromisoformat(created.replace("Z", "+00:00")).timestamp()) < 48 * 3600) if "T" in created else False
         badge = '<span class="chip new">新</span>' if new else f'<span class="dates">{E(created[:10] if created else "")}</span>'
         pipe = HF_PIPE.get(m.get("pipeline") or "", "")
@@ -372,6 +374,117 @@ def render_news(items):
     return "\n".join(out)
 
 
+SNAPSHOT = BASE / "data" / "snapshot.json"
+FREE_OFFERS = BASE / "data" / "free_offers.json"
+
+
+def _all_priced(models, modelsdev):
+    """去重后的带价模型：同名只留最便宜的一条。"""
+    best = {}
+    for m in list(models) + list(modelsdev):
+        try:
+            pi, po = float(m.get("price_in") or 0), float(m.get("price_out") or 0)
+        except Exception:
+            continue
+        if pi <= 0 and po <= 0:
+            continue
+        key = _norm_model_name(m.get("name", ""))
+        if not key:
+            continue
+        cur = best.get(key)
+        if cur is None or (pi + po) < (cur[1] + cur[2]):
+            best[key] = (m, pi, po)
+    return best
+
+
+def render_changes(models, modelsdev, lb, now_ts, updated=""):
+    """和上次构建的快照对比：新模型、价格变化、榜单变化。"""
+    priced = _all_priced(models, modelsdev)
+    cur = {k: [v[1], v[2], v[0].get("name", "")] for k, v in priced.items()}
+    cur_lb = {r["name"]: r["score"] for r in lb}
+    prev = {}
+    if SNAPSHOT.is_file():
+        try:
+            prev = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
+        except Exception:
+            prev = {}
+    if prev.get("updated") == updated and prev.get("items") is not None:
+        items = prev["items"]
+        rows = "".join(f'<div class="nrow"><span class="nt">{it}</span></div>' for it in items[:12])
+        if not items:
+            return '<div class="news"><div class="nrow"><span class="nt">自上次更新以来没有新模型、价格或榜单变化。</span></div></div>'
+        return f'<div class="news">{rows}</div>'
+    items = []
+    if prev.get("models"):
+        for k, (pi, po, name) in cur.items():
+            if k not in prev["models"]:
+                items.append(f'新模型 <b>{E(name)}</b>，输入 {fmt_price(pi)} / 输出 {fmt_price(po)}')
+            else:
+                ppi, ppo = prev["models"][k][0], prev["models"][k][1]
+                if (ppi, ppo) != (pi, po):
+                    items.append(f'<b>{E(name)}</b> 价格变化：{fmt_price(ppi)}/{fmt_price(ppo)} → {fmt_price(pi)}/{fmt_price(po)}')
+        for name, score in cur_lb.items():
+            old = (prev.get("lb") or {}).get(name)
+            if old is not None and old != score:
+                items.append(f'榜单 <b>{E(name)}</b> 智能指数 {old:.0f} → {score:.0f}')
+    else:
+        recent = [m for m in list(models) + list(modelsdev)
+                  if now_ts - int(m.get("created") or 0) < 72 * 3600]
+        for m in recent[:6]:
+            items.append(f'近三天新模型 <b>{E(m.get("name",""))}</b>（{E(m.get("date",""))}）')
+    SNAPSHOT.write_text(json.dumps({"models": cur, "lb": cur_lb, "updated": updated, "items": items}, ensure_ascii=False), encoding="utf-8")
+    if not items:
+        return '<div class="news"><div class="nrow"><span class="nt">自上次更新以来没有新模型、价格或榜单变化。</span></div></div>'
+    rows = "".join(f'<div class="nrow"><span class="nt">{it}</span></div>' for it in items[:12])
+    return f'<div class="news">{rows}</div>'
+
+
+def render_value(models, modelsdev):
+    """性价比：按输入+输出总价从低到高，上下文至少 128K。"""
+    rows = []
+    for m, pi, po in _all_priced(models, modelsdev).values():
+        try:
+            ctx = int(m.get("context") or 0)
+        except Exception:
+            ctx = 0
+        if ctx and ctx < 128_000:
+            continue
+        rows.append((pi + po, m, pi, po))
+    rows.sort(key=lambda x: x[0])
+    out = []
+    for _, m, pi, po in rows[:8]:
+        out.append(f'''<a class="card" href="{E(m.get("url","#"))}" target="_blank" rel="noopener">
+  <div class="modelname">{E(m.get("name",""))}</div>
+  <div class="meta"><span>上下文 <b>{E(fmt_ctx(m.get("context")))}</b></span><span>输入 <b>{fmt_price(pi)}</b></span><span>输出 <b>{fmt_price(po)}</b></span></div>
+</a>''')
+    return "\n".join(out)
+
+
+def render_free(now):
+    if not FREE_OFFERS.is_file():
+        return ""
+    try:
+        offers = json.loads(FREE_OFFERS.read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    out = []
+    for o in offers:
+        try:
+            ends = datetime.fromisoformat(o["ends"]).replace(tzinfo=TZ)
+        except Exception:
+            continue
+        days = (ends.date() - now.date()).days
+        if days < 0:
+            continue
+        left = "今天截止" if days == 0 else f"还剩 {days} 天"
+        out.append(f'''<a class="card" href="{E(o.get("url","#"))}" target="_blank" rel="noopener">
+  <div class="top"><span class="chip prov">{E(o.get("name",""))}</span><span class="chip new">{left}</span></div>
+  <p class="desc" style="-webkit-line-clamp:3">{E(o.get("detail",""))}</p>
+  <div class="meta"><span>截止 {E(o.get("ends",""))}</span></div>
+</a>''')
+    return "\n".join(out)
+
+
 def main():
     d = json.loads(DATA.read_text(encoding="utf-8"))
     now = datetime.now(TZ)
@@ -391,7 +504,7 @@ def main():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 前沿雷达 · 新模型 / 论文 / 榜单 / 热门项目</title>
+<title>AI 前沿雷达 · 今日变化 / 免费额度 / 性价比 / 新模型</title>
 <meta name="description" content="AI 前沿资讯聚合：新模型发布、AI 技术论文、评测排行、热门开源项目与快讯。">
 <style>{CSS}</style>
 </head>
@@ -401,22 +514,40 @@ def main():
   <div class="brandrow">
     <div class="brand">
       <h1>AI 前沿雷达<span class="dot">.</span></h1>
-      <p>新模型发布 · AI 技术 · 评测排行 · 热门项目 · 快讯 — 自动抓取公开来源，每天更新</p>
+      <p>今日变化 · 免费额度 · 性价比模型 · 新模型发布 · 快讯 — 自动抓取公开来源，每天两次更新</p>
     </div>
     <div class="chip-updated"><i></i>更新于 {E(updated)}</div>
   </div>
 </header>
 <nav class="tabs"><div class="inner">
-  <a href="#models">新模型</a><a href="#leaderboard">评测排行</a><a href="#papers">AI 技术 / 论文</a><a href="#repos">热门项目</a><a href="#news">快讯</a>
+  <a href="#changes">今日变化</a><a href="#free">免费额度</a><a href="#value">性价比</a><a href="#models">新模型</a><a href="#leaderboard">评测排行</a><a href="#news">快讯</a>
 </div></nav>
 
 <div class="stats">
   <div class="stat"><b>{len(models) + len(modelsdev) + len(hf_models)}</b><span>多源新模型</span></div>
   <div class="stat"><b>{len(lb)}</b><span>榜单条目</span></div>
-  <div class="stat"><b>{len(papers)}</b><span>今日热门论文</span></div>
   <div class="stat"><b>{len(repos)}</b><span>本周热门项目</span></div>
   <div class="stat"><b>{len(news)}</b><span>条快讯</span></div>
 </div>
+
+<section id="changes">
+  <div class="sechead"><h2><span class="bar"></span>今日变化</h2><span class="sub">与上次更新对比：新模型 · 价格变化 · 榜单变化</span></div>
+  {render_changes(models, modelsdev, lb, now_ts, updated)}
+</section>
+
+<section id="free">
+  <div class="sechead"><h2><span class="bar"></span>免费额度雷达</h2><span class="sub">正在进行的免费活动，过期自动下线</span></div>
+  <div class="grid2">
+{render_free(now)}
+  </div>
+</section>
+
+<section id="value">
+  <div class="sechead"><h2><span class="bar"></span>性价比模型</h2><span class="sub">上下文 ≥128K，按输入+输出总价从低到高（美元/百万 token）</span></div>
+  <div class="grid2">
+{render_value(models, modelsdev)}
+  </div>
+</section>
 
 <section id="models">
   <div class="sechead"><h2><span class="bar"></span>新模型发布</h2><span class="sub"><a href="https://openrouter.ai/models" target="_blank" rel="noopener">OpenRouter ↗</a> · <a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener">Hugging Face ↗</a> · <a href="https://models.dev" target="_blank" rel="noopener">models.dev ↗</a> · <a href="https://deepmind.google/blog/" target="_blank" rel="noopener">官方博客 ↗</a></span></div>
@@ -433,12 +564,6 @@ def main():
   {render_lb(lb)}
 </section>
 
-<section id="papers">
-  <div class="sechead"><h2><span class="bar"></span>AI 技术 / 论文</h2><span class="sub">Hugging Face 每日论文榜 · <a href="https://huggingface.co/papers" target="_blank" rel="noopener">来源 ↗</a></span></div>
-  <div class="grid2">
-{render_papers(papers)}
-  </div>
-</section>
 
 <section id="repos">
   <div class="sechead"><h2><span class="bar"></span>热门 AI 项目</h2><span class="sub">GitHub Trending 周榜 · <a href="https://github.com/trending?since=weekly" target="_blank" rel="noopener">来源 ↗</a></span></div>
