@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 20:13",
- "updated_epoch": 1798719190,
+ "updated": "2027-01-01 08:15",
+ "updated_epoch": 1798762503,
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -164,7 +164,7 @@
    "id": "TelegramMessenger/TinyASR",
    "name": "TelegramMessenger/TinyASR",
    "author": "TelegramMessenger",
-   "likes": 3472,
+   "likes": 3729,
    "downloads": 0,
    "pipeline": "automatic-speech-recognition",
    "created": "2026-12-17T03:48:21.000Z",
@@ -175,96 +175,96 @@
    "id": "openbmb/MiniCPM-o-5_5",
    "name": "openbmb/MiniCPM-o-5_5",
    "author": "openbmb",
-   "likes": 886,
-   "downloads": 702,
+   "likes": 950,
+   "downloads": 3182,
    "pipeline": "any-to-any",
    "created": "2026-12-28T07:14:29.000Z",
    "date": "2026-12-28",
    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
   },
   {
-   "id": "FermionResearch/Neutrino-2",
-   "name": "FermionResearch/Neutrino-2",
-   "author": "FermionResearch",
-   "likes": 1210,
-   "downloads": 19361,
-   "pipeline": "text-generation",
-   "created": "2026-12-23T13:48:21.000Z",
-   "date": "2026-12-23",
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2"
-  },
-  {
    "id": "Qwen/Qwen4-35B-A3B",
    "name": "Qwen/Qwen4-35B-A3B",
    "author": "Qwen",
-   "likes": 12587,
-   "downloads": 620206,
+   "likes": 12670,
+   "downloads": 639930,
    "pipeline": "image-text-to-text",
    "created": "2026-12-03T02:45:46.000Z",
    "date": "2026-12-03",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "name": "meta-models/Muse-Glimmer-1.5-30B",
-   "author": "meta-models",
-   "likes": 2585,
-   "downloads": 106653,
-   "pipeline": "image-text-to-text",
-   "created": "2026-12-10T21:32:05.000Z",
-   "date": "2026-12-10",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+   "id": "FermionResearch/Neutrino-2",
+   "name": "FermionResearch/Neutrino-2",
+   "author": "FermionResearch",
+   "likes": 1241,
+   "downloads": 21384,
+   "pipeline": "text-generation",
+   "created": "2026-12-23T13:48:21.000Z",
+   "date": "2026-12-23",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2"
   },
   {
    "id": "sand-ai/MAGI-2",
    "name": "sand-ai/MAGI-2",
    "author": "sand-ai",
-   "likes": 662,
-   "downloads": 1113,
+   "likes": 683,
+   "downloads": 1919,
    "pipeline": "text-to-video",
    "created": "2026-12-20T10:55:29.000Z",
    "date": "2026-12-20",
    "url": "https://huggingface.co/sand-ai/MAGI-2"
   },
   {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "name": "meta-models/Muse-Glimmer-1.5-30B",
+   "author": "meta-models",
+   "likes": 2606,
+   "downloads": 115570,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-10T21:32:05.000Z",
+   "date": "2026-12-10",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
    "id": "neuphonic/neutts-mini-1",
    "name": "neuphonic/neutts-mini-1",
    "author": "neuphonic",
-   "likes": 972,
-   "downloads": 19390,
+   "likes": 1010,
+   "downloads": 22587,
    "pipeline": "text-to-speech",
    "created": "2026-12-15T14:57:55.000Z",
    "date": "2026-12-15",
    "url": "https://huggingface.co/neuphonic/neutts-mini-1"
   },
   {
-   "id": "zai-org/GLM-5.4",
-   "name": "zai-org/GLM-5.4",
-   "author": "zai-org",
-   "likes": 1449,
-   "downloads": 23342,
-   "pipeline": "image-text-to-text",
-   "created": "2026-12-01T12:44:53.000Z",
-   "date": "2026-12-01",
-   "url": "https://huggingface.co/zai-org/GLM-5.4"
-  },
-  {
    "id": "inclusionAI/Ling-3.3-flash",
    "name": "inclusionAI/Ling-3.3-flash",
    "author": "inclusionAI",
-   "likes": 655,
-   "downloads": 6402,
+   "likes": 667,
+   "downloads": 7607,
    "pipeline": "image-text-to-text",
    "created": "2026-12-24T06:30:25.000Z",
    "date": "2026-12-24",
    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
   },
   {
+   "id": "zai-org/GLM-5.4",
+   "name": "zai-org/GLM-5.4",
+   "author": "zai-org",
+   "likes": 1453,
+   "downloads": 26325,
+   "pipeline": "image-text-to-text",
+   "created": "2026-12-01T12:44:53.000Z",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/zai-org/GLM-5.4"
+  },
+  {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "author": "mistralai",
-   "likes": 3284,
-   "downloads": 60383,
+   "likes": 3309,
+   "downloads": 63506,
    "pipeline": "image-text-to-text",
    "created": "2026-12-16T13:29:19.000Z",
    "date": "2026-12-16",
@@ -272,14 +272,6 @@
   }
  ],
  "official": [
-  {
-   "source": "DeepMind",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "date": "2026-12-27",
-   "time": "2026-12-27 22:50",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "title_zh": "为 Gemini 设立的专门密码分析防护措施"
-  },
   {
    "source": "OpenAI",
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -303,25 +295,23 @@
    "time": "2026-12-21 14:00",
    "url": "https://openai.com/index/gpt-ada-physics",
    "title_zh": "GPT-Ada 帮助物理学家在数十年难题上取得进展"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "date": "2026-12-17",
-   "time": "2026-12-17 04:03",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿"
-  },
-  {
-   "source": "DeepMind",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "date": "2026-12-17",
-   "time": "2026-12-17 00:00",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
   }
  ],
  "modelsdev": [
+  {
+   "id": "bytedance/doubao-seed-2.1-pro",
+   "name": "Doubao Seed 2.1 Pro",
+   "provider": "nano-gpt",
+   "date": "2026-12-31",
+   "created": 1798689600,
+   "context": 256000,
+   "price_in": 1.2,
+   "price_out": 6.0,
+   "desc": "ByteDance’s Doubao Seed 2.1 Pro supports text, images and video in a 256,000-token context window. It can call tools and reason through multi-step tasks. Available on pay-as-you-go plans only. Zero data retention is unav",
+   "url": "https://models.dev/models/bytedance/doubao-seed-2.1-pro",
+   "source": "models.dev",
+   "desc_zh": "字节跳动的 Doubao Seed 2.1 Pro 支持文本、图像和视频，上下文窗口为 256,000 token。它能调用工具，并对多步任务进行推理。仅提供按量付费方案。零数据保留不可"
+  },
   {
    "id": "crux-alpha-free",
    "name": "Crux-Alpha Free",
@@ -365,16 +355,30 @@
    "desc_zh": "巴塞罗那超级计算中心（BSC-LT）推出的 40B 多语言指令微调模型，训练涵盖西班牙语、加泰罗尼亚语、巴斯克语、加利西亚语和英语等欧洲语言。支持工具调用与结构化…"
   },
   {
-   "id": "inclusionai/ling-3.3-flash",
+   "id": "salesforce-sovereign-intelligence/sov-omni-1-mini",
+   "name": "SOV-Omni 1 Mini",
+   "provider": "nano-gpt",
+   "date": "2026-12-29",
+   "created": 1798516800,
+   "context": 32768,
+   "price_in": 0.2,
+   "price_out": 0.4,
+   "desc": "Salesforce's open-weight, audio-native 31B model for voice agents. Processes speech directly alongside text and answers with text or tool calls across a 32,768-token context window.",
+   "url": "https://models.dev/models/salesforce-sovereign-intelligence/sov-omni-1-mini",
+   "source": "models.dev",
+   "desc_zh": "Salesforce 的开放权重、音频原生 31B 语音智能体模型。直接处理语音并结合文本，以文本或工具调用作答，上下文窗口为 32,768 token。"
+  },
+  {
+   "id": "ling-3.3-flash",
    "name": "Ling 3.3 Flash",
-   "provider": "trustedrouter",
+   "provider": "llmgateway",
    "date": "2026-12-26",
    "created": 1798257600,
-   "context": 1000000,
-   "price_in": 0.3165,
-   "price_out": 0.9495,
+   "context": 262144,
+   "price_in": 0.3,
+   "price_out": 0.9,
    "desc": "Native multimodal hybrid-linear MoE model with 564B total and 25B active parameters for scientific reasoning, coding, document understanding, and agent workflows",
-   "url": "https://models.dev/models/inclusionai/ling-3.3-flash",
+   "url": "https://models.dev/models/ling-3.3-flash",
    "source": "models.dev",
    "desc_zh": "原生多模态混合线性 MoE 模型，总参数 564B、激活参数 25B，面向科学推理、编程、文档理解与智能体工作流"
   },
@@ -433,42 +437,94 @@
    "url": "https://models.dev/models/TEE/mistral-nemo-instruct-2407",
    "source": "models.dev",
    "desc_zh": "Mistral Nemo Instruct 2407（12B，FP4）运行在硬件机密计算飞地（TEE）内，上下文窗口 131,072 token。它是纯文本指令模型，支持工具调用、并行工具调用、结构"
-  },
-  {
-   "id": "obliteratus/glm-5.4-obliterated",
-   "name": "Obliteratus GLM 5.4 Obliterated",
-   "provider": "nano-gpt",
-   "date": "2026-12-26",
-   "created": 1798257600,
-   "context": 262144,
-   "price_in": 1.2,
-   "price_out": 2.2,
-   "desc": "Obliteratus GLM 5.4 Obliterated (OBLITERATUS/GLM-5.4-OBLITERATED, FP8) is an abliterated variant of Z.ai's GLM 5.4 with a 262,144-token context window and up to 131,072 output tokens. It supports text and inline image vi",
-   "url": "https://models.dev/models/obliteratus/glm-5.4-obliterated",
-   "source": "models.dev",
-   "desc_zh": "Obliteratus GLM 5.4 Obliterated（OBLITERATUS/GLM-5.4-OBLITERATED，FP8）是 Z.ai GLM 5.4 的去审查（abliterated）变体，上下文窗口 262,144 token，输出上限 131,072 token。支持文本与内嵌图像视"
-  },
-  {
-   "id": "lyber/cyberseek-1214",
-   "name": "CyberSeek 1214",
-   "provider": "nano-gpt",
-   "date": "2026-12-25",
-   "created": 1798171200,
-   "context": 1040000,
-   "price_in": 0.33,
-   "price_out": 1.33,
-   "desc": "DealignAI’s weight-edited cybersecurity variant of DeepSeek V4.1 Flash 1214 for authorized vulnerability research, security code review, and agentic workflows. Accepts text and images, calls tools, and returns structured",
-   "url": "https://models.dev/models/lyber/cyberseek-1214",
-   "source": "models.dev",
-   "desc_zh": "DealignAI 基于 DeepSeek V4.1 Flash 1214 权重编辑的网络安全变体，用于授权的漏洞研究、安全代码审查和智能体工作流。支持文本和图像输入，可调用工具，并返回结构化"
   }
  ],
  "papers": [
   {
+   "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+   "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic",
+   "published": "2026-12-21T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36047.png",
+   "url": "https://huggingface.co/papers/2612.36047",
+   "title_zh": "pyKMC：面向自适应动力学蒙特卡洛的模块化框架",
+   "summary_zh": "热激活过程（如辐射损伤退火）的原子模拟必须达到远超分子动力学（MD）可及范围的时间尺度。我们提出 pyKMC，一个开源的 Python 框架，用于自适应非晶格动力学蒙特卡洛"
+  },
+  {
+   "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+   "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds brea",
+   "published": "2026-12-20T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.33914.png",
+   "url": "https://huggingface.co/papers/2612.33914",
+   "title_zh": "一种用于势能面探索的尺度归一化黎曼描述符度量",
+   "summary_zh": "势能面上的弛豫、路径优化和鞍点搜索所迈出的步长由一种度量决定。笛卡尔坐标对刚性拉伸、柔性扭转和刚性旋转一视同仁，而键合内坐标在键断裂时可能失效"
+  },
+  {
+   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+   "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of lear",
+   "published": "2026-12-29T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47693.png",
+   "url": "https://huggingface.co/papers/2612.47693",
+   "title_zh": "ByteHand：2D 手部姿态估计需要多少字节？",
+   "summary_zh": "手部姿态估计让用户能通过手势与智能眼镜等可穿戴设备交互。随着越来越多的视觉任务在这些设备本地运行，每个任务可用的存储空间变得有限。虽然紧凑型网络能减少可学习"
+  },
+  {
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommend",
+   "published": "2026-12-29T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49042.png",
+   "url": "https://huggingface.co/papers/2612.49042",
+   "title_zh": "提问还是确认？人与模拟用户如何回答 AI 智能体的澄清问题",
+   "summary_zh": "基于大语言模型（LLM）的 AI 智能体在请求不明确时会停下来提出澄清问题。问题常常是一个多选菜单。智能体自行编写选项，通常把自己最喜欢的放在第一位，还可能将其标为推荐"
+  },
+  {
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged.",
+   "published": "2026-12-16T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29415.png",
+   "url": "https://huggingface.co/papers/2612.29415",
+   "title_zh": "DuplexKV：理解与学习全双工语音模型中的 KV 缓存淘汰",
+   "summary_zh": "全双工语音对话模型同时聆听和说话，双方的每一帧音频都会向缓存追加键值状态，因此其内存随会话时长增长，即便在静默期间也不例外，而不是只随实际交换的语音量增长。"
+  },
+  {
+   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+   "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its",
+   "published": "2026-12-27T19:00:00.000Z",
+   "upvotes": 0,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44631.png",
+   "url": "https://huggingface.co/papers/2612.44631",
+   "title_zh": "用 MISP 分析外国信息操纵与干预（FIMI）及虚假信息",
+   "summary_zh": "本文展示分析人员如何使用开源威胁情报平台 MISP 调查外国信息操纵与干预（FIMI）及虚假信息。一条消息曾传播的证据，可能并不能说明是谁协调了它的"
+  },
+  {
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. E",
+   "published": "2026-12-28T19:00:00.000Z",
+   "upvotes": 2,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46643.png",
+   "url": "https://huggingface.co/papers/2612.46643",
+   "title_zh": "VividWorld：可探索动态 3D 世界的智能体生成",
+   "summary_zh": "从文本生成可自由探索的动态世界，需要长期的时空一致性。视频世界模型直接合成视觉观测，使这种一致性在长时间探索和反复重访时难以维持。"
+  },
+  {
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan ",
+   "published": "2026-12-23T19:00:00.000Z",
+   "upvotes": 4,
+   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41457.png",
+   "url": "https://huggingface.co/papers/2612.41457",
+   "title_zh": "重新思考基础模型时代的场景图：从视觉关系到世界状态抽象",
+   "summary_zh": "场景图最初被用来描述图像中的物体及其相互关系。此后，研究人员已将其扩展到从多个视角观测的环境、随时间变化的场景，以及具身智能体据以规划的状态"
+  },
+  {
    "title": "Image Generation Is Not Pixel Reconstruction",
    "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is",
    "published": "2026-12-29T19:00:00.000Z",
-   "upvotes": 0,
+   "upvotes": 2,
    "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49053.png",
    "url": "https://huggingface.co/papers/2612.49053",
    "title_zh": "图像生成不是像素重建",
@@ -483,86 +539,6 @@
    "url": "https://huggingface.co/papers/2612.35352",
    "title_zh": "RoboVIF：机器人会照着给它看的去做吗？",
    "summary_zh": "一次演示可以同时传达要做什么和怎么做，包括难以用语言表达的空间与流程细节。我们形式化地研究视觉指令遵循（VIF）：推断视觉演示所传达的任务要求"
-  },
-  {
-   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-   "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmente",
-   "published": "2026-12-25T19:00:00.000Z",
-   "upvotes": 2,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.02440.png",
-   "url": "https://huggingface.co/papers/2611.02440",
-   "title_zh": "从野生的氛围编程会话中收割 SWE 基准",
-   "summary_zh": "开发团队需要从自己的仓库和工作流中获得可复现的任务，以评估编程智能体。虽然开发者与智能体的对话式协作（“氛围编程”）留下了大量交互日志，但这些原始记录充满噪声且支离破碎"
-  },
-  {
-   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-   "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, ",
-   "published": "2026-12-29T19:00:00.000Z",
-   "upvotes": 2,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47699.png",
-   "url": "https://huggingface.co/papers/2612.47699",
-   "title_zh": "多模态智能的数据基础：第二部分——为预训练与中期训练构建语音、视听与具身数据",
-   "summary_zh": "一份转录稿记录了说了什么，却未必能识别说话者。一个机器人动作若没有坐标系也可能含糊不清。本综述通过追问每个样本保留了什么，比较了用于预训练与中期训练的语音、视听与具身数据，"
-  },
-  {
-   "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
-   "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We ",
-   "published": "2026-12-22T19:00:00.000Z",
-   "upvotes": 6,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39124.png",
-   "url": "https://huggingface.co/papers/2612.39124",
-   "title_zh": "多模态智能的数据基础：第一部分——为预训练与中期训练构建文本与视觉数据",
-   "summary_zh": "来自相同来源的训练语料可以提供不同的监督信号。把表格抽取成散文可能保留了数值，却丢失了单位。把搜索结果留在智能体的上下文里，并不要求训练模型去预测该结果。我们"
-  },
-  {
-   "title": "Weight-Space Programming as Compilation",
-   "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and c",
-   "published": "2026-12-28T19:00:00.000Z",
-   "upvotes": 2,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46094.png",
-   "url": "https://huggingface.co/papers/2612.46094",
-   "title_zh": "把权重空间编程视为编译",
-   "summary_zh": "近期的权重空间编程（WSP）工作让前沿 LLM 像读代码一样直接读取、编辑或编写神经网络权重。由于这依赖闭源模型在反复采样中迭代，整个过程不透明、昂贵，且"
-  },
-  {
-   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-   "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native ",
-   "published": "2026-12-28T19:00:00.000Z",
-   "upvotes": 6,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46057.png",
-   "url": "https://huggingface.co/papers/2612.46057",
-   "title_zh": "从像素到声音——迈向原生全模态理解",
-   "summary_zh": "全模态理解需要联合建模各模态特有的信息与跨模态关系。现有模型通常依赖彼此分离的模态编码器，而如何在一个原生框架内捕捉细粒度的时间与语义关系"
-  },
-  {
-   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-   "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with ",
-   "published": "2026-12-29T19:00:00.000Z",
-   "upvotes": 6,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47762.png",
-   "url": "https://huggingface.co/papers/2612.47762",
-   "title_zh": "DofiAvatar：迈向低成本、可部署的实时数字人生成",
-   "summary_zh": "数字人生成的近期进展提升了视觉质量与动作控制，但实时部署在计算上依然昂贵。为解决这一问题，我们提出 DofiAvatar，一个将出色的生成质量与……相结合的多模态框架"
-  },
-  {
-   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
-   "summary": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or r",
-   "published": "2026-12-29T19:00:00.000Z",
-   "upvotes": 0,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47778.png",
-   "url": "https://huggingface.co/papers/2612.47778",
-   "title_zh": "ENCORE：带终端矩校正的免训练少步扩散采样",
-   "summary_zh": "扩散模型在视觉与音频生成上达到了最先进的质量，但采样需要对昂贵的去噪网络进行多次求值，而步数减少会严重降低样本质量。现有方法要么设计快速的 ODE 求解器，要么"
-  },
-  {
-   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
-   "summary": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own tra",
-   "published": "2026-12-27T19:00:00.000Z",
-   "upvotes": 0,
-   "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45616.png",
-   "url": "https://huggingface.co/papers/2612.45616",
-   "title_zh": "当离线评估选错了上下文内智能体",
-   "summary_zh": "在上下文中学习的智能体（包括 AI 科学家）常以离线方式评估：每个候选者读取他人收集的固定历史，并按其下一步决策打分。然而一旦部署，它必须闭环行动并读取自己产生的轨迹"
   }
  ],
  "leaderboard": [
@@ -570,56 +546,64 @@
    "name": "Claude Opus 5.6 Max, Default Fallback",
    "score": 65.0,
    "cost": "$11.54",
-   "time": "27.1",
-   "latency": "166.69",
+   "time": "27.2",
+   "latency": "155.23",
    "context": "1M"
   },
   {
    "name": "Claude Fable 5.2 Max, Default Fallback",
    "score": 62.0,
    "cost": "$32.67",
-   "time": "52.1",
-   "latency": "269.48",
+   "time": "51.8",
+   "latency": "260.19",
    "context": "1M"
   },
   {
    "name": "GPT-6.3 Astra Max",
    "score": 61.0,
    "cost": "$9.33",
-   "time": "17.7",
-   "latency": "197.41",
+   "time": "17.9",
+   "latency": "194.64",
    "context": "1M"
+  },
+  {
+   "name": "Grok 5 High",
+   "score": 60.0,
+   "cost": "$2.98",
+   "time": "4.6",
+   "latency": "20.14",
+   "context": "500k"
   },
   {
    "name": "Gemini 4 Neon Xhigh",
    "score": 59.0,
    "cost": "$10.79",
-   "time": "25.6",
-   "latency": "55.31",
+   "time": "24.2",
+   "latency": "54.78",
    "context": "1M"
   },
   {
    "name": "Claude Sonnet 5.6 Max, Default Fallback",
    "score": 59.0,
    "cost": "$7.96",
-   "time": "22.4",
-   "latency": "133.43",
+   "time": "22.3",
+   "latency": "127.17",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Carbon High",
    "score": 55.0,
    "cost": "$8.74",
-   "time": "31.8",
-   "latency": "68.79",
+   "time": "30.0",
+   "latency": "67.73",
    "context": "1M"
   },
   {
    "name": "Gemini Helium Xhigh",
    "score": 55.0,
    "cost": "$3.78",
-   "time": "12.6",
-   "latency": "32.55",
+   "time": "12.4",
+   "latency": "30.50",
    "context": "1M"
   },
   {
@@ -627,15 +611,15 @@
    "score": 54.0,
    "cost": "$1.14",
    "time": "9.4",
-   "latency": "83.81",
+   "latency": "77.97",
    "context": "1M"
   },
   {
    "name": "Gemini 4 Hydrogen Xhigh",
    "score": 51.0,
    "cost": "$3.72",
-   "time": "15.3",
-   "latency": "56.52",
+   "time": "15.0",
+   "latency": "52.51",
    "context": "1M"
   },
   {
@@ -643,7 +627,7 @@
    "score": 47.0,
    "cost": "$1.08",
    "time": "15.2",
-   "latency": "180.42",
+   "latency": "177.12",
    "context": "1M"
   },
   {
@@ -653,14 +637,6 @@
    "time": "--",
    "latency": "--",
    "context": "1M"
-  },
-  {
-   "name": "Kimi K3.2 Flash Max",
-   "score": 44.0,
-   "cost": "$1.13",
-   "time": "33.2",
-   "latency": "41.74",
-   "context": "1M"
   }
  ],
  "repos": [
@@ -669,7 +645,7 @@
    "url": "https://github.com/Thysrael/Horizon",
    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
    "lang": "Python",
-   "stars_week": "8,288 stars this week",
+   "stars_week": "8,402 stars this week",
    "desc_zh": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
   },
   {
@@ -677,7 +653,7 @@
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "lang": "Python",
-   "stars_week": "7,338 stars this week",
+   "stars_week": "8,531 stars this week",
    "desc_zh": "把一句话需求变成 2D 游戏美术的智能体技能：角色、招式、地图，如今还有可在浏览器里直接玩的完整游戏。"
   },
   {
@@ -685,7 +661,7 @@
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "lang": "Python",
-   "stars_week": "7,506 stars this week",
+   "stars_week": "7,424 stars this week",
    "desc_zh": "将任意网站逆向工程为类型化的 API 客户端。支持 Claude Code、Codex、Cursor 与 OpenCode。"
   },
   {
@@ -693,7 +669,7 @@
    "url": "https://github.com/opendatalab/MinerU",
    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "lang": "Python",
-   "stars_week": "3,770 stars this week",
+   "stars_week": "4,706 stars this week",
    "desc_zh": "将 PDF、Office 文档等复杂文档转换为适合 LLM 的 markdown/JSON，供你的智能体工作流使用。"
   },
   {
@@ -701,7 +677,7 @@
    "url": "https://github.com/Panniantong/Agent-Reach",
    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
    "lang": "Python",
-   "stars_week": "8,092 stars this week",
+   "stars_week": "8,475 stars this week",
    "desc_zh": "给你的 AI 智能体一双看遍整个互联网的眼睛。读取并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书——一个 CLI，零 API 费用。"
   },
   {
@@ -709,7 +685,7 @@
    "url": "https://github.com/BitterSecurity/Decepticon",
    "desc": "Autonomous Hacking Agent for Red Team",
    "lang": "Python",
-   "stars_week": "8,483 stars this week",
+   "stars_week": "9,499 stars this week",
    "desc_zh": "用于红队的自主入侵智能体"
   },
   {
@@ -717,7 +693,7 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "lang": "Python",
-   "stars_week": "8,594 stars this week",
+   "stars_week": "8,164 stars this week",
    "desc_zh": "一个 AI 技能，为跨多平台构建专业 UI/UX 提供设计智能。"
   },
   {
@@ -725,7 +701,7 @@
    "url": "https://github.com/anhao/ai-pose-gallery-zh",
    "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
    "lang": "TypeScript",
-   "stars_week": "2,377 stars this week",
+   "stars_week": "2,643 stars this week",
    "desc_zh": "开源 AI 角色参考工作台与 ComfyUI 插件——四合一图库，含 1,000 张原创角色设定图（三视图 + 服装拆解）、姿势（深度）、服装与肖像，并支持 GPT Image、Gemini、Qwen、Doubao、PixAI 与 ComfyUI Studio（中文 / EN / ไทย）"
   }
  ],
