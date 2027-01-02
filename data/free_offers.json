@@ -1,1 +1,8 @@
-[{"detail": "实名认证后每日 1 亿 Token（单笔充值满 100 元提到 10 亿），模型 qiniu/conatus-free，1M 上下文", "ends": "2027-01-31", "name": "七牛云 Conatus Free", "url": "https://qiniu.com/ai/free-models/conatus-2026"}, {"detail": "OpenAI 兼容接口 https://api.hub.sybil.com/v1，DeepSeek V4.1 Flash / GLM-5.3-Flash / MiniMax M3.1-Flash，免费期请求可能被存储", "ends": "2027-01-02", "name": "Sybil 免费推理", "url": "https://sybil.com/pricing"}, {"name": "腾讯云 TokenHub 新人包", "ends": "2026-12-31", "detail": "每语言/多模态模型 100 万 Token，领取后有效期 1 年；模型广场右上角「新用户福利免费体验」勾选领取，只领近期会用的。注意：国际站文档称每领一个模型冻结余额（混元 $30/其他 $10），国内站以控制台提示为准，确认前看清金额；未开后付费则额度用完即停", "url": "https://console.cloud.tencent.com/tokenhub/"}]
+[
+ {
+  "detail": "实名认证后每日 1 亿 Token（单笔充值满 100 元提到 10 亿），模型 qiniu/conatus-free，1M 上下文",
+  "ends": "2027-01-31",
+  "name": "七牛云 Conatus Free",
+  "url": "https://qiniu.com/ai/free-models/conatus-2026"
+ }
+]
